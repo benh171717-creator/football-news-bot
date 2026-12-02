@@ -30,6 +30,9 @@ def item_id(url):
 def _get(url):
     r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "he,en;q=0.8"}, timeout=TIMEOUT)
     r.raise_for_status()
+    # אתרים שלא מצהירים על קידוד (למשל ערוץ הספורט) מפוענחים בטעות כ-latin-1
+    if r.encoding is None or r.encoding.lower() in ("iso-8859-1", "latin-1"):
+        r.encoding = r.apparent_encoding
     return r
 
 
