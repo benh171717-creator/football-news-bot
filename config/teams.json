@@ -1,0 +1,47 @@
+{
+  "_comment": "max_tier: 3 = שולח הכל (חשוב/בינוני/שולי), 2 = חשוב+בינוני, 1 = רק חשוב. aliases = מילות חיפוש בכותרת, בכל השפות.",
+  "teams": [
+    {"key": "maccabi_tel_aviv", "name": "מכבי תל אביב", "max_tier": 3, "aliases": ["מכבי תל אביב", "מכבי ת\"א", "מכבי ת״א", "Maccabi Tel Aviv"]},
+    {"key": "hapoel_tel_aviv", "name": "הפועל תל אביב", "max_tier": 3, "aliases": ["הפועל תל אביב", "הפועל ת\"א", "הפועל ת״א", "Hapoel Tel Aviv"]},
+    {"key": "hapoel_beer_sheva", "name": "הפועל באר שבע", "max_tier": 3, "aliases": ["הפועל באר שבע", "הפועל ב\"ש", "הפועל ב״ש", "באר שבע", "Hapoel Be'er Sheva", "Hapoel Beer Sheva"]},
+    {"key": "beitar_jerusalem", "name": "בית\"ר ירושלים", "max_tier": 3, "aliases": ["בית\"ר ירושלים", "בית״ר ירושלים", "בית\"ר", "בית״ר", "ביתר ירושלים", "Beitar Jerusalem"]},
+    {"key": "maccabi_haifa", "name": "מכבי חיפה", "max_tier": 3, "aliases": ["מכבי חיפה", "Maccabi Haifa"]},
+    {"key": "maccabi_netanya", "name": "מכבי נתניה", "max_tier": 3, "aliases": ["מכבי נתניה", "Maccabi Netanya"]},
+    {"key": "bnei_sakhnin", "name": "בני סכנין", "max_tier": 3, "aliases": ["בני סכנין", "סכנין", "Bnei Sakhnin"]},
+    {"key": "hapoel_haifa", "name": "הפועל חיפה", "max_tier": 3, "aliases": ["הפועל חיפה", "Hapoel Haifa"]},
+    {"key": "maccabi_petah_tikva", "name": "מכבי פתח תקווה", "max_tier": 3, "aliases": ["מכבי פתח תקווה", "מכבי פתח תקוה", "מכבי פ\"ת", "מכבי פ״ת"]},
+    {"key": "hapoel_jerusalem", "name": "הפועל ירושלים", "max_tier": 3, "aliases": ["הפועל ירושלים", "הפועל י-ם", "Hapoel Jerusalem"]},
+    {"key": "hapoel_kiryat_shmona", "name": "הפועל קריית שמונה", "max_tier": 3, "aliases": ["קריית שמונה", "קרית שמונה", "ק\"ש", "ק״ש"]},
+    {"key": "hapoel_petah_tikva", "name": "הפועל פתח תקווה", "max_tier": 3, "aliases": ["הפועל פתח תקווה", "הפועל פתח תקוה", "הפועל פ\"ת", "הפועל פ״ת"]},
+    {"key": "hapoel_ramat_gan", "name": "הפועל רמת גן", "max_tier": 3, "aliases": ["הפועל רמת גן", "הפועל ר\"ג", "הפועל ר״ג"]},
+    {"key": "ironi_tiberias", "name": "עירוני טבריה", "max_tier": 3, "aliases": ["עירוני טבריה", "טבריה"]},
+
+    {"key": "israel_national", "name": "נבחרת ישראל", "max_tier": 3, "aliases": ["נבחרת ישראל", "הנבחרת", "Israel national"]},
+    {"key": "legionnaires", "name": "ליגיונרים", "max_tier": 3, "aliases": ["ליגיונר", "מנור סולומון", "סולומון", "Manor Solomon", "אוסקר גלוך", "גלוך", "Gloukh", "Oscar Gloukh", "דניאל פרץ", "Daniel Peretz", "ענאן חלאילי", "חלאילי", "Khalaili"]},
+
+    {"key": "psg", "name": "פריז סן ז'רמן", "max_tier": 3, "aliases": ["PSG", "Paris Saint-Germain", "Paris SG", "Paris-SG", "פריז סן ז'רמן", "פריז סן ז׳רמן", "פ.ס.ז", "פסז", "פריז"]},
+    {"key": "marseille", "name": "מארסיי", "max_tier": 1, "aliases": ["Marseille", "l'OM", "מארסיי", "מרסיי"]},
+    {"key": "monaco", "name": "מונאקו", "max_tier": 1, "aliases": ["Monaco", "מונאקו", "מונקו"]},
+    {"key": "ligue1", "name": "הליגה הצרפתית", "max_tier": 1, "aliases": ["Ligue 1", "הליגה הצרפתית"]},
+
+    {"key": "real_madrid", "name": "ריאל מדריד", "max_tier": 3, "aliases": ["Real Madrid", "ריאל מדריד", "ריאל", "Madridista", "Bernabéu", "Bernabeu"]},
+    {"key": "barcelona", "name": "ברצלונה", "max_tier": 3, "aliases": ["Barcelona", "Barça", "Barca", "ברצלונה", "בארסה", "ברסה"]},
+    {"key": "atletico_madrid", "name": "אתלטיקו מדריד", "max_tier": 3, "aliases": ["Atlético", "Atletico", "Atleti", "אתלטיקו"]},
+
+    {"key": "bayern", "name": "באיירן מינכן", "max_tier": 3, "aliases": ["Bayern", "FC Bayern", "באיירן"]},
+    {"key": "dortmund", "name": "בורוסיה דורטמונד", "max_tier": 3, "aliases": ["Dortmund", "BVB", "דורטמונד"]},
+
+    {"key": "man_united", "name": "מנצ'סטר יונייטד", "max_tier": 3, "aliases": ["Manchester United", "Man Utd", "Man United", "מנצ'סטר יונייטד", "מנצ׳סטר יונייטד", "יונייטד"]},
+    {"key": "man_city", "name": "מנצ'סטר סיטי", "max_tier": 3, "aliases": ["Manchester City", "Man City", "מנצ'סטר סיטי", "מנצ׳סטר סיטי", "סיטי"]},
+    {"key": "tottenham", "name": "טוטנהאם", "max_tier": 3, "aliases": ["Tottenham", "Spurs", "טוטנהאם"]},
+    {"key": "liverpool", "name": "ליברפול", "max_tier": 3, "aliases": ["Liverpool", "ליברפול"]},
+    {"key": "crystal_palace", "name": "קריסטל פאלאס", "max_tier": 3, "aliases": ["Crystal Palace", "Palace", "קריסטל פאלאס", "פאלאס"]},
+    {"key": "arsenal", "name": "ארסנל", "max_tier": 3, "aliases": ["Arsenal", "ארסנל"]},
+    {"key": "chelsea", "name": "צ'לסי", "max_tier": 3, "aliases": ["Chelsea", "צ'לסי", "צ׳לסי"]},
+    {"key": "everton", "name": "אברטון", "max_tier": 3, "aliases": ["Everton", "אברטון"]},
+    {"key": "newcastle", "name": "ניוקאסל", "max_tier": 3, "aliases": ["Newcastle", "ניוקאסל"]},
+    {"key": "aston_villa", "name": "אסטון וילה", "max_tier": 3, "aliases": ["Aston Villa", "Villa", "אסטון וילה", "וילה"]},
+    {"key": "brighton", "name": "ברייטון", "max_tier": 3, "aliases": ["Brighton", "ברייטון"]}
+  ],
+  "drop_keywords": ["כדורסל", "יורוליג", "NBA", "טניס", "פורמולה", "כדוריד", "כדורעף", "שחייה", "ג'ודו", "אתלטיקה", "basketball", "tennis", "Formula 1", "F1", "cricket", "rugby", "golf", "boxing", "NFL", "baloncesto", "tenis", "ciclismo", "basket", "Handball", "Eishockey"]
+}
