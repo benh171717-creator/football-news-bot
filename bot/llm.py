@@ -1,0 +1,130 @@
+"""קריאות למודל שפה: Groq ראשי, Gemini גיבוי. שניהם בשכבה החינמית."""
+import json
+import os
+import time
+
+import requests
+
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+class LLMUnavailable(Exception):
+    """אין מודל זמין כרגע (מכסה נגמרה או אין מפתח). הפריטים יחכו לריצה הבאה."""
+
+
+def _groq(system, user):
+    key = os.environ.get("GROQ_API_KEY")
+    if not key:
+        raise LLMUnavailable("no GROQ_API_KEY")
+    r = requests.post(
+        GROQ_URL,
+        headers={"Authorization": f"Bearer {key}"},
+        json={
+            "model": GROQ_MODEL,
+            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            "temperature": 0.1,
+            "response_format": {"type": "json_object"},
+        },
+        timeout=60,
+    )
+    if r.status_code in (429, 500, 502, 503):
+        raise LLMUnavailable(f"groq {r.status_code}")
+    r.raise_for_status()
+    return r.json()["choices"][0]["message"]["content"]
+
+
+def _gemini(system, user):
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise LLMUnavailable("no GEMINI_API_KEY")
+    r = requests.post(
+        GEMINI_URL.format(model=GEMINI_MODEL),
+        headers={"x-goog-api-key": key},
+        json={
+            "systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": user}]}],
+            "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"},
+        },
+        timeout=60,
+    )
+    if r.status_code in (429, 500, 502, 503):
+        raise LLMUnavailable(f"gemini {r.status_code}")
+    r.raise_for_status()
+    return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+
+
+def call_json(system, user, log=print):
+    """מחזיר dict. מנסה Groq ואז Gemini; אם שניהם לא זמינים זורק LLMUnavailable."""
+    last = None
+    for name, fn in (("groq", _groq), ("gemini", _gemini)):
+        try:
+            return json.loads(fn(system, user))
+        except LLMUnavailable as e:
+            last = e
+            log(f"[llm] {name} unavailable: {e}")
+        except (json.JSONDecodeError, KeyError, IndexError, requests.RequestException) as e:
+            last = e
+            log(f"[llm] {name} error: {str(e)[:120]}")
+    raise LLMUnavailable(str(last))
+
+
+# ---------- שלב א': מיון כותרות (קריאה אחת לכל קבוצת כותרות) ----------
+
+TRIAGE_SYSTEM = """אתה עורך חדשות כדורגל. תקבל רשימת כותרות ממוספרות, רשימת קבוצות במעקב, ורשימת ידיעות שכבר נשלחו.
+לכל כותרת החלט:
+- keep: true רק אם הידיעה עוסקת ישירות בכדורגל גברים של אחת הקבוצות במעקב (כולל נבחרת ישראל ושחקנים ישראלים בחו"ל). ענפים אחרים (כדורסל וכו') - false. אם אי אפשר לדעת מהכותרת לבד - true.
+- team: המפתח (key) של הקבוצה המרכזית מהרשימה, או null.
+- dup: המספר של ידיעה מרשימת "כבר נשלחו" אם זו אותה ידיעה בדיוק (גם אם בשפה אחרת או ממקור אחר), אחרת null. עדכון חדש באותו נושא אינו כפילות.
+החזר JSON בלבד: {"items":[{"n":1,"keep":true,"team":"key","dup":null}]}"""
+
+
+def triage(items, teams, sent_recent, log=print):
+    team_lines = ", ".join(f"{t['key']}={t['name']}" for t in teams)
+    sent_lines = "\n".join(f"S{i+1}. {s['title']}" for i, s in enumerate(sent_recent)) or "(אין)"
+    titles = "\n".join(f"{i+1}. [{it['source']}] {it['title']}" for i, it in enumerate(items))
+    user = f"קבוצות במעקב: {team_lines}\n\nכבר נשלחו:\n{sent_lines}\n\nכותרות:\n{titles}"
+    res = call_json(TRIAGE_SYSTEM, user, log)
+    by_n = {int(r.get("n", 0)): r for r in res.get("items", []) if isinstance(r, dict)}
+    out = []
+    for i, it in enumerate(items):
+        r = by_n.get(i + 1, {"keep": True, "team": None, "dup": None})  # אם המודל דילג - לא מאבדים ידיעה
+        out.append(r)
+    return out
+
+
+# ---------- שלב ב': סיכום כתבה ----------
+
+SUMMARY_SYSTEM = """אתה עורך חדשות כדורגל שכותב בעברית טבעית ותקינה. תקבל כתבה (בכל שפה) ורשימת קבוצות במעקב.
+כללים מחייבים:
+1. השתמש אך ורק במידע שמופיע בטקסט שקיבלת. אסור להוסיף פרטים, מספרים, שמות או הקשר מהידע שלך. אם פרט לא כתוב - הוא לא נכנס.
+2. summary: 2-4 שורות קצרות עם השורה התחתונה (מה קרה, מי, מתי, ציטוט מרכזי אם יש). בלי דעות ובלי ניסוחים מתלהבים.
+3. אם הטקסט קצר מדי או קטוע (חומת תשלום) - partial: true, וסיכום של שורה-שתיים רק ממה שיש.
+4. שמות שחקנים ומועדונים בתעתיק העברי המקובל. מונחי כדורגל תקינים.
+5. relevant: true רק אם הכתבה עוסקת ישירות בכדורגל גברים של אחת הקבוצות במעקב.
+6. tier: 1 = חשוב (העברה שנסגרה או קרובה מאוד, פציעה של שחקן מרכזי, פיטורי/מינוי מאמן, תוצאת משחק, הודעה רשמית גדולה). 2 = בינוני (הרכב, שמועת העברה ממקור רציני, ציטוט משמעותי, עונש). 3 = שולי (ראיון כללי, פרשנות, צבע, סטטיסטיקה, ידיעה צדדית).
+7. category: אחד מ: transfer, injury, result, lineup, coach, quote, official, other.
+8. cited_source: אם הכתבה מצטטת דיווח של גוף תקשורת אחר (למשל "לפי המארקה") - שם הגוף, אחרת null.
+9. dup: אם זו אותה ידיעה בדיוק כמו אחת מרשימת "כבר נשלחו" (גם אם ממקור אחר או בשפה אחרת) - המספר שלה, אחרת null. עדכון חדש באותו נושא אינו כפילות.
+החזר JSON בלבד: {"relevant":true,"team":"key או null","tier":2,"category":"transfer","title":"כותרת קצרה בעברית","summary":"...","partial":false,"cited_source":null,"dup":null}"""
+
+
+def summarize(item, teams, sent_recent, log=print):
+    team_lines = ", ".join(f"{t['key']}={t['name']}" for t in teams)
+    sent_lines = "\n".join(f"{i+1}. {s['title']}" for i, s in enumerate(sent_recent)) or "(אין)"
+    body = item.get("text") or ""
+    if len(body) < 200:
+        body = f"{item['summary']}\n(זה כל הטקסט שזמין - הכתבה המלאה לא נגישה)"
+    user = (
+        f"קבוצות במעקב: {team_lines}\n\nכבר נשלחו:\n{sent_lines}\n\nמקור: {item['source']}\nכותרת מקורית: {item['title']}\n\nטקסט הכתבה:\n{body}"
+    )
+    res = call_json(SUMMARY_SYSTEM, user, log)
+    if len(item.get("text") or "") < 200:
+        res["partial"] = True  # לא סומכים על המודל שיודה שהטקסט חסר
+    return res
+
+
+def pause(seconds):
+    time.sleep(seconds)
