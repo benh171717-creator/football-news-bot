@@ -9,13 +9,13 @@
 
     {"name": "Sky Sports", "type": "rss", "url": "https://www.skysports.com/rss/11095", "lang": "en", "prefilter": true, "enabled": true},
     {"name": "BBC Sport", "type": "rss", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml", "lang": "en", "prefilter": true, "enabled": true},
-    {"name": "The Guardian", "type": "rss", "url": "https://www.theguardian.com/football/rss", "lang": "en", "prefilter": true, "enabled": true},
-    {"name": "The Athletic", "type": "rss", "url": "https://www.nytimes.com/athletic/rss/football/premier-league/", "lang": "en", "prefilter": true, "enabled": true},
+    {"name": "The Guardian", "type": "rss", "url": "https://www.theguardian.com/football/rss", "lang": "en", "prefilter": true, "enabled": false},
+    {"name": "The Athletic", "type": "rss", "url": "https://www.nytimes.com/athletic/rss/football/premier-league/", "lang": "en", "prefilter": true, "enabled": false},
 
     {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml", "lang": "es", "prefilter": false, "team_hint": "real_madrid", "enabled": true},
-    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/barcelona.xml", "lang": "es", "prefilter": false, "team_hint": "barcelona", "enabled": true},
-    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/atletico.xml", "lang": "es", "prefilter": false, "team_hint": "atletico_madrid", "enabled": true},
-    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/primera-division.xml", "lang": "es", "prefilter": true, "enabled": true},
+    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/barcelona.xml", "lang": "es", "prefilter": false, "team_hint": "barcelona", "enabled": false},
+    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/atletico.xml", "lang": "es", "prefilter": false, "team_hint": "atletico_madrid", "enabled": false},
+    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/futbol/primera-division.xml", "lang": "es", "prefilter": true, "enabled": false},
     {"name": "AS", "type": "rss", "url": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/portada/", "lang": "es", "prefilter": true, "enabled": true},
     {"name": "Mundo Deportivo", "type": "rss", "url": "https://www.mundodeportivo.com/feed/rss/futbol/fc-barcelona", "lang": "es", "prefilter": false, "team_hint": "barcelona", "enabled": true},
 
