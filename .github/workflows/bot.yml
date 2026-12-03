@@ -1,8 +1,10 @@
 name: Sports news bot
 
+# רץ בלולאה: בודק חדשות כל 10 דקות במשך כמעט 6 שעות, ואז מפעיל את עצמו מחדש.
+# כך הבוט רץ 24/7 בלי תלות בתזמון האוטומטי של GitHub. לעצירה: Actions -> Sports news bot -> ... -> Disable workflow.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "17 * * * *"   # גיבוי: אם הלולאה נפלה, תחזור תוך שעה
   workflow_dispatch:
 
 concurrency:
@@ -11,11 +13,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,17 +26,28 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
-      - name: Run bot
+      - name: Run bot loop
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m bot.main
-      - name: Save state
-        if: always()
         run: |
           git config user.name "sports-bot"
           git config user.email "sports-bot@users.noreply.github.com"
-          git add state.json 2>/dev/null || exit 0
-          git diff --cached --quiet || (git commit -q -m "state" && git pull -q --rebase && git push -q)
+          end=$(( $(date +%s) + 20400 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            git pull -q --rebase origin main || true
+            python -m bot.main || echo "bot run failed, will retry next round"
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "state"
+              git push -q || (git pull -q --rebase origin main && git push -q) || echo "push failed"
+            fi
+            sleep 600
+          done
+      - name: Restart loop
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot.yml --ref main --repo ${{ github.repository }}
