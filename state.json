@@ -750,7 +750,15 @@
 "edcb4f5f58af223b": 1796315976.4104323,
 "82b9fa6e6c5e1b44": 1796315999.3464165,
 "e1c10fb112c37d63": 1796316023.1594582,
-"b9c32a74b7d7e613": 1796316045.697088
+"b9c32a74b7d7e613": 1796316045.697088,
+"8fd27023d18c66ab": 1796316651.6812024,
+"db44830d353b26f4": 1796316651.6812067,
+"ee2c2f295d93b1d1": 1796316651.6812088,
+"3404788896f2a343": 1796316677.5161834,
+"4175082289cf844d": 1796316700.441182,
+"1891037cea302579": 1796316722.967706,
+"c0a9dfe5dca54556": 1796316745.4101808,
+"d1790cc676395b89": 1796316767.9792945
 },
 "sent": [
 {
@@ -829,10 +837,38 @@
 "orig": "'Barça Team': \"El FC Barcelona no tiene rival en la Liga\" y lesión de Lamine",
 "team": "barcelona",
 "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261203/1004258794/barca-team-barca-no-rival-liga.html"
+},
+{
+"ts": 1796316677.8396018,
+"title": "ביקורת על אלמוג כהן בבית״ר ירושלים",
+"orig": "ליגת העל חברו הקרוב של אלמוג כהן הפתיע: \"אתה משווה את הסגל של בית\"ר לבאר שבע?\" 03.12.26",
+"team": "beitar_jerusalem",
+"url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2013137/"
+},
+{
+"ts": 1796316723.2766483,
+"title": "לאמין ימאל פצוע בשריר הירך באתלטיקו מדריד",
+"orig": "כוכב בארסה נפגע מול אתלטיקו, בקבוצה עידכנו על מצבו. אלה המשחקים שיחמיץ",
+"team": "barcelona",
+"url": "https://www.sport5.co.il/articles.aspx?FolderID=378&docID=569991"
+},
+{
+"ts": 1796316745.7274032,
+"title": "האליפות נראית סגורה והקרב על המקום השני מתחיל",
+"orig": "האליפות נראית סגורה, הקרב על המקום השני מתחיל | תוכן גולשים",
+"team": "maccabi_tel_aviv",
+"url": "https://www.ynet.co.il/sport/article/s1tbrsa1qg"
+},
+{
+"ts": 1796316768.3538263,
+"title": "פריז סן ז'רמן ללא פביאן רואיז, עם אחראף חאקימי נגד טולוז",
+"orig": "Le PSG sans Fabian Ruiz, mais avec Achraf Hakimi dans le groupe pour affronter Toulouse en Ligue 1 ?",
+"team": "psg",
+"url": "https://www.lequipe.fr/Football/Actualites/Le-psg-sans-fabian-ruiz-mais-avec-achraf-hakimi-dans-le-groupe-pour-affronter-toulouse-en-ligue-1/1748211"
 }
 ],
 "day": "2026-12-03",
-"summaries": 25,
-"triages": 3,
-"last_triage": 1796315216.9766803
+"summaries": 30,
+"triages": 4,
+"last_triage": 1796316651.516675
 }
