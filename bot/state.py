@@ -32,7 +32,8 @@ def mark_seen(state, item):
     state["seen"][item["id"]] = time.time()
 
 
-def record_sent(state, item, res):
+def record_sent(state, item, res, message=""):
     state["sent"].append(
-        {"ts": time.time(), "title": res["title"], "orig": item["title"], "team": res.get("team"), "url": item["url"]}
+        {"ts": time.time(), "title": res["title"], "orig": item["title"], "team": res.get("team"), "url": item["url"],
+         "summary": res.get("summary", ""), "message": message}
     )
