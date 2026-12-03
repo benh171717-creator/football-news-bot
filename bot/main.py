@@ -36,6 +36,19 @@ def is_stale(date_str, now=None):
     return not (d == today - timedelta(days=1) and now.hour < 2)
 
 
+def interleave_by_source(items):
+    """מסדר את התור לסירוגין בין מקורות (החדש ביותר מכל מקור קודם), כדי שאתר אחד לא ישתלט על כל הסבבים."""
+    groups = {}
+    for it in sorted(items, key=lambda x: -x["ts"]):
+        groups.setdefault(it["source"], []).append(it)
+    out, lists = [], list(groups.values())
+    while any(lists):
+        for lst in lists:
+            if lst:
+                out.append(lst.pop(0))
+    return out
+
+
 def load_cfg(name):
     with open(os.path.join(ROOT, "config", name), encoding="utf-8") as f:
         return json.load(f)
@@ -119,7 +132,7 @@ def run(log=print, deps=None):
                 queue.append(it)
         # מה שלא נכנס לריצה הזו נשאר "לא נראה" ויטופל בריצה הבאה
 
-        for it in sorted(queue, key=lambda x: -x["ts"])[:SUMMARIES_PER_RUN]:
+        for it in interleave_by_source(queue)[:SUMMARIES_PER_RUN]:
             if state["summaries"] >= DAILY_SUMMARIES:
                 raise llm.LLMUnavailable("daily summary cap reached")
             if called:
