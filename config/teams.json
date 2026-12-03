@@ -43,5 +43,5 @@
     {"key": "aston_villa", "name": "אסטון וילה", "max_tier": 3, "aliases": ["Aston Villa", "Villa", "אסטון וילה", "וילה"]},
     {"key": "brighton", "name": "ברייטון", "max_tier": 3, "aliases": ["Brighton", "ברייטון"]}
   ],
-  "drop_keywords": ["כדורסל", "יורוליג", "NBA", "טניס", "פורמולה", "כדוריד", "כדורעף", "שחייה", "ג'ודו", "אתלטיקה", "basketball", "tennis", "Formula 1", "F1", "cricket", "rugby", "golf", "boxing", "NFL", "baloncesto", "tenis", "ciclismo", "basket", "Handball", "Eishockey"]
+  "drop_keywords": ["כדורסל", "כדורסלן", "יורוליג", "יורוקאפ", "ליגת ווינר", "Euroleague", "EuroLeague", "NBA", "טניס", "פורמולה", "כדוריד", "כדורעף", "שחייה", "ג'ודו", "אתלטיקה", "basketball", "tennis", "Formula 1", "F1", "cricket", "rugby", "golf", "boxing", "NFL", "baloncesto", "tenis", "ciclismo", "basket", "Handball", "Eishockey"]
 }
