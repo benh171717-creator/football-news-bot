@@ -158,5 +158,23 @@ def summarize(item, teams, sent_recent, log=print):
     return res
 
 
+DUP_SYSTEM = """אתה עורך חדשות כדורגל. תקבל ידיעה חדשה ורשימת ידיעות שכבר נשלחו ב-24 השעות האחרונות.
+קבע אם הידיעה החדשה מדווחת על אותו אירוע כמו אחת הידיעות שנשלחו: אותה פציעה של אותו שחקן, אותה העברה, אותו משחק ותוצאה, אותו מינוי או פיטורים, אותה הצהרה.
+כתיב שונה של שמות (ימאל / ימל / Yamal), שפה אחרת, מקור אחר או זווית קצת אחרת - עדיין אותו אירוע.
+לא כפילות רק אם יש התפתחות מהותית חדשה (למשל: השמועה הפכה לרשמית, נחתם חוזה, נקבע משך היעדרות שלא היה ידוע).
+החזר JSON בלבד: {"dup": מספר הידיעה שנשלחה או null}"""
+
+
+def is_duplicate(res, sent_recent, log=print):
+    if not sent_recent:
+        return False
+    sent_lines = "\n".join(
+        f"{i+1}. {s['title']} - {s.get('summary', '')[:200]}" for i, s in enumerate(sent_recent)
+    )
+    user = f"ידיעה חדשה:\n{res['title']}\n{res['summary'][:500]}\n\nכבר נשלחו:\n{sent_lines}"
+    out = call_json(DUP_SYSTEM, user, log)
+    return bool(out.get("dup"))
+
+
 def pause(seconds):
     time.sleep(seconds)
