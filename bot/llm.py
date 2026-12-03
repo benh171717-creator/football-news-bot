@@ -9,6 +9,7 @@ import requests
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 GROQ_FALLBACK_MODEL = os.environ.get("GROQ_FALLBACK_MODEL", "llama-3.3-70b-versatile")
+GROQ_FALLBACK2_MODEL = os.environ.get("GROQ_FALLBACK2_MODEL", "meta-llama/llama-4-scout-17b-16e-instruct")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -31,6 +32,8 @@ def _groq(system, user, model=None):
         "temperature": 0.1,
         "response_format": {"type": "json_object"},
     }
+    if "gpt-oss" in payload["model"]:
+        payload["reasoning_effort"] = "medium"  # חשיבה מעמיקה יותר = פחות טעויות ופרטים מומצאים
     r = _groq_post(key, payload)
     if r.status_code == 400:
         # מצב JSON של Groq נכשל לפעמים (json_validate_failed). מנסים שוב בלי, ומחלצים את ה-JSON מהטקסט
@@ -85,6 +88,7 @@ def call_json(system, user, log=print):
     attempts = (
         ("groq", lambda s, u: _groq(s, u)),
         ("groq-fallback", lambda s, u: _groq(s, u, GROQ_FALLBACK_MODEL)),
+        ("groq-fallback2", lambda s, u: _groq(s, u, GROQ_FALLBACK2_MODEL)),
         ("gemini", _gemini),
     )
     for name, fn in attempts:
@@ -128,7 +132,13 @@ def triage(items, teams, sent_recent, log=print):
 
 SUMMARY_SYSTEM = """אתה עורך חדשות כדורגל שכותב בעברית טבעית ותקינה. תקבל כתבה (בכל שפה) ורשימת קבוצות במעקב.
 כללים מחייבים:
-1. השתמש אך ורק במידע שמופיע בטקסט שקיבלת. אסור להוסיף פרטים, מספרים, שמות או הקשר מהידע שלך. אם פרט לא כתוב - הוא לא נכנס.
+0. אתה כותב לקהל אוהדים בעלי ידע. דיוק חשוב מכל: עדיף ידיעה קצרה ונכונה מידיעה ארוכה עם פרט לא מדויק.
+1. השתמש אך ורק במידע שמופיע בטקסט שקיבלת. אסור להוסיף פרטים, מספרים, שמות, תוצאות, דקות או הקשר מהידע שלך. אם פרט לא כתוב - הוא לא נכנס. אם שני מקומות בטקסט סותרים זה את זה - אל תכתוב את הפרט הסותר.
+1א. הבחנה בין עובדה לדיווח: אם הכתבה מדווחת על שמועה, "לפי דיווחים", "מקורות אומרים" או מצטטת מקור אחר - כתוב זאת במפורש ("דווח ש...", "לפי X"). אסור להפוך שמועה לעובדה. certainty: "official" (הודעה רשמית, תוצאה, עובדה מוגמרת), "reported" (דיווח של עיתונאי או כלי תקשורת מהימן שטרם אושר), "rumor" (ספקולציה, ״מתעניין״, ״שוקל״, מקור לא מזוהה).
+1ב. שמות: שמות שחקנים בתעתיק העברי המקובל באתרי הספורט בישראל (ימאל, לוואנדובסקי, מבאפה, בלינגהאם, דמבלה, סלאח). שם שאינך בטוח בתעתיק שלו - השאר באותיות לטיניות. שמות קבוצות ישראליות לפי הכתוב בכתבה.
+1ג. מונחי כדורגל נכונים: נבדל, הרחקה (כרטיס אדום), כרטיס צהוב, פנדל, דמי העברה, סעיף שחרור, השאלה עם אופציית רכישה, קרע ברצועה הצולבת, שרירי הירך האחוריים. אל תתרגם מילולית ביטויים כמו clean sheet (שער נקי / לא ספג), hat-trick (שלושער), brace (צמד), loan (השאלה).
+1ד. תוצאות: כתוב תמיד בבירור מי ניצחה ומי שיחקה בבית. אם התוצאה, המבקיעים או הדקות לא כתובים בבירור - אל תכלול אותם.
+1ה. אם הכתבה אינה חדשות של ממש (טיפים להימורים, תחזיות, סקירה היסטורית, תוכן מקדם, טור דעה ללא ידיעה חדשה) - tier: 3 או relevant: false.
 2. summary: הכתבה עצמה, מתומצתת, בסגנון פוסט בערוץ חדשות ספורט בטלגרם שאפשר להעביר הלאה כמו שהוא. 4-7 משפטים (בערך 450-800 תווים), בפסקה אחת או שתיים. חייב לכלול את כל הפרטים המהותיים שבכתבה: מה קרה, מי מעורב, מספרים (סכומים, תוצאות, דקות, תאריכים, אורך חוזה), הרקע וההקשר שמופיעים בכתבה, ומה הצעד הבא. מותר ציטוט מרכזי אחד, משולב בתוך הטקסט, אבל הסיכום לא יכול להיות רק ציטוטים. כתיבה עיתונאית זורמת, ברורה ומעניינת. בלי דעות, בלי סימני קריאה מיותרים ובלי אימוג'ים.
 3. אם הטקסט קצר מדי או קטוע (חומת תשלום) ואין בו מספיק תוכן לכתבה של ממש - partial: true.
 3א. title: כותרת עיתונאית קצרה וברורה בעברית, עד 12 מילים, שאומרת מה קרה.
@@ -140,7 +150,7 @@ SUMMARY_SYSTEM = """אתה עורך חדשות כדורגל שכותב בעבר�
 8. cited_source: אם הכתבה מצטטת דיווח של גוף תקשורת אחר (למשל "לפי המארקה") - שם הגוף, אחרת null.
 9. dup: אם זו אותה ידיעה בדיוק כמו אחת מרשימת "כבר נשלחו" (גם אם ממקור אחר או בשפה אחרת) - המספר שלה, אחרת null. עדכון חדש באותו נושא אינו כפילות.
 בתוך ערכי טקסט אל תשתמש במירכאות רגילות (\"). בקיצורים עבריים כתוב גרשיים עבריים: ת״א, בית״ר, פ״ת.
-החזר JSON בלבד: {"relevant":true,"sport":"football","team":"key או null","tier":2,"category":"transfer","title":"כותרת קצרה בעברית","summary":"...","partial":false,"cited_source":null,"dup":null}"""
+החזר JSON בלבד: {"relevant":true,"sport":"football","team":"key או null","tier":2,"category":"transfer","title":"כותרת קצרה בעברית","summary":"...","partial":false,"certainty":"reported","cited_source":null,"dup":null}"""
 
 
 def summarize(item, teams, sent_recent, log=print):
