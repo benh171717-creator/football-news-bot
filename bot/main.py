@@ -36,6 +36,15 @@ def is_stale(date_str, now=None):
     return not (d == today - timedelta(days=1) and now.hour < 2)
 
 
+NON_FOOTBALL_URL = ("basketball", "/basket", "/nba", "euroleague", "/tennis", "volleyball", "handball")
+
+
+def is_non_football_url(url):
+    """באתרים רבים הענף מופיע בכתובת (למשל sport1.../israeli-basketball/...)."""
+    u = url.lower()
+    return any(k in u for k in NON_FOOTBALL_URL)
+
+
 def interleave_by_source(items):
     """מסדר את התור לסירוגין בין מקורות (החדש ביותר מכל מקור קודם), כדי שאתר אחד לא ישתלט על כל הסבבים."""
     groups = {}
@@ -89,6 +98,11 @@ def run(log=print, deps=None):
             st.mark_seen(state, it)
             continue
         new.append(it)
+
+    for it in new:
+        if is_non_football_url(it["url"]):
+            st.mark_seen(state, it)
+    new = [it for it in new if not is_non_football_url(it["url"])]
 
     candidates = filters.prefilter(new, teams_cfg, log)
     kept = {c["id"] for c in candidates}
@@ -151,6 +165,8 @@ def run(log=print, deps=None):
 
             team = by_key.get(res.get("team"))
             tier = res.get("tier")
+            if res.get("sport", "football") != "football":
+                continue  # כדורסל וענפים אחרים לא נשלחים, גם אם שם המועדון זהה
             if not res.get("relevant") or res.get("dup") or team is None or tier not in (1, 2, 3):
                 continue  # סינון קשיח: קבוצה שלא ברשימה הסגורה לא נשלחת
             if tier > team["max_tier"]:
