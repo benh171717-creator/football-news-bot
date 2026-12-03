@@ -17,11 +17,15 @@ CATEGORY = {
 }
 
 
+CERTAINTY = {"official": " · ✅ רשמי", "reported": " · 🗞 דיווח", "rumor": " · ❓ שמועה"}
+
+
 def format_message(item, res, team_name):
     e = html.escape
     tier = res["tier"]
+    tag = CERTAINTY.get(res.get("certainty"), "")
     lines = [
-        f"{TIER_TAG[tier]} · {CATEGORY.get(res.get('category'), CATEGORY['other'])} · {e(team_name)}",
+        f"{TIER_TAG[tier]} · {CATEGORY.get(res.get('category'), CATEGORY['other'])} · {e(team_name)}{tag}",
         "",
         f"<b>{e(res['title'].strip())}</b>",
         "",
@@ -41,7 +45,7 @@ def format_message(item, res, team_name):
 def send(text, silent=False):
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     r = requests.post(
-        f"https://api.telegram.org/bot{token}/sendMessage",
+        f"                            {token}/sendMessage",
         json={
             "chat_id": chat,
             "text": text,
