@@ -1,12 +1,14 @@
 """קריאות למודל שפה: Groq ראשי, Gemini גיבוי. שניהם בשכבה החינמית."""
 import json
 import os
+import re
 import time
 
 import requests
 
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
+GROQ_FALLBACK_MODEL = os.environ.get("GROQ_FALLBACK_MODEL", "llama-3.3-70b-versatile")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -19,12 +21,12 @@ def _groq_post(key, payload):
     return requests.post(GROQ_URL, headers={"Authorization": f"Bearer {key}"}, json=payload, timeout=60)
 
 
-def _groq(system, user):
+def _groq(system, user, model=None):
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise LLMUnavailable("no GROQ_API_KEY")
     payload = {
-        "model": GROQ_MODEL,
+        "model": model or GROQ_MODEL,
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         "temperature": 0.1,
         "response_format": {"type": "json_object"},
@@ -62,22 +64,30 @@ def _gemini(system, user):
     return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
 
+_HEB_QUOTE = re.compile(r'(?<=[\u0590-\u05FF])"(?=[\u0590-\u05FF])')
+
+
 def _parse_json(text):
-    """מחלץ את אובייקט ה-JSON הראשון מהתשובה, גם אם המודל הוסיף טקסט או ```json מסביב."""
+    """מחלץ את אובייקט ה-JSON מהתשובה. מתקן מירכאות בתוך קיצורים עבריים (ת"א -> ת״א) ששוברות JSON."""
     text = text.strip()
+    start, end = text.find("{"), text.rfind("}")
+    if start != -1 and end > start:
+        text = text[start:end + 1]
     try:
         return json.loads(text)
     except json.JSONDecodeError:
-        start, end = text.find("{"), text.rfind("}")
-        if start == -1 or end <= start:
-            raise
-        return json.loads(text[start:end + 1])
+        return json.loads(_HEB_QUOTE.sub("״", text))
 
 
 def call_json(system, user, log=print):
     """מחזיר dict. מנסה Groq ואז Gemini; אם שניהם לא זמינים זורק LLMUnavailable."""
     last = None
-    for name, fn in (("groq", _groq), ("gemini", _gemini)):
+    attempts = (
+        ("groq", lambda s, u: _groq(s, u)),
+        ("groq-fallback", lambda s, u: _groq(s, u, GROQ_FALLBACK_MODEL)),
+        ("gemini", _gemini),
+    )
+    for name, fn in attempts:
         try:
             return _parse_json(fn(system, user))
         except LLMUnavailable as e:
@@ -96,6 +106,7 @@ TRIAGE_SYSTEM = """אתה עורך חדשות כדורגל. תקבל רשימת 
 - keep: true רק אם הידיעה עוסקת ישירות בכדורגל גברים של אחת הקבוצות במעקב (כולל נבחרת ישראל ושחקנים ישראלים בחו"ל). ענפים אחרים (כדורסל וכו') - false. אם אי אפשר לדעת מהכותרת לבד - true.
 - team: המפתח (key) של הקבוצה המרכזית מהרשימה, או null.
 - dup: המספר של ידיעה מרשימת "כבר נשלחו" אם זו אותה ידיעה בדיוק (גם אם בשפה אחרת או ממקור אחר), אחרת null. עדכון חדש באותו נושא אינו כפילות.
+בתוך ערכי טקסט אל תשתמש במירכאות רגילות (\"). בקיצורים עבריים כתוב גרשיים עבריים: ת״א, בית״ר, פ״ת.
 החזר JSON בלבד: {"items":[{"n":1,"keep":true,"team":"key","dup":null}]}"""
 
 
@@ -126,6 +137,7 @@ SUMMARY_SYSTEM = """אתה עורך חדשות כדורגל שכותב בעבר�
 7. category: אחד מ: transfer, injury, result, lineup, coach, quote, official, other.
 8. cited_source: אם הכתבה מצטטת דיווח של גוף תקשורת אחר (למשל "לפי המארקה") - שם הגוף, אחרת null.
 9. dup: אם זו אותה ידיעה בדיוק כמו אחת מרשימת "כבר נשלחו" (גם אם ממקור אחר או בשפה אחרת) - המספר שלה, אחרת null. עדכון חדש באותו נושא אינו כפילות.
+בתוך ערכי טקסט אל תשתמש במירכאות רגילות (\"). בקיצורים עבריים כתוב גרשיים עבריים: ת״א, בית״ר, פ״ת.
 החזר JSON בלבד: {"relevant":true,"team":"key או null","tier":2,"category":"transfer","title":"כותרת קצרה בעברית","summary":"...","partial":false,"cited_source":null,"dup":null}"""
 
 

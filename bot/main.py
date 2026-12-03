@@ -85,10 +85,14 @@ def run(log=print, deps=None):
         queue = list(direct)
         if unsure and now - state.get("last_triage", 0) >= TRIAGE_INTERVAL and state["triages"] < DAILY_TRIAGES:
             batch = unsure[:TRIAGE_BATCH]
-            verdicts = d["triage"](batch, teams, state["sent"][-20:], log)
-            called = True
-            state["triages"] += 1
             state["last_triage"] = now
+            try:
+                verdicts = d["triage"](batch, teams, state["sent"][-20:], log)
+                state["triages"] += 1
+            except llm.LLMUnavailable as e:
+                verdicts = []  # מיון נכשל - לא עוצרים את הסיכומים של ידיעות עם שם קבוצה בכותרת
+                log(f"[run] triage failed, continuing with direct items: {e}")
+            called = True
             for it, v in zip(batch, verdicts):
                 if not v.get("keep", True) or v.get("dup"):
                     st.mark_seen(state, it)
