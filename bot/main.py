@@ -12,9 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_PATH = os.environ.get("STATE_PATH", os.path.join(ROOT, "state.json"))
 
 # המכסות נגזרות מהשכבה החינמית של Groq (כ-200 אלף טוקנים ביום). אפשר לשנות דרך משתני סביבה.
-DAILY_SUMMARIES = int(os.environ.get("DAILY_SUMMARIES", "70"))
+DAILY_SUMMARIES = int(os.environ.get("DAILY_SUMMARIES", "110"))
 DAILY_TRIAGES = int(os.environ.get("DAILY_TRIAGES", "70"))
-SUMMARIES_PER_RUN = int(os.environ.get("SUMMARIES_PER_RUN", "5"))
+SUMMARIES_PER_RUN = int(os.environ.get("SUMMARIES_PER_RUN", "8"))
 TRIAGE_INTERVAL = int(os.environ.get("TRIAGE_INTERVAL", "900"))  # מיון כותרות לכל היותר פעם ב-15 דקות
 TRIAGE_BATCH = 40
 MAX_AGE = 12 * 3600          # ידיעה ישנה מזה לא נשלחת
