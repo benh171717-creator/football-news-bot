@@ -22,7 +22,13 @@
     {"name": "L'Équipe", "type": "rss", "url": "https://dwh.lequipe.fr/api/edito/rss?path=/Football/", "lang": "fr", "prefilter": true, "enabled": true},
     {"name": "RMC Sport", "type": "rss", "url": "https://rmcsport.bfmtv.com/rss/football/", "lang": "fr", "prefilter": true, "enabled": true},
 
-    {"name": "kicker", "type": "rss", "url": "https://newsfeed.kicker.de/news/bundesliga", "lang": "de", "prefilter": true, "enabled": true}
+    {"name": "kicker", "type": "rss", "url": "https://newsfeed.kicker.de/news/bundesliga", "lang": "de", "prefilter": true, "enabled": true},
+    {"name": "ESPN FC", "type": "rss", "url": "https://www.espn.com/espn/rss/soccer/news", "lang": "en", "prefilter": true, "enabled": true},
+    {"name": "Foot Mercato", "type": "rss", "url": "https://www.footmercato.net/flux-rss", "lang": "fr", "prefilter": true, "enabled": true},
+    {"name": "Sport", "type": "rss", "url": "https://www.sport.es/es/rss/barca/rss.xml", "lang": "es", "prefilter": false, "team_hint": "barcelona", "enabled": true},
+    {"name": "Marca", "type": "rss", "url": "https://e00-marca.uecdn.es/rss/portada.xml", "lang": "es", "prefilter": true, "enabled": true},
+    {"name": "kicker", "type": "rss", "url": "https://newsfeed.kicker.de/news/aktuell", "lang": "de", "prefilter": true, "enabled": true},
+    {"name": "The Independent", "type": "rss", "url": "https://www.independent.co.uk/sport/football/rss", "lang": "en", "prefilter": true, "enabled": true}
   ],
   "_telegram_example": {"name": "שם העיתונאי", "type": "telegram", "url": "https://t.me/s/CHANNEL_NAME", "lang": "he", "prefilter": false, "enabled": true}
 }
