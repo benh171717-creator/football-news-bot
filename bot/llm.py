@@ -15,24 +15,30 @@ class LLMUnavailable(Exception):
     """אין מודל זמין כרגע (מכסה נגמרה או אין מפתח). הפריטים יחכו לריצה הבאה."""
 
 
+def _groq_post(key, payload):
+    return requests.post(GROQ_URL, headers={"Authorization": f"Bearer {key}"}, json=payload, timeout=60)
+
+
 def _groq(system, user):
     key = os.environ.get("GROQ_API_KEY")
     if not key:
         raise LLMUnavailable("no GROQ_API_KEY")
-    r = requests.post(
-        GROQ_URL,
-        headers={"Authorization": f"Bearer {key}"},
-        json={
-            "model": GROQ_MODEL,
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-            "temperature": 0.1,
-            "response_format": {"type": "json_object"},
-        },
-        timeout=60,
-    )
+    payload = {
+        "model": GROQ_MODEL,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+        "temperature": 0.1,
+        "response_format": {"type": "json_object"},
+    }
+    r = _groq_post(key, payload)
+    if r.status_code == 400:
+        # מצב JSON של Groq נכשל לפעמים (json_validate_failed). מנסים שוב בלי, ומחלצים את ה-JSON מהטקסט
+        print(f"[llm] groq 400: {r.text[:300]}")
+        payload.pop("response_format")
+        r = _groq_post(key, payload)
     if r.status_code in (429, 500, 502, 503):
         raise LLMUnavailable(f"groq {r.status_code}")
-    r.raise_for_status()
+    if not r.ok:
+        raise LLMUnavailable(f"groq {r.status_code}: {r.text[:300]}")
     return r.json()["choices"][0]["message"]["content"]
 
 
@@ -56,12 +62,24 @@ def _gemini(system, user):
     return r.json()["candidates"][0]["content"]["parts"][0]["text"]
 
 
+def _parse_json(text):
+    """מחלץ את אובייקט ה-JSON הראשון מהתשובה, גם אם המודל הוסיף טקסט או ```json מסביב."""
+    text = text.strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        start, end = text.find("{"), text.rfind("}")
+        if start == -1 or end <= start:
+            raise
+        return json.loads(text[start:end + 1])
+
+
 def call_json(system, user, log=print):
     """מחזיר dict. מנסה Groq ואז Gemini; אם שניהם לא זמינים זורק LLMUnavailable."""
     last = None
     for name, fn in (("groq", _groq), ("gemini", _gemini)):
         try:
-            return json.loads(fn(system, user))
+            return _parse_json(fn(system, user))
         except LLMUnavailable as e:
             last = e
             log(f"[llm] {name} unavailable: {e}")
