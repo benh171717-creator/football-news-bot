@@ -1,6 +1,7 @@
 """ריצה אחת של הבוט: איסוף -> סינון -> מיון כותרות -> סיכום -> שליחה. מופעל כל 5 דקות."""
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timedelta
@@ -20,6 +21,9 @@ TRIAGE_BATCH = 40
 MAX_AGE = 12 * 3600          # ידיעה ישנה מזה לא נשלחת
 PAUSE = int(os.environ.get("LLM_PAUSE", "20"))  # מגבלת טוקנים לדקה
 MIN_ARTICLE_CHARS = 400  # כתבה בלי מספיק טקסט (חומת תשלום, דף וידאו) לא נשלחת - רק כתבות עם תוכן של ממש
+
+
+BASKETBALL_RE = re.compile(r"כדורסל|BeBasket|basketball|נקודות למשחק|ריבאונד|יורוליג|euroleague|\bNBA\b", re.I)  # תוכן כדורסל גם כשהכתובת נראית תקינה
 
 
 def is_stale(date_str, now=None):
@@ -162,6 +166,10 @@ def run(log=print, deps=None):
             if len(it.get("text") or "") < MIN_ARTICLE_CHARS:
                 st.mark_seen(state, it)
                 log(f"[run] skip thin article: {it['title'][:60]}")
+                continue
+            if BASKETBALL_RE.search((it.get("text") or "")[:3000] + " " + it["title"]):
+                st.mark_seen(state, it)
+                log(f"[run] skip basketball content: {it['title'][:60]}")
                 continue
             res = d["summarize"](it, teams, state["sent"][-15:], log)
             called = True
