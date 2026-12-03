@@ -66,7 +66,7 @@ def load_cfg(name):
 
 def run(log=print, deps=None):
     d = {"fetch_all": fetch.fetch_all, "article": fetch.fetch_article_text, "triage": llm.triage,
-         "summarize": llm.summarize, "send": telegram.send, "pause": llm.pause}
+         "summarize": llm.summarize, "send": telegram.send, "pause": llm.pause, "dedupe": llm.is_duplicate}
     d.update(deps or {})
 
     teams_cfg, sources = load_cfg("teams.json"), load_cfg("sources.json")["sources"]
@@ -178,8 +178,17 @@ def run(log=print, deps=None):
                 continue  # למשל מארסיי/מונאקו: רק "חשוב"
             if res.get("partial") or not (res.get("title") and res.get("summary")):
                 continue
-            d["send"](telegram.format_message(it, res, team["name"]), silent=(tier == 3))
-            st.record_sent(state, it, res)
+            day_ago = time.time() - 86400
+            recent = [x for x in state["sent"] if x["ts"] > day_ago][-25:]
+            try:
+                if recent and d["dedupe"](res, recent, log):
+                    log(f"[run] skip duplicate event: {res['title'][:60]}")
+                    continue
+            except llm.LLMUnavailable as e:
+                log(f"[run] dedupe check failed, sending anyway: {e}")
+            msg = telegram.format_message(it, res, team["name"])
+            d["send"](msg, silent=(tier == 3))
+            st.record_sent(state, it, res, msg)
             sent_count += 1
     except llm.LLMUnavailable as e:
         log(f"[run] model unavailable, remaining items wait for next run: {e}")
