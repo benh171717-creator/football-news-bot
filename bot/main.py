@@ -3,6 +3,8 @@ import json
 import os
 import sys
 import time
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 from . import fetch, filters, llm, state as st, telegram
 
@@ -17,6 +19,21 @@ TRIAGE_INTERVAL = int(os.environ.get("TRIAGE_INTERVAL", "900"))  # מיון כו
 TRIAGE_BATCH = 40
 MAX_AGE = 12 * 3600          # ידיעה ישנה מזה לא נשלחת
 PAUSE = int(os.environ.get("LLM_PAUSE", "20"))  # מגבלת טוקנים לדקה
+
+
+def is_stale(date_str, now=None):
+    """כתבה שתאריך הפרסום שלה לפני היום (שעון ישראל) נחשבת ישנה. אחרי חצות סולחים על אתמול עד 02:00."""
+    if not date_str:
+        return False
+    now = now or datetime.now(ZoneInfo("Asia/Jerusalem"))
+    today = now.date()
+    try:
+        d = datetime.strptime(date_str[:10], "%Y-%m-%d").date()
+    except ValueError:
+        return False
+    if d >= today:
+        return False
+    return not (d == today - timedelta(days=1) and now.hour < 2)
 
 
 def load_cfg(name):
@@ -108,7 +125,12 @@ def run(log=print, deps=None):
             if called:
                 d["pause"](PAUSE)
             if not it.get("text"):
-                it["text"] = d["article"](it["url"])
+                got = d["article"](it["url"])
+                it["text"], pub = got if isinstance(got, tuple) else (got, None)
+                if is_stale(pub):
+                    st.mark_seen(state, it)  # ידיעה ישנה שהופיעה שוב בעמוד הבית - לא שולחים ולא מבזבזים מכסה
+                    log(f"[run] skip stale ({pub}): {it['title'][:60]}")
+                    continue
             res = d["summarize"](it, teams, state["sent"][-15:], log)
             called = True
             state["summaries"] += 1

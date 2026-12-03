@@ -123,12 +123,13 @@ def fetch_all(sources, log=print):
 
 
 def fetch_article_text(url, max_chars=2500):
-    """מושך את גוף הכתבה. מחזיר מחרוזת ריקה אם אין גישה (חומת תשלום, חסימה)."""
+    """מושך את גוף הכתבה ואת תאריך הפרסום (YYYY-MM-DD או None). טקסט ריק אם אין גישה."""
     import trafilatura
 
     try:
         html = _get(url).text
     except Exception:
-        return ""
+        return "", None
     text = trafilatura.extract(html, include_comments=False, include_tables=False) or ""
-    return text[:max_chars]
+    meta = trafilatura.extract_metadata(html)
+    return text[:max_chars], (meta.date if meta and meta.date else None)
