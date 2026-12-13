@@ -185,7 +185,7 @@ def run(log=print, deps=None):
             vmsg = (f"verdict: relevant={res.get('relevant')} sport={res.get('sport')} team={res.get('team')} "
                     f"tier={res.get('tier')} dup={res.get('dup')} partial={res.get('partial')} | {it['title'][:50]}")
             log("[run] " + vmsg)
-            state["debug"] = (state.get("debug", []) + [vmsg])[-30:]
+            state["debug"] = ([x for x in state.get("debug", []) if "send failed: No connection" not in x] + [vmsg])[-30:]
             if res.get("sport", "football") != "football":
                 continue  # כדורסל וענפים אחרים לא נשלחים, גם אם שם המועדון זהה
             if not res.get("relevant") or res.get("dup") or team is None or tier not in (1, 2, 3):
@@ -206,7 +206,7 @@ def run(log=print, deps=None):
             try:
                 d["send"](msg, silent=(tier == 3))
             except Exception as e:  # כשל בשליחה לא מפיל את הריצה ונרשם ב-debug
-                err = f"send failed: {str(e)[:200]} | {it['title'][:40]}"
+                err = f"send failed: {type(e).__name__} | {it['title'][:40]}"  # בלי טקסט השגיאה: הוא יכול להכיל את הטוקן
                 log("[run] " + err)
                 state["debug"] = (state.get("debug", []) + [err])[-30:]
                 continue
