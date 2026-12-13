@@ -177,7 +177,12 @@ def run(log=print, deps=None):
             st.mark_seen(state, it)
 
             team = by_key.get(res.get("team"))
-            tier = res.get("tier")
+            try:
+                tier = int(res.get("tier"))  # מודלים מסוימים מחזירים "2" כמחרוזת
+            except (TypeError, ValueError):
+                tier = None
+            log(f"[run] verdict: relevant={res.get('relevant')} sport={res.get('sport')} team={res.get('team')} "
+                f"tier={res.get('tier')} dup={res.get('dup')} partial={res.get('partial')} | {it['title'][:50]}")
             if res.get("sport", "football") != "football":
                 continue  # כדורסל וענפים אחרים לא נשלחים, גם אם שם המועדון זהה
             if not res.get("relevant") or res.get("dup") or team is None or tier not in (1, 2, 3):
