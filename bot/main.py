@@ -181,6 +181,7 @@ def run(log=print, deps=None):
                 tier = int(res.get("tier"))  # מודלים מסוימים מחזירים "2" כמחרוזת
             except (TypeError, ValueError):
                 tier = None
+            res["tier"] = tier  # format_message משתמש ב-res["tier"] כמפתח - חייב להיות מספר
             vmsg = (f"verdict: relevant={res.get('relevant')} sport={res.get('sport')} team={res.get('team')} "
                     f"tier={res.get('tier')} dup={res.get('dup')} partial={res.get('partial')} | {it['title'][:50]}")
             log("[run] " + vmsg)
@@ -202,7 +203,13 @@ def run(log=print, deps=None):
             except llm.LLMUnavailable as e:
                 log(f"[run] dedupe check failed, sending anyway: {e}")
             msg = telegram.format_message(it, res, team["name"])
-            d["send"](msg, silent=(tier == 3))
+            try:
+                d["send"](msg, silent=(tier == 3))
+            except Exception as e:  # כשל בשליחה לא מפיל את הריצה ונרשם ב-debug
+                err = f"send failed: {str(e)[:200]} | {it['title'][:40]}"
+                log("[run] " + err)
+                state["debug"] = (state.get("debug", []) + [err])[-30:]
+                continue
             st.record_sent(state, it, res, msg)
             sent_count += 1
     except llm.LLMUnavailable as e:
