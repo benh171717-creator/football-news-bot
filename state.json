@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"786712aa4f44cb04": 1796574279.9507458,
-"f8df7155dcbd5b83": 1796574280.1592274,
-"c1c45c2351b425c3": 1796574280.1592302,
-"15be1515c438cca4": 1796574280.159233,
-"d7d622c9bd1f7ff4": 1796574280.1592338,
-"f9f1e5cff9646bde": 1796574286.6307108,
-"2ca32b8d2c85a095": 1796574286.6307125,
 "c1b0d40e9c2fd29d": 1796574920.0404227,
 "bf79dc6d34b8c91a": 1796574920.0404267,
 "e3c9c737bf2ccbd7": 1796574920.040431,
@@ -5534,11 +5527,19 @@
 "99d718790cbae44c": 1797178722.8753974,
 "d808a93be0b71595": 1797178722.8753986,
 "ae85f1d779049691": 1797178722.875402,
-"301d36e1057fe616": 1797178747.4105659
+"301d36e1057fe616": 1797178747.4105659,
+"406a4b5813da10b7": 1797179360.3879504,
+"6070d765073db041": 1797179360.387954,
+"7ba1acef165dc7e5": 1797179360.3879564,
+"f71d175a2f8768f0": 1797179360.3879578,
+"4e0518fc2a958794": 1797179360.3879592,
+"23425dc713256cc4": 1797179360.38796,
+"28479e9af468f895": 1797179364.0997846,
+"afc88d5ff66914ca": 1797179386.1084998
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 47,
+"summaries": 49,
 "triages": 41,
 "last_triage": 1797178722.6667936,
 "debug": [
@@ -5558,6 +5559,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים בעקבות הזכייה באליפות המזרח: המענק ה\"שמן",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שרון תמם המועמדת המובילה לתפקיד מנכ\"לית הפועל תל א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל קטן בטוח: השחקנים שמכבי חיפה צריכה להחתים",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כוכב העבר של מכבי חיפה הצהיר: \"אם זה קורה"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כוכב העבר של מכבי חיפה הצהיר: \"אם זה קורה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בשערים ליגה אנגלית באנגליה התרשמו מארסנל: \"יכו",
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | מכת פציעות בהפועל חיפה: מצבם של דור מלול ודיאקיטה "
 ]
 }
