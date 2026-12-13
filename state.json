@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b58d5b6ba9885e3c": 1796578051.3841395,
-"a4560b2a6bb37fc0": 1796578051.3842888,
-"4a08909a175fd9b5": 1796578051.6111145,
-"7fe9dae23bac7dbb": 1796578051.611119,
-"9b7fbc43dd044dd6": 1796578051.611121,
-"e0c58db9eb50f1d0": 1796578051.6111212,
 "d6def2dbec7fde2d": 1796578692.945656,
 "6edfa79bfbcd72e9": 1796578693.1713614,
 "86479bc505bd973b": 1796578693.1713648,
@@ -5540,11 +5534,27 @@
 "771c3da1efe2f580": 1797182556.1107898,
 "1ee5c61f942a1c9f": 1797182556.1107907,
 "68864cc214da0f86": 1797182556.1107914,
-"69a406ea42ebf0e6": 1797182578.185008
+"69a406ea42ebf0e6": 1797182578.185008,
+"75afb84ec0369799": 1797183211.3107584,
+"08fc2f46ecb5117d": 1797183211.3108366,
+"3a4f5d8ca8239649": 1797183211.3109288,
+"3ae3ae395a6d48a7": 1797183211.3110557,
+"04610063b2354a9a": 1797183211.3110576,
+"e0adc86a83b14467": 1797183211.4689097,
+"04d7419cc45cab00": 1797183211.4689124,
+"2afe8d0d866fe13c": 1797183211.468913,
+"4ffa98bc66d24707": 1797183211.4689143,
+"0114aea977943bb2": 1797183211.4689155,
+"d3d13ffb4147b4ae": 1797183211.468917,
+"757a0542b4f8ab43": 1797183211.4689193,
+"f022740e018b80d2": 1797183211.4689202,
+"0d7aa615fb479f9d": 1797183211.4689212,
+"ed0f6fc2985936cf": 1797183211.4689214,
+"7f4817ec660b402b": 1797183215.2315626
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 56,
+"summaries": 57,
 "triages": 44,
 "last_triage": 1797182553.4470267,
 "debug": [
@@ -5573,6 +5583,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 12:11 ברצלונה בדרך לשיא בלתי נתפס? מספרי הכיבושים ",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | הבקשה של הפועל פ\"ת לקיים דיון נוסף נדחתה",
 "verdict: relevant=True sport=football team=arsenal tier=2 dup=None partial=False | ליגה אנגלית ארסנל נשמה לרווחה: \"הראינו אופי אחרי ש",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"אלמוג כהן טעה בגדול. למנות אותו למנהל מק"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"אלמוג כהן טעה בגדול. למנות אותו למנהל מק",
+"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | ליגת העל הפועל פתח תקוה נדחתה שוב על ידי בית הדין "
 ]
 }
