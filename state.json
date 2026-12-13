@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5029ebb8836b1acf": 1796588126.9432285,
-"93e8aeb96ea9c752": 1796588127.1054544,
-"b7b322faab002a77": 1796588127.1054573,
 "ab7cab87b3601174": 1796588763.1148818,
 "bc055e0f3d7e7ebc": 1796588763.2773938,
 "39305d2a9ec257fe": 1796588763.2773957,
@@ -5607,7 +5604,12 @@
 "4169430a55a263fb": 1797192897.7704992,
 "24cad7f4789ca01c": 1797192897.7705019,
 "39f1eba1d1144e0a": 1797192897.7705038,
-"f99a49bf0c7466e0": 1797192897.8165052
+"f99a49bf0c7466e0": 1797192897.8165052,
+"a951bf4294b0dcbe": 1797193508.7429264,
+"f8c7616423439d06": 1797193508.7431817,
+"b9b1aa6dd5eaaeff": 1797193508.743274,
+"1258a794846d6983": 1797193508.8611119,
+"5fbaf44c44c391fc": 1797193510.6302402
 },
 "sent": [
 {
@@ -5658,8 +5660,8 @@
 ],
 "day": "2026-12-13",
 "summaries": 110,
-"triages": 51,
-"last_triage": 1797192285.4374213,
+"triages": 52,
+"last_triage": 1797193508.7428021,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carton jaune insolite lors de Lorient-Lille: le ge",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La 'generación Tunkara' tendrá más oportunidades",
