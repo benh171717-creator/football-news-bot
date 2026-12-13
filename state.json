@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2a774b6bd7f901c1": 1796577433.381785,
-"461e5b5cec269ad0": 1796577433.3817883,
-"659ff5cd2dc72dfc": 1796577433.611088,
-"380891551d0903f4": 1796577433.611091,
-"b2bcfbccc71b30ee": 1796577433.6110916,
-"7e8beade9c74238e": 1796577433.6110923,
-"9aa2e25b03fbfd21": 1796577433.611094,
-"b9f396218fd85c3c": 1796577433.6110957,
-"27bb6686d580f0ef": 1796577433.747886,
 "b58d5b6ba9885e3c": 1796578051.3841395,
 "a4560b2a6bb37fc0": 1796578051.3842888,
 "4a08909a175fd9b5": 1796578051.6111145,
@@ -5539,13 +5530,23 @@
 "ad487556482cbbd7": 1797181301.167993,
 "54e5b92b2eda3505": 1797181323.059077,
 "75d02c43f1842dbe": 1797181937.785124,
-"07971fa318399287": 1797181941.4752536
+"07971fa318399287": 1797181941.4752536,
+"e9ee19adbde75074": 1797182553.6529086,
+"02f30cce729335f7": 1797182553.6529133,
+"261a0dc0be187b89": 1797182553.6529155,
+"82a5c4811bbcc36f": 1797182553.6529162,
+"fe1bfdcb4c871066": 1797182556.110784,
+"87a118e1af55a943": 1797182556.1107867,
+"771c3da1efe2f580": 1797182556.1107898,
+"1ee5c61f942a1c9f": 1797182556.1107907,
+"68864cc214da0f86": 1797182556.1107914,
+"69a406ea42ebf0e6": 1797182578.185008
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 55,
-"triages": 43,
-"last_triage": 1797181253.1564536,
+"summaries": 56,
+"triages": 44,
+"last_triage": 1797182553.4470267,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
@@ -5571,6 +5572,7 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי תל אביב סירב להצעה מהפועל ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 12:11 ברצלונה בדרך לשיא בלתי נתפס? מספרי הכיבושים ",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | הבקשה של הפועל פ\"ת לקיים דיון נוסף נדחתה",
-"verdict: relevant=True sport=football team=arsenal tier=2 dup=None partial=False | ליגה אנגלית ארסנל נשמה לרווחה: \"הראינו אופי אחרי ש"
+"verdict: relevant=True sport=football team=arsenal tier=2 dup=None partial=False | ליגה אנגלית ארסנל נשמה לרווחה: \"הראינו אופי אחרי ש",
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"אלמוג כהן טעה בגדול. למנות אותו למנהל מק"
 ]
 }
