@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"536cbb90f39f44fc": 1796571146.4966633,
-"da86216346803bb8": 1796571146.7770169,
 "f945d74eba70cb03": 1796571768.0683947,
 "7f36f27502f18d3e": 1796571768.0683994,
 "f7f23aa46dd39874": 1796571774.4432027,
@@ -5521,13 +5519,23 @@
 "6739c3237033bb78": 1797175506.0843759,
 "fea1804240e51dd2": 1797175527.4634345,
 "bbedb2fce81d64ab": 1797175548.7071507,
-"c361ff203b11d664": 1797175569.7603006
+"c361ff203b11d664": 1797175569.7603006,
+"401d277429ce1046": 1797176183.8060718,
+"070730a2fdc26fb1": 1797176183.8060775,
+"ce824b2c81e9d3b4": 1797176183.806079,
+"9dd1507b4f391c3a": 1797176183.8060808,
+"ef591ce4d7898ff6": 1797176183.8060818,
+"d4db9545c817c49e": 1797176186.6853712,
+"04f79c7149e1978f": 1797176186.6853757,
+"3b324892256b1144": 1797176186.6853764,
+"afa28646421557c1": 1797176186.6853776,
+"6b003fdebdca0072": 1797176208.9995856
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 41,
-"triages": 38,
-"last_triage": 1797174756.3579452,
+"summaries": 42,
+"triages": 39,
+"last_triage": 1797176183.6103091,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
@@ -5539,6 +5547,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שער נפלא של גרימלדו לא מנע משחק 4 ברצף ללא ניצחון.",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | לא הולאנד ולא גברדיול: אלה כוכבי סיטי שברצלונה סימ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City, Algérie : rien ne va plus pour Ra",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Coventry vs Aston Villa team news LIVE!"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Coventry vs Aston Villa team news LIVE!",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל בן חיים: \"היינו טובים מב\"ש באליפות שלהם. "
 ]
 }
