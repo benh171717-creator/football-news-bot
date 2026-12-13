@@ -8,8 +8,8 @@ import requests
 
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
-GROQ_FALLBACK_MODEL = os.environ.get("GROQ_FALLBACK_MODEL", "llama-3.3-70b-versatile")
-GROQ_FALLBACK2_MODEL = os.environ.get("GROQ_FALLBACK2_MODEL", "meta-llama/llama-4-scout-17b-16e-instruct")
+GROQ_FALLBACK_MODEL = os.environ.get("GROQ_FALLBACK_MODEL", "openai/gpt-oss-20b")
+GROQ_FALLBACK2_MODEL = os.environ.get("GROQ_FALLBACK2_MODEL", "qwen/qwen3-32b")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
@@ -33,7 +33,7 @@ def _groq(system, user, model=None):
         "response_format": {"type": "json_object"},
     }
     if "gpt-oss" in payload["model"]:
-        payload["reasoning_effort"] = "medium"  # חשיבה מעמיקה יותר = פחות טעויות ופרטים מומצאים
+        payload["reasoning_effort"] = os.environ.get("GROQ_REASONING", "low")  # חשיבה מעמיקה יותר = פחות טעויות ופרטים מומצאים
     r = _groq_post(key, payload)
     if r.status_code == 400:
         # מצב JSON של Groq נכשל לפעמים (json_validate_failed). מנסים שוב בלי, ומחלצים את ה-JSON מהטקסט
@@ -41,7 +41,7 @@ def _groq(system, user, model=None):
         payload.pop("response_format")
         r = _groq_post(key, payload)
     if r.status_code in (429, 500, 502, 503):
-        raise LLMUnavailable(f"groq {r.status_code}")
+        raise LLMUnavailable(f"groq {r.status_code}: {r.text[:200]}")
     if not r.ok:
         raise LLMUnavailable(f"groq {r.status_code}: {r.text[:300]}")
     return r.json()["choices"][0]["message"]["content"]
