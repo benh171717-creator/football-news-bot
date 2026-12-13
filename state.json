@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"28b2e73887f87e53": 1796579311.6494222,
-"e7f2d0b6bc68d551": 1796579311.880242,
-"bc3fd440db155a14": 1796579311.8802462,
-"e1e441baa440aaa5": 1796579311.8802469,
-"30bf6a7d6500f9b2": 1796579311.8802488,
-"a4e0408a76243f8a": 1796579311.8802493,
 "5f66ffd3c0b821e5": 1796579953.028431,
 "aa993ac5c7b3c07a": 1796579953.0284345,
 "efcebafa19599754": 1796579953.0284364,
@@ -5554,11 +5548,16 @@
 "23c759b80c613d58": 1797183830.4378772,
 "e88c990bd38c1c5b": 1797183830.4378798,
 "00c560d19d33bc70": 1797183830.4378805,
-"3a5bb7ce7be1f5c1": 1797183852.21887
+"3a5bb7ce7be1f5c1": 1797183852.21887,
+"0c43ab10ba2f16f4": 1797184466.4869223,
+"1bad1729f2717ba5": 1797184466.4869256,
+"feaf1b3f6e5474ff": 1797184466.486928,
+"67b8525281497b80": 1797184466.486929,
+"33ab2e7894275b2b": 1797184469.3327427
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 58,
+"summaries": 59,
 "triages": 45,
 "last_triage": 1797183827.9886518,
 "debug": [
@@ -5589,6 +5588,7 @@
 "verdict: relevant=True sport=football team=arsenal tier=2 dup=None partial=False | ליגה אנגלית ארסנל נשמה לרווחה: \"הראינו אופי אחרי ש",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"אלמוג כהן טעה בגדול. למנות אותו למנהל מק",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | ליגת העל הפועל פתח תקוה נדחתה שוב על ידי בית הדין ",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים בדרך למהלך מפתיע במיוחד? \"זה עלה בשי"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים בדרך למהלך מפתיע במיוחד? \"זה עלה בשי",
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ליגה ספרדית חדשות טובות לברצלונה: ההתקדמות בתהליך "
 ]
 }
