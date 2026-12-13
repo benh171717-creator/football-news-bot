@@ -1,21 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f9fa40c26c1d3d84": 1796576789.6831093,
-"a5ffefe21ffa314b": 1796576789.683112,
-"2e230029ae372dcd": 1796576789.6832905,
-"ebff84146c97dd3f": 1796576789.90438,
-"7323298b939592ff": 1796576789.9043825,
-"5645b5ba1f6cc32a": 1796576789.9043837,
-"2283c75571c4ff1b": 1796576789.9043865,
-"c9175326f386a4fe": 1796576799.238941,
-"0598aea1a759d604": 1796576799.2389488,
-"ae8d1f37d2b0cd12": 1796576799.2389524,
-"1579ae2da0a7e7b0": 1796576799.2389529,
-"b3960a3d8cac289e": 1796576799.2389543,
-"1694d6816e854cec": 1796576799.238955,
-"d1a639ceb63d7431": 1796576799.2389574,
-"4ea82082635a608f": 1796576799.2389581,
 "2a774b6bd7f901c1": 1796577433.381785,
 "461e5b5cec269ad0": 1796577433.3817883,
 "659ff5cd2dc72dfc": 1796577433.611088,
@@ -5552,11 +5537,13 @@
 "1fdabb76506dce47": 1797181256.2801676,
 "4fe78ef3b4e5905a": 1797181278.2403045,
 "ad487556482cbbd7": 1797181301.167993,
-"54e5b92b2eda3505": 1797181323.059077
+"54e5b92b2eda3505": 1797181323.059077,
+"75d02c43f1842dbe": 1797181937.785124,
+"07971fa318399287": 1797181941.4752536
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 54,
+"summaries": 55,
 "triages": 43,
 "last_triage": 1797181253.1564536,
 "debug": [
@@ -5583,6 +5570,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל תלונות קשות במכבי נתניה: \"אוהדי בני סכנין",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי תל אביב סירב להצעה מהפועל ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 12:11 ברצלונה בדרך לשיא בלתי נתפס? מספרי הכיבושים ",
-"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | הבקשה של הפועל פ\"ת לקיים דיון נוסף נדחתה"
+"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | הבקשה של הפועל פ\"ת לקיים דיון נוסף נדחתה",
+"verdict: relevant=True sport=football team=arsenal tier=2 dup=None partial=False | ליגה אנגלית ארסנל נשמה לרווחה: \"הראינו אופי אחרי ש"
 ]
 }
