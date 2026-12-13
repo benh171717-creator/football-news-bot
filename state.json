@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d34c3b76d717047e": 1796573664.0776305,
-"31978fc544ac9df5": 1796573664.077634,
-"68a2c927592f4908": 1796573664.0776348,
-"0994a2220226d970": 1796573664.0776355,
 "786712aa4f44cb04": 1796574279.9507458,
 "f8df7155dcbd5b83": 1796574280.1592274,
 "c1c45c2351b425c3": 1796574280.1592302,
@@ -5529,13 +5525,22 @@
 "103b0522effbad2d": 1797177441.599984,
 "04fa5123bba8484d": 1797177466.0399158,
 "008e461712e39138": 1797177488.8126872,
-"eb4c0e4ad5f658a3": 1797178105.815615
+"eb4c0e4ad5f658a3": 1797178105.815615,
+"88ebf17153162bce": 1797178722.6672094,
+"fb9cf3bb8d749a7b": 1797178722.8753917,
+"95c8ac3127ced700": 1797178722.875394,
+"6eeb6dab41e01e3e": 1797178722.8753948,
+"0d939dcc8d97a6c6": 1797178722.8753958,
+"99d718790cbae44c": 1797178722.8753974,
+"d808a93be0b71595": 1797178722.8753986,
+"ae85f1d779049691": 1797178722.875402,
+"301d36e1057fe616": 1797178747.4105659
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 46,
-"triages": 40,
-"last_triage": 1797177441.3999,
+"summaries": 47,
+"triages": 41,
+"last_triage": 1797178722.6667936,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
@@ -5552,6 +5557,7 @@
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שני, ספורט2 ליגת העל מכה להפועל חיפה: שני שחקני מפ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים בעקבות הזכייה באליפות המזרח: המענק ה\"שמן",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שרון תמם המועמדת המובילה לתפקיד מנכ\"לית הפועל תל א",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל קטן בטוח: השחקנים שמכבי חיפה צריכה להחתים"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל קטן בטוח: השחקנים שמכבי חיפה צריכה להחתים",
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כוכב העבר של מכבי חיפה הצהיר: \"אם זה קורה"
 ]
 }
