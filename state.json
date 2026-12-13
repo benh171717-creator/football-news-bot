@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f945d74eba70cb03": 1796571768.0683947,
-"7f36f27502f18d3e": 1796571768.0683994,
-"f7f23aa46dd39874": 1796571774.4432027,
-"e15217ff7671e279": 1796571774.4432046,
-"b7d5f98cb2c6c011": 1796571774.4432054,
 "7f6f640936179a75": 1796572408.539735,
 "25ffb26a8a30c981": 1796572408.5397396,
 "c69c0f6050c6d6f5": 1796572408.5397422,
@@ -5529,11 +5524,19 @@
 "04f79c7149e1978f": 1797176186.6853757,
 "3b324892256b1144": 1797176186.6853764,
 "afa28646421557c1": 1797176186.6853776,
-"6b003fdebdca0072": 1797176208.9995856
+"6b003fdebdca0072": 1797176208.9995856,
+"d0b364a5bef9bd4f": 1797176823.3138056,
+"827f9afd77092583": 1797176823.31381,
+"6ca5c37606494f49": 1797176823.3138113,
+"692b8872b5ff0fe6": 1797176823.3138123,
+"0940305629ef497d": 1797176823.3138125,
+"82aa2f63d38ff10b": 1797176823.3138132,
+"bfa02a614b034b0e": 1797176823.3138154,
+"4afb017587f6169a": 1797176826.6592796
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 42,
+"summaries": 43,
 "triages": 39,
 "last_triage": 1797176183.6103091,
 "debug": [
@@ -5548,6 +5551,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | לא הולאנד ולא גברדיול: אלה כוכבי סיטי שברצלונה סימ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City, Algérie : rien ne va plus pour Ra",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Coventry vs Aston Villa team news LIVE!",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל בן חיים: \"היינו טובים מב\"ש באליפות שלהם. "
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל בן חיים: \"היינו טובים מב\"ש באליפות שלהם. ",
+"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שני, ספורט2 ליגת העל מכה להפועל חיפה: שני שחקני מפ"
 ]
 }
