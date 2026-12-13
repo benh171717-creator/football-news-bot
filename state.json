@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f4f1da253b888972": 1796576172.891376,
-"8357f14d288467b1": 1796576173.1061187,
-"1dc78def867459ed": 1796576173.106122,
-"6d47ccf6868d3e8f": 1796576173.1061225,
-"8b717000b3ace7f3": 1796576173.106124,
-"e8648103996eb613": 1796576173.1061249,
-"a0a34643d5e3fc0e": 1796576173.1061268,
 "f9fa40c26c1d3d84": 1796576789.6831093,
 "a5ffefe21ffa314b": 1796576789.683112,
 "2e230029ae372dcd": 1796576789.6832905,
@@ -5541,13 +5534,31 @@
 "2ddb1ead3258e19d": 1797180637.0371618,
 "53c73c8c770412b4": 1797180637.0371628,
 "a2e09d51089fd546": 1797180637.037163,
-"ddeb176597dbfba1": 1797180640.8592799
+"ddeb176597dbfba1": 1797180640.8592799,
+"4c0998452e4d71cd": 1797181253.1568644,
+"e417c3a5b3097889": 1797181253.3722692,
+"faacf8d8d3a95a8a": 1797181253.3722725,
+"5cfbf69f00f42720": 1797181253.3722732,
+"f91ca7f6a6813ce2": 1797181253.3722754,
+"55c91bc0276082a0": 1797181253.3722768,
+"547e262ceffdac95": 1797181253.372277,
+"5cf62c2dbbd6f384": 1797181253.5579531,
+"8f248f053549ba74": 1797181256.280156,
+"377e98b3d12af5de": 1797181256.2801588,
+"2de109422dc2a600": 1797181256.2801619,
+"c4b65a9aa23feae0": 1797181256.280163,
+"ef994ed9874ed7b5": 1797181256.2801657,
+"d775ee1d302d64b6": 1797181256.2801669,
+"1fdabb76506dce47": 1797181256.2801676,
+"4fe78ef3b4e5905a": 1797181278.2403045,
+"ad487556482cbbd7": 1797181301.167993,
+"54e5b92b2eda3505": 1797181323.059077
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 51,
-"triages": 42,
-"last_triage": 1797179999.030858,
+"summaries": 54,
+"triages": 43,
+"last_triage": 1797181253.1564536,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
@@ -5569,6 +5580,9 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בשערים ליגה אנגלית באנגליה התרשמו מארסנל: \"יכו",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | מכת פציעות בהפועל חיפה: מצבם של דור מלול ודיאקיטה ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי \"הציעה לי שכר כפול\": הכוכב שבחר במכב",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל תלונות קשות במכבי נתניה: \"אוהדי בני סכנין"
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל תלונות קשות במכבי נתניה: \"אוהדי בני סכנין",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי תל אביב סירב להצעה מהפועל ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 12:11 ברצלונה בדרך לשיא בלתי נתפס? מספרי הכיבושים ",
+"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | הבקשה של הפועל פ\"ת לקיים דיון נוסף נדחתה"
 ]
 }
