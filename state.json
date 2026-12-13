@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c1b0d40e9c2fd29d": 1796574920.0404227,
-"bf79dc6d34b8c91a": 1796574920.0404267,
-"e3c9c737bf2ccbd7": 1796574920.040431,
-"997ed8699d80fa88": 1796574920.0404325,
-"6c3b23fc3b862a63": 1796574920.040433,
-"2ab8b653547359bc": 1796574920.040434,
-"62b5a920c3348fe8": 1796574920.3269756,
 "ae48c74e533094cd": 1796575532.2151537,
 "bc5f34535692936f": 1796575532.4256563,
 "a0f01a542f37bf0c": 1796575532.425659,
@@ -5535,13 +5528,29 @@
 "4e0518fc2a958794": 1797179360.3879592,
 "23425dc713256cc4": 1797179360.38796,
 "28479e9af468f895": 1797179364.0997846,
-"afc88d5ff66914ca": 1797179386.1084998
+"afc88d5ff66914ca": 1797179386.1084998,
+"9206314844da5f1f": 1797179999.0310154,
+"29ac60ae4c328366": 1797179999.0312865,
+"f1e1dcdf78085bbf": 1797179999.2466383,
+"275e45ffb3c07432": 1797179999.2466424,
+"c5a617fc822c340d": 1797179999.2466435,
+"97755f9abeaa0926": 1797179999.246645,
+"a53957affaae3cce": 1797180002.7526042,
+"4d2c2b7414015885": 1797180002.7526069,
+"1d362dbe3ac6a0df": 1797180002.7526078,
+"626a3ba3570fb2bb": 1797180002.7526097,
+"c7aed1a8f551dd74": 1797180002.7526104,
+"7e729930dbe77cb2": 1797180002.7526114,
+"93b822f1f7f16678": 1797180002.7526119,
+"0aef5a6fe211db39": 1797180002.7526128,
+"75082f5745354beb": 1797180002.7526135,
+"67b633f5c62def0f": 1797180024.733654
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 49,
-"triages": 41,
-"last_triage": 1797178722.6667936,
+"summaries": 50,
+"triages": 42,
+"last_triage": 1797179999.030858,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
@@ -5561,6 +5570,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל קטן בטוח: השחקנים שמכבי חיפה צריכה להחתים",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כוכב העבר של מכבי חיפה הצהיר: \"אם זה קורה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בשערים ליגה אנגלית באנגליה התרשמו מארסנל: \"יכו",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | מכת פציעות בהפועל חיפה: מצבם של דור מלול ודיאקיטה "
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | מכת פציעות בהפועל חיפה: מצבם של דור מלול ודיאקיטה ",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי \"הציעה לי שכר כפול\": הכוכב שבחר במכב"
 ]
 }
