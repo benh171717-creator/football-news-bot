@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"03a3177aa05c3f1d": 1796569886.9263496,
-"3af1cec7c5c2ea83": 1796569886.926354,
-"0f768f6f1dca0e20": 1796569886.9263573,
-"74057878b159ad91": 1796569886.9263582,
-"f8f873042bbd4597": 1796569886.9263601,
-"147ab7eaf6db91fc": 1796569886.926361,
-"ba4bf45534c36a6a": 1796569886.9263625,
-"7fdbeae8bbb77407": 1796569886.926363,
 "d8d0f2709a5d1717": 1796570504.5011976,
 "41e755a26eebbd0c": 1796570513.049175,
 "c81f32214829b479": 1796570513.0491784,
@@ -5522,16 +5514,25 @@
 "996771b75ad32a08": 1797174076.836034,
 "9d16576313cda436": 1797174098.617721,
 "ad74c1db00c433da": 1797174120.5599205,
-"228fcb3cd8bb9829": 1797174143.0672865
+"228fcb3cd8bb9829": 1797174143.0672865,
+"2a73b4e6319d91a6": 1797174756.548892,
+"611aa57b9fee54fd": 1797174756.548897,
+"0aac522ad879645e": 1797174756.5488982,
+"c149b0b8a8424bd6": 1797174756.5489,
+"bfc23289aedeb770": 1797174759.413425,
+"8f52cb5947381686": 1797174781.1416135,
+"b49be864869f5cb6": 1797174803.0564678
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 33,
-"triages": 37,
-"last_triage": 1797173391.0240452,
+"summaries": 35,
+"triages": 38,
+"last_triage": 1797174756.3579452,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | המגן מתקרב לבכורה בליגת העל. גדראני יפתח מול הפועל"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | המגן מתקרב לבכורה בליגת העל. גדראני יפתח מול הפועל",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית \"הוא לא מציע כלום כרגע\": כוכב ליברפול ",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | גולדהאר ראה את מה שהיה צריך לראות: זו מכבי תל אביב"
 ]
 }
