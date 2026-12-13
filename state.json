@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7f6f640936179a75": 1796572408.539735,
-"25ffb26a8a30c981": 1796572408.5397396,
-"c69c0f6050c6d6f5": 1796572408.5397422,
-"3e8cb7e3d7545dd3": 1796572408.5397434,
 "4371fc989f1ec9ae": 1796573023.1840334,
 "684b6f0f8efc2635": 1796573023.3894393,
 "a47d8d623354d026": 1796573023.389442,
@@ -5532,13 +5528,20 @@
 "0940305629ef497d": 1797176823.3138125,
 "82aa2f63d38ff10b": 1797176823.3138132,
 "bfa02a614b034b0e": 1797176823.3138154,
-"4afb017587f6169a": 1797176826.6592796
+"4afb017587f6169a": 1797176826.6592796,
+"0a267453f9c001d3": 1797177441.5999758,
+"3a44e33bb04c1371": 1797177441.5999806,
+"10bc95d3cef7f1ca": 1797177441.599982,
+"393d7e4d355ae6f6": 1797177441.5999825,
+"103b0522effbad2d": 1797177441.599984,
+"04fa5123bba8484d": 1797177466.0399158,
+"008e461712e39138": 1797177488.8126872
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 43,
-"triages": 39,
-"last_triage": 1797176183.6103091,
+"summaries": 45,
+"triages": 40,
+"last_triage": 1797177441.3999,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
@@ -5552,6 +5555,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City, Algérie : rien ne va plus pour Ra",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Coventry vs Aston Villa team news LIVE!",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל בן חיים: \"היינו טובים מב\"ש באליפות שלהם. ",
-"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שני, ספורט2 ליגת העל מכה להפועל חיפה: שני שחקני מפ"
+"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שני, ספורט2 ליגת העל מכה להפועל חיפה: שני שחקני מפ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים בעקבות הזכייה באליפות המזרח: המענק ה\"שמן",
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שרון תמם המועמדת המובילה לתפקיד מנכ\"לית הפועל תל א"
 ]
 }
