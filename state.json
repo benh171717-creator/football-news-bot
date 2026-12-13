@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d8d0f2709a5d1717": 1796570504.5011976,
-"41e755a26eebbd0c": 1796570513.049175,
-"c81f32214829b479": 1796570513.0491784,
-"54f42cac17a6eb40": 1796570513.0491807,
-"65165ad8cbaf1067": 1796570513.0491831,
-"73193e3c850b3f03": 1796570513.0491838,
-"c0bec5c2d952bbda": 1796570513.0491846,
-"1a9caa0aec2f6cfe": 1796570513.0491848,
-"aec4392c123e338d": 1796570513.0491877,
-"9b75086159c41ed3": 1796570513.0491889,
 "536cbb90f39f44fc": 1796571146.4966633,
 "da86216346803bb8": 1796571146.7770169,
 "f945d74eba70cb03": 1796571768.0683947,
@@ -5521,11 +5511,21 @@
 "c149b0b8a8424bd6": 1797174756.5489,
 "bfc23289aedeb770": 1797174759.413425,
 "8f52cb5947381686": 1797174781.1416135,
-"b49be864869f5cb6": 1797174803.0564678
+"b49be864869f5cb6": 1797174803.0564678,
+"0c82414a698186fb": 1797175416.570384,
+"b0cf02deadfd8f77": 1797175416.5703897,
+"3ce83eaaaaf18396": 1797175420.0503094,
+"42b66621d15f9a97": 1797175441.8470154,
+"5c2b76933b25817f": 1797175463.6021297,
+"17a59c33b8451209": 1797175485.8638937,
+"6739c3237033bb78": 1797175506.0843759,
+"fea1804240e51dd2": 1797175527.4634345,
+"bbedb2fce81d64ab": 1797175548.7071507,
+"c361ff203b11d664": 1797175569.7603006
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 35,
+"summaries": 41,
 "triages": 38,
 "last_triage": 1797174756.3579452,
 "debug": [
@@ -5533,6 +5533,12 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | המגן מתקרב לבכורה בליגת העל. גדראני יפתח מול הפועל",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית \"הוא לא מציע כלום כרגע\": כוכב ליברפול ",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | גולדהאר ראה את מה שהיה צריך לראות: זו מכבי תל אביב"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | גולדהאר ראה את מה שהיה צריך לראות: זו מכבי תל אביב",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"הוא מאמין בי\": מנור סולומון ",
+"verdict: relevant=True sport=football team=ironni_tiberias tier=2 dup=None partial=False | שמעון הדרי: היו לא מעט חוזים כפולים בטבריה",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שער נפלא של גרימלדו לא מנע משחק 4 ברצף ללא ניצחון.",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | לא הולאנד ולא גברדיול: אלה כוכבי סיטי שברצלונה סימ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City, Algérie : rien ne va plus pour Ra",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Coventry vs Aston Villa team news LIVE!"
 ]
 }
