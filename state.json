@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ccb13f3efd8c1cf6": 1796569247.0822518,
-"b29f294ff3f4db54": 1796569247.2815335,
-"7db9d63fd8633bf3": 1796569247.28154,
-"583cef554475bc56": 1796569247.281541,
 "03a3177aa05c3f1d": 1796569886.9263496,
 "3af1cec7c5c2ea83": 1796569886.926354,
 "0f768f6f1dca0e20": 1796569886.9263573,
@@ -5518,11 +5514,24 @@
 "a69763177d0692d3": 1797173394.3782287,
 "632ea30e0e5ae2d9": 1797173416.2664764,
 "1a392ad4d16eea06": 1797173439.0136542,
-"38a77b4bb958e54a": 1797173461.5175776
+"38a77b4bb958e54a": 1797173461.5175776,
+"79ce00f3bb5324c7": 1797174073.2907474,
+"24f9758e47fb0c80": 1797174073.2907536,
+"e96fd348dbaac9fc": 1797174073.2907553,
+"825aaff176b7e10a": 1797174073.2907557,
+"996771b75ad32a08": 1797174076.836034,
+"9d16576313cda436": 1797174098.617721,
+"ad74c1db00c433da": 1797174120.5599205,
+"228fcb3cd8bb9829": 1797174143.0672865
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 30,
+"summaries": 33,
 "triages": 37,
-"last_triage": 1797173391.0240452
+"last_triage": 1797173391.0240452,
+"debug": [
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ז'ואן לאפורטה חשף למה לאוטרו לא חתם בברצלונה",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | המגן מתקרב לבכורה בליגת העל. גדראני יפתח מול הפועל"
+]
 }
