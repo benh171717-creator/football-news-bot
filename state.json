@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"712b713b3346ce58": 1796584355.5033245,
-"f4aaf94cc8f3d620": 1796584355.5033278,
 "d0368206323e1ef6": 1796585000.4424055,
 "a61fc8f540ddf07b": 1796585000.6180747,
 "58952dfb3226abac": 1796585000.6180773,
@@ -5598,7 +5596,25 @@
 "9f457237f63c3725": 1797188706.1025875,
 "09ad2d3ca6d06029": 1797188727.0745637,
 "0631c561441a1d7a": 1797188748.86948,
-"b5105c3e9a1a201d": 1797188769.9818788
+"b5105c3e9a1a201d": 1797188769.9818788,
+"bf4cb615e65e9a60": 1797189376.903674,
+"077c5e885ef87a78": 1797189377.0320835,
+"aebb0c873c2a18fe": 1797189377.0320868,
+"4a7201e892381b10": 1797189377.0320873,
+"15898a296f71f28f": 1797189377.032089,
+"0521f032ec00e8df": 1797189377.0320902,
+"b8079c5f5b0c1680": 1797189377.0320907,
+"c61517a552f4d506": 1797189377.0320919,
+"f765f9db71685555": 1797189379.0336475,
+"2254fff75b4e9eb5": 1797189379.0336528,
+"0895d9562196ba61": 1797189400.2011526,
+"ecd9e3f508af09f7": 1797189422.261212,
+"fb22934cfca4b93e": 1797189443.5819764,
+"9b2a02cb9dd5235b": 1797189464.4433587,
+"81d82624977ec5b1": 1797189484.6464865,
+"1efda2cea03a88ca": 1797189505.4928029,
+"4a243bdc860911da": 1797189527.0230246,
+"16a39eb5b550786d": 1797189548.0600448
 },
 "sent": [
 {
@@ -5612,16 +5628,10 @@
 }
 ],
 "day": "2026-12-13",
-"summaries": 95,
-"triages": 48,
-"last_triage": 1797187833.0585008,
+"summaries": 101,
+"triages": 49,
+"last_triage": 1797189376.9035528,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי נתניה tier=2 dup=None partial=False | מכבי נתניה: רן קדוש ספג יריקות וקללות בדוחא",
-"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צמד למטנוביץ' במהפך, השחורים-לבנים שבו למסלול. הפע",
-"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | Crystal Palace - Manchester United, en directo: Pr",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue 1 : Rennes s’offre un succès spectaculaire c",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un nouveau \"match du siècle\" en Europe? L'incroyab",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית 21:00 בספורט1: חלאילי על ספסל קריסטל פ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חוזר ל-11: גלוך בהרכב אייאקס לקמבור ב-21:00",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | אודגור הבקיע צמד והתותחנים בפער של שש נקודות בפסגה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Title feels like a formality for Arsenal side yet ",
@@ -5645,6 +5655,12 @@
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | נשיא ריאל מדריד שואף לחולל שינוי בספרד, וכבר זוכה ",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | Le Bayern Munich en crise: après la claque histori",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Real Madrid-Osasuna : les compositions officielles",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | How Arsenal finally found their attacking rhythm t"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | How Arsenal finally found their attacking rhythm t",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בשערים ליגה גרמנית \"המשבר מחריף\": השפל החריג ש",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליל ממשיכה לאבד גובה, מארסיי תצמק את הפער מפריז סן",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | \"המשבר ממשיך, באיירן מינכן נראתה פגיעה\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי. ענאן חלאילי על הספסל של המארחת מהמקום האחרון, ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Polémica, análisis y reacciones del Real Madrid - ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | OL - OM : les compositions officielles"
 ]
 }
