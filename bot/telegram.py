@@ -45,7 +45,7 @@ def format_message(item, res, team_name):
 def send(text, silent=False):
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
     r = requests.post(
-        f"                            {token}/sendMessage",
+        f"https://api.telegram.org/bot{token}/sendMessage",
         json={
             "chat_id": chat,
             "text": text,
