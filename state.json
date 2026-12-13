@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4371fc989f1ec9ae": 1796573023.1840334,
-"684b6f0f8efc2635": 1796573023.3894393,
-"a47d8d623354d026": 1796573023.389442,
-"b6a0a4dfffd4dfbb": 1796573023.389443,
-"2d454bb98d4a13cf": 1796573023.3894436,
-"7b90b72d365dc59d": 1796573030.0284076,
-"f656d0b6342c2a22": 1796573030.0284162,
 "d34c3b76d717047e": 1796573664.0776305,
 "31978fc544ac9df5": 1796573664.077634,
 "68a2c927592f4908": 1796573664.0776348,
@@ -5535,11 +5528,12 @@
 "393d7e4d355ae6f6": 1797177441.5999825,
 "103b0522effbad2d": 1797177441.599984,
 "04fa5123bba8484d": 1797177466.0399158,
-"008e461712e39138": 1797177488.8126872
+"008e461712e39138": 1797177488.8126872,
+"eb4c0e4ad5f658a3": 1797178105.815615
 },
 "sent": [],
 "day": "2026-12-13",
-"summaries": 45,
+"summaries": 46,
 "triages": 40,
 "last_triage": 1797177441.3999,
 "debug": [
@@ -5557,6 +5551,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל בן חיים: \"היינו טובים מב\"ש באליפות שלהם. ",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שני, ספורט2 ליגת העל מכה להפועל חיפה: שני שחקני מפ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים בעקבות הזכייה באליפות המזרח: המענק ה\"שמן",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שרון תמם המועמדת המובילה לתפקיד מנכ\"לית הפועל תל א"
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שרון תמם המועמדת המובילה לתפקיד מנכ\"לית הפועל תל א",
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל קטן בטוח: השחקנים שמכבי חיפה צריכה להחתים"
 ]
 }
