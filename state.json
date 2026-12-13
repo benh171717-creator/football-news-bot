@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"cf738f50f03283c3": 1796583743.0768056,
-"3ccb4cef681c54cd": 1796583743.0768113,
-"5b9edb435e5e6972": 1796583743.0768125,
-"504f5fff48f9751b": 1796583745.0274365,
 "712b713b3346ce58": 1796584355.5033245,
 "f4aaf94cc8f3d620": 1796584355.5033278,
 "d0368206323e1ef6": 1796585000.4424055,
@@ -5588,21 +5584,38 @@
 "d99dc1bb0edcb792": 1797187940.8504333,
 "e573b5690d0167ad": 1797187962.121246,
 "358bf4fca3a68711": 1797187982.2891557,
-"bffb955bdd02f8b5": 1797188003.0098798
+"bffb955bdd02f8b5": 1797188003.0098798,
+"fa4c8b8333dfcd6d": 1797188614.0971344,
+"3fad43a72f206cfe": 1797188614.097229,
+"70f87418dcdef74e": 1797188614.2226603,
+"fb310dfc66c9b03f": 1797188614.2226636,
+"747acf80b7847c7b": 1797188614.2226646,
+"db5da6bb4f1510e5": 1797188614.222666,
+"075c639bf8697ae0": 1797188616.529857,
+"123885d77de7092a": 1797188639.1217346,
+"4e6941cf49783f5c": 1797188660.8323543,
+"e094741a7383ab5a": 1797188682.4586232,
+"9f457237f63c3725": 1797188706.1025875,
+"09ad2d3ca6d06029": 1797188727.0745637,
+"0631c561441a1d7a": 1797188748.86948,
+"b5105c3e9a1a201d": 1797188769.9818788
 },
-"sent": [],
+"sent": [
+{
+"ts": 1797188685.14395,
+"title": "נשיא ריאל מדריד מציע סופרליג ספרדית עם שמונה קבוצות",
+"orig": "נשיא ריאל מדריד שואף לחולל שינוי בספרד, וכבר זוכה לתמיכה. כל הפרטים",
+"team": "real_madrid",
+"url": "https://www.sport5.co.il/articles.aspx?FolderID=378&docID=572233",
+"summary": "נשיא ריאל מדריד, פלורנטינו פרס, מציע להקים סופרליג ספרדית שמכילה רק שמונה קבוצות, ללא ירידות ליגה. לפי דיווח של פדרו מוראטה ב\"מארקה\", הקבוצות המיועדות הן ריאל מדריד, ברצלונה, אתלטיקו מדריד, אתלטיק בילבאו, ריאל סוסיאדד, ויאריאל, בטיס וסביליה. שאר 12 המועדונים יידחקו לדרג שני, יוכלו לעלות לראשית אך לא ירדו מהשמונה הקבועים. המודל כולל מכירת זכויות שידור נפרדת והפצת הכנסות בין הקבוצות הבכירות. פרס מדגיש כי המטרה היא לשנות את מבנה הליגה הספרדית באופן מהותי.",
+"message": "🟡 בינוני · ⚽ חדשות · ריאל מדריד · 🗞 דיווח\n\n<b>נשיא ריאל מדריד מציע סופרליג ספרדית עם שמונה קבוצות</b>\n\nנשיא ריאל מדריד, פלורנטינו פרס, מציע להקים סופרליג ספרדית שמכילה רק שמונה קבוצות, ללא ירידות ליגה. לפי דיווח של פדרו מוראטה ב&quot;מארקה&quot;, הקבוצות המיועדות הן ריאל מדריד, ברצלונה, אתלטיקו מדריד, אתלטיק בילבאו, ריאל סוסיאדד, ויאריאל, בטיס וסביליה. שאר 12 המועדונים יידחקו לדרג שני, יוכלו לעלות לראשית אך לא ירדו מהשמונה הקבועים. המודל כולל מכירת זכויות שידור נפרדת והפצת הכנסות בין הקבוצות הבכירות. פרס מדגיש כי המטרה היא לשנות את מבנה הליגה הספרדית באופן מהותי.\n\n📰 לפי ערוץ הספורט (מצטט את marca) · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=378&amp;docID=572233\">לכתבה המלאה</a>"
+}
+],
 "day": "2026-12-13",
-"summaries": 88,
+"summaries": 95,
 "triages": 48,
 "last_triage": 1797187833.0585008,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | ניצחון ראשון מזה חודש: 1:4 לארסנל על בורנמות'",
-"verdict: relevant=True sport=football team=israel_national tier=2 dup=None partial=False | אחרי 3.5 שנים: הכחולים לבנים יפגשו בארץ הקודש את א",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. Rennes-Monaco: les Rennais repassent devan",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Deco mima a Gerard Martín con renovación a la vist",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | ליגת העל שחקן העבר של מכבי תל אביב בטוח: \"אתמול הנ",
-"send failed: InvalidSchema | ליגת העל שחקן העבר של מכבי תל אביב בטוח:",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | אתלטיקו מדריד ממשיכה לפשל: סיימה ב-2:2 ביתי מול ול",
 "verdict: relevant=True sport=football team=מכבי נתניה tier=2 dup=None partial=False | מכבי נתניה: רן קדוש ספג יריקות וקללות בדוחא",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צמד למטנוביץ' במהפך, השחורים-לבנים שבו למסלול. הפע",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | Crystal Palace - Manchester United, en directo: Pr",
@@ -5625,6 +5638,13 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | השלושער של חלוץ הפועל ת\"א מול ברצלונה חזר לכותרות ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Bundesliga : le Bayern Munich s’enfonce dans la cr",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. Real Madrid-Osasuna: suivez le match de la",
-"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | Jackson scores hat-trick as Villa hit Coventry for"
+"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | Jackson scores hat-trick as Villa hit Coventry for",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי מכבי ת\"א הגישה הצעה אסטרונומית לכוכב",
+"verdict: relevant=True sport=football team=הפועל פתח תקווה tier=2 dup=None partial=False | נדחתה בקשת הפועל פתח תקוה לדיון נוסף בנוגע להפסד ה",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | מחצית ראשונה: קריסטל פאלאס - יונייטד 0:0",
+"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | נשיא ריאל מדריד שואף לחולל שינוי בספרד, וכבר זוכה ",
+"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | Le Bayern Munich en crise: après la claque histori",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Real Madrid-Osasuna : les compositions officielles",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | How Arsenal finally found their attacking rhythm t"
 ]
 }
