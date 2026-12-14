@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e90e522c35cf3886": 1796642728.1521626,
 "3dec2fe30b750332": 1796643367.9283261,
 "2f4132d818b12e11": 1796643368.0858023,
 "c6a0ee4bbe7f4257": 1796643977.154312,
@@ -5590,7 +5589,9 @@
 "27406b7ac8966724": 1797247084.3919678,
 "2f5c1298575b9010": 1797247084.3919685,
 "61f097b75dd5d68d": 1797247084.3919694,
-"3126a5a87a5259cc": 1797247085.232541
+"3126a5a87a5259cc": 1797247085.232541,
+"007b61d56971cbeb": 1797247710.6726263,
+"cc10b8053f98a0f3": 1797247713.1436536
 },
 "sent": [
 {
@@ -5748,11 +5749,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 81,
+"summaries": 82,
 "triages": 21,
 "last_triage": 1797247084.3218231,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | OM: \"Gouiri a passé un cap\", comment l'attaquant m",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | מסתמנת תפנית לגבי עתידו של לירן חזן: \"כרגע זה לא ע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | סאות'המפטון מחכה לדאפה - וסומכת על פרץ שיעשה את הע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל ת\"א שוקלים שלא לרשום את הגנאי למשחק בטדי. ל",
@@ -5781,6 +5781,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית קבוצה היסטורית: ברצלונה בדרך הבטוחה לנ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הפייבוריטית לניצחון במשחק הגדול בין בית\"ר",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי השחקן שסירב למכבי חיפה יחתום במכבי ת",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | המחליף של אלמוג כהן? \"אני רואה אותו המאמן הבא של ב"
 ]
 }
