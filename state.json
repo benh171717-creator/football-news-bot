@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b5b513ee496a4cfe": 1796630230.547964,
-"51e7761da100f175": 1796630230.54829,
-"7767799f8175a74e": 1796630236.1334062,
-"d5ed1b57f67f6bda": 1796630236.1334133,
-"5561d2837df355f1": 1796630236.133414,
-"c274fe9b2c85c1c1": 1796630236.133417,
-"8faed36d02439517": 1796630236.1334178,
-"2a9e27c5fa5643ef": 1796630236.1334183,
-"601d0cf15136df4f": 1796630236.1334195,
-"44a41eb7bbb24353": 1796630236.13342,
-"54face5b324e11ab": 1796630236.1334207,
 "f8e7c221a9ab5b18": 1796630868.1690009,
 "d8c46ce2eb40483c": 1796630868.1690056,
 "fe99930226119ea7": 1796630868.1690068,
@@ -5600,7 +5589,14 @@
 "7403f6fecf6e062d": 1797234794.7962956,
 "48496f48488ea9a3": 1797234815.4207046,
 "79f72089405e2385": 1797234836.8934531,
-"0575a67fdaf5ada2": 1797234857.855045
+"0575a67fdaf5ada2": 1797234857.855045,
+"22cf6a9ab6064417": 1797235464.2799444,
+"7df3fc0c74b2669b": 1797235464.279946,
+"8b1d0f9df62e9b02": 1797235464.2799466,
+"392494427aaa28e5": 1797235465.2737157,
+"dbb445ac728f5daf": 1797235487.5876534,
+"27069bafeadf6d27": 1797235509.246537,
+"b7690da106b99eab": 1797235530.108632
 },
 "sent": [
 {
@@ -5737,17 +5733,22 @@
 "url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2022281/",
 "summary": "מכבי חיפה סיימה את השבוע עם ניצחון ליגה שני ברציפות ושמרה על שער נקי. עכשיו מתקרב מבחן משמעותי: משחק ביתי מול מכבי תל אביב. בפודקאסט \"מעל הליגה\" החמיאו לאלי דסה, המגן הימני שהצטרף לחממות, והסבירו מדוע מכבי תל אביב לא קיבלה אותו. קנל השווה את דסה לג'יימס טברנייר והדגיש את רמתו הגבוהה. טוכמן ציין שהדסה רצף קריירה באירופה אך בחר לחזור לישראל. דסה הראה יכולת מצוינת במכבי חיפה, במיוחד מול בני סכנין. המהלך מעורר תהיות לגבי שיקולי מכבי תל אביב וההחלטה של דסה לחזור לישראל. המועדון מתכונן למפגש הקרוב עם מכבי תל אביב.",
 "message": "🟡 בינוני · 🚨 העברה · מכבי חיפה · 🗞 דיווח\n\n<b>מכבי חיפה חיברה כוכב שהעדיף למכבי תל אביב</b>\n\nמכבי חיפה סיימה את השבוע עם ניצחון ליגה שני ברציפות ושמרה על שער נקי. עכשיו מתקרב מבחן משמעותי: משחק ביתי מול מכבי תל אביב. בפודקאסט &quot;מעל הליגה&quot; החמיאו לאלי דסה, המגן הימני שהצטרף לחממות, והסבירו מדוע מכבי תל אביב לא קיבלה אותו. קנל השווה את דסה לג&#x27;יימס טברנייר והדגיש את רמתו הגבוהה. טוכמן ציין שהדסה רצף קריירה באירופה אך בחר לחזור לישראל. דסה הראה יכולת מצוינת במכבי חיפה, במיוחד מול בני סכנין. המהלך מעורר תהיות לגבי שיקולי מכבי תל אביב וההחלטה של דסה לחזור לישראל. המועדון מתכונן למפגש הקרוב עם מכבי תל אביב.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2022281/\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797235466.4184306,
+"title": "הפועל חיפה מתכוננים להפתיע באר שבע",
+"orig": "ללא כמה משחקני המפתח: הפועל חיפה רוצה להפתיע את הפועל ב\"ש מכת הפציעות מכריחה את חיים סילבס לאלתר בהגנה, בעוד בחלק הקדמי עדיין קיימת התלבטות בנוגע למערך (20:00, ספורט2) 09:53 14/12/2026 שלמה וייס",
+"team": "hapoel_haifa",
+"url": "https://sports.walla.co.il/item/3879445",
+"summary": "הפועל חיפה מתכוננים למשחק נגד הפועל באר שבע בשני, 20:00, ספורט2, במטרה להשיג נקודות יקרות. המאמן חיים סילבס נאלץ לבצע התאמות בחוליית ההגנה בעקבות מכת הפציעות, כאשר נועם כהן צפוי להיכנס כמגן ימני ודריו זופאריץ' יחליף את איבן קריצ'אק הפצוע במרכז. במערך ההתקפי, סילבס מתלבט בין שמירת מרכז שדה מעובה עם שלישיית קשרים לבין הוספת שחקן בעל אוריינטציה תקפית יותר. האפשרות השנייה כוללת את וויליאם אגאדה בחוד לצד אלון תורג'מן ויעד גונן, במטרה להוסיף מחץ ולייצר איום משמעותי יותר על השער. המטרה היא להציג קבוצה מחויבת, ממושמעת וקשוחה שתתקשה על המארחת לפתח את המשחק הרגיל שלה. אין מידע נוסף על תוצאות או דמויות אחרות.\n",
+"message": "🟡 בינוני · 📋 הרכב · הפועל חיפה · 🗞 דיווח\n\n<b>הפועל חיפה מתכוננים להפתיע באר שבע</b>\n\nהפועל חיפה מתכוננים למשחק נגד הפועל באר שבע בשני, 20:00, ספורט2, במטרה להשיג נקודות יקרות. המאמן חיים סילבס נאלץ לבצע התאמות בחוליית ההגנה בעקבות מכת הפציעות, כאשר נועם כהן צפוי להיכנס כמגן ימני ודריו זופאריץ&#x27; יחליף את איבן קריצ&#x27;אק הפצוע במרכז. במערך ההתקפי, סילבס מתלבט בין שמירת מרכז שדה מעובה עם שלישיית קשרים לבין הוספת שחקן בעל אוריינטציה תקפית יותר. האפשרות השנייה כוללת את וויליאם אגאדה בחוד לצד אלון תורג&#x27;מן ויעד גונן, במטרה להוסיף מחץ ולייצר איום משמעותי יותר על השער. המטרה היא להציג קבוצה מחויבת, ממושמעת וקשוחה שתתקשה על המארחת לפתח את המשחק הרגיל שלה. אין מידע נוסף על תוצאות או דמויות אחרות.\n\n📰 לפי וואלה ספורט · <a href=\"https://sports.walla.co.il/item/3879445\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-14",
-"summaries": 57,
+"summaries": 61,
 "triages": 12,
 "last_triage": 1797234707.9749715,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Adeyemi funciona",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Kays Ruiz: \"Descubrí las fiestas de Barcelona, que",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Raphinha cumple 30 años como 'Pichichi' total sin ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las notas de Julio Salinas: Martín Landaluce, crac",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי באנגליה מצפים להחתמת הכוכב מליגת העל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | DIRECT. Mercato: entraîneur, président... du mouve",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"גלוך מתעתע, האיכות האישית שלו באה לידי ביטוי\"",
@@ -5773,6 +5774,10 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | סאות'המפטון מחכה לדאפה - וסומכת על פרץ שיעשה את הע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל ת\"א שוקלים שלא לרשום את הגנאי למשחק בטדי. ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid : José Mourinho est en train de réussi",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה החתימה כוכב שהעדיף להצטרף למכבי"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה החתימה כוכב שהעדיף להצטרף למכבי",
+"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | ללא כמה משחקני המפתח: הפועל חיפה רוצה להפתיע את הפ",
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | חלוץ הפועל תל אביב סומן כפיתרון לטווח הארוך, עם הת",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : plus de 1000 supporters attendus à Doha pour",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El palmarés del Golden Boy, con dominio del Barça"
 ]
 }
