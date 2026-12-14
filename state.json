@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"39c849d11fde7f3d": 1796669183.729105,
-"4c56bea43b1a601f": 1796669183.7291524,
-"6b5c009b55ffe6b4": 1796669183.9246745,
-"6df4123e081fb386": 1796669183.9246776,
-"482459fad3d695c6": 1796669183.924678,
-"9ad08b564529aa2f": 1796669190.6035771,
-"d024e703c27895d7": 1796669190.6035826,
 "e77cbca187093af4": 1796669819.1166193,
 "f4df1fda8db77a4b": 1796669819.1166215,
 "d68fc7cba8481b4c": 1796669819.3162534,
@@ -5581,7 +5574,16 @@
 "a90a85cc387733ab": 1797273855.7724676,
 "ab96cb8bb8dab75d": 1797273858.2137067,
 "3203bc08431a93bd": 1797273858.2137094,
-"03069641ad2018c8": 1797273858.2137103
+"03069641ad2018c8": 1797273858.2137103,
+"6a65a6a46f6bb136": 1797274489.488298,
+"66339be89e5fec16": 1797274489.488302,
+"3e50102775c1e6bf": 1797274489.4883032,
+"49d3df1ca4f36d1d": 1797274489.4883053,
+"663fb19a3330374a": 1797274489.4883068,
+"95b29a769aa2ae06": 1797274489.4883072,
+"d905e95a6235396d": 1797274493.5522022,
+"04cbc27e796d766f": 1797274515.9061322,
+"59e443064f60ad67": 1797274536.8853302
 },
 "sent": [
 {
@@ -5784,12 +5786,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 106,
+"summaries": 108,
 "triages": 42,
 "last_triage": 1797273855.598326,
 "debug": [
-"verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל או ליגת העל, או ליגה א': תרחיש האימים של ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית קבוצה היסטורית: ברצלונה בדרך הבטוחה לנ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הפייבוריטית לניצחון במשחק הגדול בין בית\"ר",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי השחקן שסירב למכבי חיפה יחתום במכבי ת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי",
@@ -5817,6 +5817,8 @@
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | 20:00, ספורט2 ליגת העל אחמד, גנאח וזלאטנוביץ' בהתק",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי זה מי שיציל אותה? באיירן מינכן סימנה ",
 "verdict: relevant=True sport=football team=בית״ר ירושלים tier=2 dup=None partial=False | ליגת העל מה חסר לאלמוג כהן? קפטן העבר של בית\"ר ירו",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 03:51 צפו עכשיו ליגת העל בית\"ר ירושלים - הפועל תל "
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 03:51 צפו עכשיו ליגת העל בית\"ר ירושלים - הפועל תל ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | חוזרת למשחק המרכזי: ברמן תשפוט את מכבי חיפה נגד מכ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מארסקה על הערעור של סיטי: זה בזבוז של אנרגיה"
 ]
 }
