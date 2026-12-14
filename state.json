@@ -1,21 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9bd7721044cd0265": 1796666683.4870224,
-"46773f77675560c7": 1796666683.4870238,
-"ed2f97b0b6f75af5": 1796666683.4870245,
-"21151f677538c4db": 1796666683.4870255,
-"69d93f755a617b90": 1796666683.4870262,
-"da42debc41be072c": 1796666683.487027,
-"60a10659f42d7e9f": 1796666683.6922588,
-"3655b9b730d85fbf": 1796666683.6922617,
-"b1d359216b6d426f": 1796666683.859109,
-"6f00637a55928134": 1796666690.9761734,
-"4314b06a4667f7a2": 1796666690.9761753,
-"ceb4f0bf46fc351b": 1796666690.9761765,
-"b8693c0d117f924c": 1796666690.9761825,
-"1c74a4af8a3cbf2a": 1796666690.976183,
-"b4e149e7aae47012": 1796666690.976186,
 "f3edef89f3c893c8": 1796667324.116758,
 "6e71b66ce290689d": 1796667324.3121305,
 "18a283ec1607d342": 1796667324.3121338,
@@ -5585,7 +5570,14 @@
 "dc5c30a8997a9ed6": 1797271297.1888409,
 "c7cbd348b7c718d7": 1797271297.1888418,
 "46c238128f7ddc34": 1797271297.1888425,
-"bf62f818c8677f90": 1797271319.2177367
+"bf62f818c8677f90": 1797271319.2177367,
+"bb3fe60f79f15756": 1797271951.1111808,
+"12802ba022685b47": 1797271951.283094,
+"9b096f4f25582811": 1797271951.2830966,
+"d8c90a3b6592ab84": 1797271951.2831001,
+"34a89c9bdb42df1f": 1797271951.2831008,
+"aea8393ce35c0988": 1797271951.5387352,
+"a56447032c5ddf46": 1797271955.9084692
 },
 "sent": [
 {
@@ -5788,11 +5780,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 104,
+"summaries": 105,
 "triages": 40,
 "last_triage": 1797271294.0994592,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הסיכוי של טבריה להימנע מפירוק: 2 מיליון ש\"ח והישאר",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל תמורת 250 אלף יורו: השחקן הישראלי שמכבי ח",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל או ליגת העל, או ליגה א': תרחיש האימים של ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית קבוצה היסטורית: ברצלונה בדרך הבטוחה לנ",
@@ -5821,6 +5812,7 @@
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | טעות יקרה: הערעור של סכנין הוביל להחמרת עונשו של א",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יכריע את הכף? היתרון המפתיע של ברצלונ",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | 20:00, ספורט2 ליגת העל אחמד, גנאח וזלאטנוביץ' בהתק",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי זה מי שיציל אותה? באיירן מינכן סימנה "
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי זה מי שיציל אותה? באיירן מינכן סימנה ",
+"verdict: relevant=True sport=football team=בית״ר ירושלים tier=2 dup=None partial=False | ליגת העל מה חסר לאלמוג כהן? קפטן העבר של בית\"ר ירו"
 ]
 }
