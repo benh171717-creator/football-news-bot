@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ba6a02e80960fe40": 1796654042.7394516,
-"3968220d7dbfa00c": 1796654042.7394545,
-"b0c78559641ae51d": 1796654042.7394562,
-"571bb0539ed7cef1": 1796654047.8393786,
-"b880c0afb65e32c5": 1796654047.8393857,
 "c68080808ceb66d5": 1796654682.5136344,
 "0ecf166b997ced1c": 1796655300.2807398,
 "941c0cc6b8eae509": 1796655300.280745,
@@ -5603,7 +5598,10 @@
 "cd8f1ac0aa7108a0": 1797257927.2627034,
 "4859ca0c966d1eed": 1797257930.599179,
 "9ca3091a8196d96c": 1797257952.6649861,
-"5922dd8c016391fb": 1797258585.5457149
+"5922dd8c016391fb": 1797258585.5457149,
+"3ea25ede6cd1c8a6": 1797259218.1669235,
+"58e5f1c8083eb329": 1797259218.1669269,
+"1e97dfbe44942d42": 1797259221.3655694
 },
 "sent": [
 {
@@ -5779,11 +5777,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 93,
+"summaries": 94,
 "triages": 30,
 "last_triage": 1797258585.3955512,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Le petit braquage\" du \"gang des Marseillais\": la ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי דיווח: זו המועמדת המובילה להחתמת דני",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל יחתום במכבי חיפה כבר בינואר? זה השחקן שרן",
@@ -5812,6 +5809,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי הפועל באר שבע מעל מכבי חיפה: זו הקבו",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן בית\"ר ירושלים עומד בפני ההזדמנות הכי",
 "verdict: relevant=True sport=football team=הפועל חיפה tier=3 dup=None partial=False | 03:22 צפו עכשיו 20:00, ספורט2 ליגת העל 25 שנים למו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי 15 שנה: הקרע שמאיים על עתידו של סימאונה באתלט"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי 15 שנה: הקרע שמאיים על עתידו של סימאונה באתלט",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ברונו פרננדש מתוסכל, אמבומו יוצא בביק"
 ]
 }
