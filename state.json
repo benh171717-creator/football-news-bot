@@ -1,18 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3f4ff3985e5888b0": 1796637723.36398,
-"4ffe214726897391": 1796637723.3640282,
-"3b066a907eb23538": 1796637723.364029,
-"5f2902cf4ccca167": 1796637723.3641188,
-"8869bb41e95a8927": 1796637723.5007744,
-"7c6b7c09791d16f1": 1796637723.500779,
-"cc12d13a6ef3bc4c": 1796637723.5007803,
-"933868e6d83b6e76": 1796637723.5007806,
-"3a8415f829140210": 1796637730.9759922,
-"070bc9e4218697b6": 1796637730.9759948,
-"42a614ebe1ab2f05": 1796637730.9759955,
-"e4835e331a235c1b": 1796637730.9760015,
 "d5d7e8bf1361c83f": 1796638362.6612873,
 "ca379f5c290a7bc9": 1796638362.8015099,
 "08f02d11a8c4cea4": 1796638362.801512,
@@ -5586,7 +5574,18 @@
 "e2927921b7b11aa3": 1797242042.7205095,
 "d5c2a3d5dafadeb1": 1797242042.7205129,
 "936e40f285c35ace": 1797242042.7205136,
-"daff2e64423c1fc5": 1797242042.720515
+"daff2e64423c1fc5": 1797242042.720515,
+"efefc574f0e9f3ef": 1797242652.7428634,
+"24fa95c67790658a": 1797242652.742868,
+"06ea7da7c01990b6": 1797242652.742869,
+"8e4d27a50360edd8": 1797242652.7428699,
+"c7df9319e59a43ca": 1797242654.0581186,
+"31703e835f2d1a80": 1797242654.0581207,
+"7ddba5b00bc8e738": 1797242654.0581214,
+"ad8e696cd5275ad0": 1797242654.058122,
+"6065504daa62095c": 1797242654.0581224,
+"a997fa99894e51a8": 1797242654.0581236,
+"2b3cab5bfdc364ce": 1797242675.497765
 },
 "sent": [
 {
@@ -5744,11 +5743,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 76,
-"triages": 17,
-"last_triage": 1797241412.3876765,
+"summaries": 77,
+"triages": 18,
+"last_triage": 1797242652.6833444,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | The Silva-esque trait that proves Elliot Anderson ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue 1 : la statistique terrible de l’OL face à l",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | המחווה המרגשת של פרדראג ראיקוביץ' אחרי האסון שוער ",
@@ -5777,6 +5775,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל דרמה בעירוני טבריה: שחקנים התבקשו להתפנות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה הולנדית אוסקר גלוך אחרי הבישול:\"הופתעתי, אבל ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הסיכוי של טבריה להימנע מפירוק: 2 מיליון ש\"ח והישאר",
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל תמורת 250 אלף יורו: השחקן הישראלי שמכבי ח"
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל תמורת 250 אלף יורו: השחקן הישראלי שמכבי ח",
+"verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל או ליגת העל, או ליגה א': תרחיש האימים של "
 ]
 }
