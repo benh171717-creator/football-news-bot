@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"089ad5694af0e5ee": 1796622093.1420963,
-"4f93557e63610a0e": 1796622093.1422892,
 "73bab631e92e92db": 1796622700.9738393,
 "153c84fbb480c6cc": 1796622700.9739265,
 "3c20486b4043838f": 1796622700.973996,
@@ -5628,7 +5626,9 @@
 "8a6936d33b9e9622": 1797226737.6258695,
 "7a0f83bff6415223": 1797226758.9930098,
 "bfbe35312135998f": 1797226779.1522563,
-"2372a3ced2a13bdb": 1797226799.234598
+"2372a3ced2a13bdb": 1797226799.234598,
+"70735f93f58eb5e2": 1797227408.6834,
+"82f8e23400cc770e": 1797227409.5835338
 },
 "sent": [
 {
@@ -5696,11 +5696,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 23,
+"summaries": 24,
 "triages": 6,
 "last_triage": 1797226064.2728179,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | אלמוג כהן לפני הפועל ת\"א: \"הגב שאני מקבל מאברמוב -",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | Uno a uno del Real Madrid contra Osasuna: valoraci",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 2-2: Barça Atlètic - Reus FC Reddis, en directo",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית \"ההימור האחרון\": אם פוצ'טינו ייכשל, מנ",
@@ -5729,6 +5728,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Je suis content que ça se termine\", Bruno Genesio",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | נמצא החיזוק של מכבי חיפה לינואר? \"אפשר להביא משם\" ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל גולדהאר התרשם ממפגן העוצמה של אוהדי מכבי ",
-"verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | Cubarsí se corona hoy con el Golden Boy"
+"verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | Cubarsí se corona hoy con el Golden Boy",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | גלוך כיכב ונבחר למצטיין - אז למה הגיע החילוף המפתי"
 ]
 }
