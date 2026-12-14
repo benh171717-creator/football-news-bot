@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8adad559b78e21d2": 1796628370.5421076,
-"05711d0f2aaf89c5": 1796628370.5421531,
-"1f6523efeedd6b47": 1796628370.5423176,
-"abb31e7cfe2c90ce": 1796628370.5423255,
-"47f5af61fce63e20": 1796628370.5424163,
-"197eb9a8b287b3b2": 1796628370.6634386,
-"63d3989274dc384b": 1796628370.6634426,
 "dd93da5ac50046b6": 1796628983.579319,
 "2388f58e864d888a": 1796628983.5793269,
 "de555d18d34c2ad1": 1796628983.7033517,
@@ -5602,7 +5595,16 @@
 "1581ba172383bb71": 1797232693.6416242,
 "9dd31539ac16b09c": 1797232694.5464187,
 "d768a5bcf4c3c941": 1797232715.7562048,
-"9de44e79bf64f2a2": 1797232735.9034884
+"9de44e79bf64f2a2": 1797232735.9034884,
+"d425f3c015e6a8e3": 1797233342.1186743,
+"152f0dabb87d5d15": 1797233342.1186767,
+"1f75f8d3de26607a": 1797233343.1799085,
+"d5abc3daf0457d7c": 1797233343.1799107,
+"dbe76ce3ef7dd644": 1797233363.7526472,
+"7d9afc120b16960d": 1797233385.2835956,
+"9a98e87e1742183d": 1797233406.3793736,
+"d0c9e32ae8a3c627": 1797233427.5529826,
+"ebec7eeed7942dfa": 1797233448.9069397
 },
 "sent": [
 {
@@ -5712,17 +5714,22 @@
 "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=572282",
 "summary": "מכבי חיפה מתכננת שינויים בסגל שלה בינואר, והקשר עמית ארזי צפוי לצאת בהשאלה. ארזי חזר לכשירות מלאה לאחר פציעה בשריר הארבע ראשי, אך בשל ריבוי השחקנים בעמדתו הוא לא צפוי לקבל דקות משמעותיות. רן בן שמעון נותן עדיפות לירין לוי, עלי מוחמד ואיתן אזולאי, כאשר נבות רטנר, סדריק דון ויאיר מרדכי ממתינים בספסל. ברוניניו יכול לשחק במרכז, ולכן גם מקום בסגל לא מובטח לארזי. בעונת שעברה, ארזי יצא להשאלה בהפועל כפר סבא, שם כבש שלושה שערים ב-30 משחקים. הוא מחפש קבוצה שתאפשר לו לצבור דקות משחק בליגת העל, ובמכבי חיפה כבר דיברו על הפוטנציאל שלו ולכן העניקו לו חוזה ארוך טווח. בני סכנין והפועל רמת גן מעקבים אחרי ההתפתחויות בגזרתו ומצפים לקבל מידע על כמות הדקות שיתקבלו.",
 "message": "🟡 בינוני · 🚨 העברה · מכבי חיפה · 🗞 דיווח\n\n<b>עמית ארזי צפוי לצאת בהשאלה ממכבי חיפה</b>\n\nמכבי חיפה מתכננת שינויים בסגל שלה בינואר, והקשר עמית ארזי צפוי לצאת בהשאלה. ארזי חזר לכשירות מלאה לאחר פציעה בשריר הארבע ראשי, אך בשל ריבוי השחקנים בעמדתו הוא לא צפוי לקבל דקות משמעותיות. רן בן שמעון נותן עדיפות לירין לוי, עלי מוחמד ואיתן אזולאי, כאשר נבות רטנר, סדריק דון ויאיר מרדכי ממתינים בספסל. ברוניניו יכול לשחק במרכז, ולכן גם מקום בסגל לא מובטח לארזי. בעונת שעברה, ארזי יצא להשאלה בהפועל כפר סבא, שם כבש שלושה שערים ב-30 משחקים. הוא מחפש קבוצה שתאפשר לו לצבור דקות משחק בליגת העל, ובמכבי חיפה כבר דיברו על הפוטנציאל שלו ולכן העניקו לו חוזה ארוך טווח. בני סכנין והפועל רמת גן מעקבים אחרי ההתפתחויות בגזרתו ומצפים לקבל מידע על כמות הדקות שיתקבלו.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=572282\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797233450.450139,
+"title": "הפועל תל אביב מתכוננים לניצחון בטדי",
+"orig": "בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי",
+"team": "hapoel_tel_aviv",
+"url": "https://www.one.co.il/Article/541642.html",
+"summary": "הפועל תל אביב מתכוננים למשחק הקרוב מול בית\"ר ירושלים בטדי, במטרה לחזור עם שלוש נקודות ולצמצם את הפער מול מכבי תל אביב. המאמנים מבינים שהמשחק הוא משימה קשה, אך הם מאמינים שהניצחון יאפשר להם להמשיך במאבק האליפות. ליידנר לא יהיה זמין עקב פציעה, בעוד טוריאל ואלקוקין צפויים להוביל את ההתקפה. המאמנים מציינים כי אם יפתחו חזק ויקבלו יתרון מוקדם, הדרך תהיה נוחה יותר. הפועל מתמקדים ביכולת הטדי והחשיבות של ניצחון זה למצב המורל. המטרה ברורה – לנצח בטדי ולשפר את המצב במאבק הצמרת.\n",
+"message": "🟡 בינוני · ⚽ חדשות · הפועל תל אביב · 🗞 דיווח\n\n<b>הפועל תל אביב מתכוננים לניצחון בטדי</b>\n\nהפועל תל אביב מתכוננים למשחק הקרוב מול בית&quot;ר ירושלים בטדי, במטרה לחזור עם שלוש נקודות ולצמצם את הפער מול מכבי תל אביב. המאמנים מבינים שהמשחק הוא משימה קשה, אך הם מאמינים שהניצחון יאפשר להם להמשיך במאבק האליפות. ליידנר לא יהיה זמין עקב פציעה, בעוד טוריאל ואלקוקין צפויים להוביל את ההתקפה. המאמנים מציינים כי אם יפתחו חזק ויקבלו יתרון מוקדם, הדרך תהיה נוחה יותר. הפועל מתמקדים ביכולת הטדי והחשיבות של ניצחון זה למצב המורל. המטרה ברורה – לנצח בטדי ולשפר את המצב במאבק הצמרת.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/541642.html\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-14",
-"summaries": 45,
-"triages": 10,
-"last_triage": 1797232021.8075469,
+"summaries": 49,
+"triages": 11,
+"last_triage": 1797233342.1183524,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כבר לא תרחיש דמיוני: יונייטד בסכנת ירידה ממשית",
-"verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | כך הפך אליניב ברדה את הפועל ת\"א למועמדת לאליפות",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"לא יודע למה נכנסתי שוב לכד",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר יונייטד בשפל של 95 שנה, פוצ'טינו התעקש:",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Je suis content que ça se termine\", Bruno Genesio",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | נמצא החיזוק של מכבי חיפה לינואר? \"אפשר להביא משם\" ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל גולדהאר התרשם ממפגן העוצמה של אוהדי מכבי ",
@@ -5748,6 +5755,10 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מקום אחרון בחג המולד? המשבר ביונייטד בשפל חדש",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הקשר ששב לכשירות מעוניין לצבור דקות משחק. וגם: הקב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | David Sánchez: \"Penalti para el Real Madrid no es ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester United : Mauricio Pochettino est déjà a"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester United : Mauricio Pochettino est déjà a",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הקשר הישראלי קיבל את הציון הממוצע הגבוה בקבוצה בלי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | The Silva-esque trait that proves Elliot Anderson ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue 1 : la statistique terrible de l’OL face à l",
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי"
 ]
 }
