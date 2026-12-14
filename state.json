@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"946c76d121891884": 1796618343.3740025,
-"7028c5091f0cf756": 1796618343.3740833,
-"8f835f573cb84020": 1796618345.0903904,
-"a056641b575d538f": 1796618348.316889,
 "98a131be9ac1525a": 1796618959.3901744,
 "ddde39fdba125070": 1796618959.511617,
 "41a6d1470f34d825": 1796618959.5116198,
@@ -5621,7 +5617,18 @@
 "f79d66ef54165776": 1797222719.6718442,
 "0b86589193c66476": 1797222741.1120927,
 "1de2167f3227de95": 1797222761.3590915,
-"ee70a3fb6f7f71ba": 1797222782.553352
+"ee70a3fb6f7f71ba": 1797222782.553352,
+"35ac192f1802304a": 1797223392.1906152,
+"d4b884cbc99315b0": 1797223392.869296,
+"a31f7d75d22535e7": 1797223392.869298,
+"5a3a936b095044c3": 1797223392.8692994,
+"10813991cc67aabc": 1797223392.8693008,
+"916b99f244ea8705": 1797223414.9264627,
+"76e4959c110d2444": 1797223436.974481,
+"83ae6be17b1e6337": 1797223458.1937156,
+"84f5350c0db4750f": 1797223479.9748816,
+"150921f6c8439f5f": 1797223501.5287435,
+"b1c7f82b731afd0e": 1797223523.6888044
 },
 "sent": [
 {
@@ -5668,19 +5675,22 @@
 "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=572211",
 "summary": "הפועל פתח תקווה סבלה היום (ראשון) מכה נוספת במאבק המשפטי שלה בעקבות ההפסד הטכני למכבי נתניה. הדיין פרופ' יניב ואקי דחה את בקשת המלאבסים לקיים דיון נוסף בהרכב מורחב של בית הדין העליון של ההתאחדות לכדורגל, והחלטה זו נותרה על כנו. האירוע התרחש בדקה ה-91 של המשחק, כאשר הפועל פתח תקווה שיחקה עם 12 שחקנים בזמן בעיטת עונשין, בעקבות חוסר התאמה לחוק 10 השניות החדש. הפועל טענה שהשיפוט טעה והחלטה זו סותרת פסיקה קודמת, אך הדיין קבע שאין הצדקה לקיום דיון נוסף. בנוסף, הובהר כי טעות של צוות השיפוט אינה פוטרת את הקבוצה מאחריות, והאחריות לוודא מספר השחקנים תקפה מוטלת על הקבוצה עצמה. לבסוף, הדיין הדגיש כי דיון נוסף אינו מסלול לערעור נוסף על פסק דין שכבר ניתן, ולכן ההפסד הטכני נותר על כנו.",
 "message": "🟡 בינוני · ⚽ תוצאה · הפועל פתח תקווה · 🗞 דיווח\n\n<b>בית הדין מחליט על הפסד טכני למכבי נתניה</b>\n\nהפועל פתח תקווה סבלה היום (ראשון) מכה נוספת במאבק המשפטי שלה בעקבות ההפסד הטכני למכבי נתניה. הדיין פרופ&#x27; יניב ואקי דחה את בקשת המלאבסים לקיים דיון נוסף בהרכב מורחב של בית הדין העליון של ההתאחדות לכדורגל, והחלטה זו נותרה על כנו. האירוע התרחש בדקה ה-91 של המשחק, כאשר הפועל פתח תקווה שיחקה עם 12 שחקנים בזמן בעיטת עונשין, בעקבות חוסר התאמה לחוק 10 השניות החדש. הפועל טענה שהשיפוט טעה והחלטה זו סותרת פסיקה קודמת, אך הדיין קבע שאין הצדקה לקיום דיון נוסף. בנוסף, הובהר כי טעות של צוות השיפוט אינה פוטרת את הקבוצה מאחריות, והאחריות לוודא מספר השחקנים תקפה מוטלת על הקבוצה עצמה. לבסוף, הדיין הדגיש כי דיון נוסף אינו מסלול לערעור נוסף על פסק דין שכבר ניתן, ולכן ההפסד הטכני נותר על כנו.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=572211\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797223502.4817047,
+"title": "ויניסיוס ג'וניור כבש שער מרהיב בניצחון 0:5 של ריאל על אוסאסונה",
+"orig": "השער שהזכיר לאוהדי ריאל מי זה ויניסיוס: \"תניחו לו לנפשו\" | צפו בתקציר",
+"team": "real_madrid",
+"url": "https://www.ynet.co.il/sport/worldsoccer/article/hjqpgphgqg",
+"summary": "ויניסיוס ג'וניור חזר להרכב של ריאל מדריד והבקיע שער מרהיב בניצחון 0:5 על אוסאסונה בליגה הספרדית. המאמן זינלון מוריניו ציין במלוא תמיכתו, וקרא לשחקן \"להניח לו לנפשו\" ולהתמקד בכדורגל שלו. לפני המשחק ויניסיוס איבד את מקומו הקבוע לטובת יאן דיומנדה ולא זכה לדקות משחק במפגש של ריאל עם ארסנל בליגת האלופות. השער ה-77 הגיע בעיטה מסובבת מרחוק אל הפינה העליונה, והחליף קרלוס אספי השלימו את החגיגה. מוריניו ציין שהשחקן הפגין מקצוענות ויציבות נפשית, למרות שרעש ביקורת מהקהל הלך והתגבר בחודשים האחרונים. בנוסף, שחקני הקבוצה, כולל קיליאן אמבאפה וג'וד בלינגהאם, חיבקו את ויניסיוס בחדר ההלבשה לאחר השער הרביעי.",
+"message": "🔴 חשוב · ⚽ תוצאה · ריאל מדריד · ✅ רשמי\n\n<b>ויניסיוס ג&#x27;וניור כבש שער מרהיב בניצחון 0:5 של ריאל על אוסאסונה</b>\n\nויניסיוס ג&#x27;וניור חזר להרכב של ריאל מדריד והבקיע שער מרהיב בניצחון 0:5 על אוסאסונה בליגה הספרדית. המאמן זינלון מוריניו ציין במלוא תמיכתו, וקרא לשחקן &quot;להניח לו לנפשו&quot; ולהתמקד בכדורגל שלו. לפני המשחק ויניסיוס איבד את מקומו הקבוע לטובת יאן דיומנדה ולא זכה לדקות משחק במפגש של ריאל עם ארסנל בליגת האלופות. השער ה-77 הגיע בעיטה מסובבת מרחוק אל הפינה העליונה, והחליף קרלוס אספי השלימו את החגיגה. מוריניו ציין שהשחקן הפגין מקצוענות ויציבות נפשית, למרות שרעש ביקורת מהקהל הלך והתגבר בחודשים האחרונים. בנוסף, שחקני הקבוצה, כולל קיליאן אמבאפה וג&#x27;וד בלינגהאם, חיבקו את ויניסיוס בחדר ההלבשה לאחר השער הרביעי.\n\n📰 לפי ynet ספורט · <a href=\"https://www.ynet.co.il/sport/worldsoccer/article/hjqpgphgqg\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-14",
-"summaries": 8,
-"triages": 3,
-"last_triage": 1797221482.0289934,
+"summaries": 14,
+"triages": 4,
+"last_triage": 1797223392.1902242,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי מכבי ת\"א הגישה הצעה אסטרונומית לכוכב",
-"verdict: relevant=True sport=football team=הפועל פתח תקווה tier=2 dup=None partial=False | נדחתה בקשת הפועל פתח תקוה לדיון נוסף בנוגע להפסד ה",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | מחצית ראשונה: קריסטל פאלאס - יונייטד 0:0",
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | נשיא ריאל מדריד שואף לחולל שינוי בספרד, וכבר זוכה ",
-"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | Le Bayern Munich en crise: après la claque histori",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Real Madrid-Osasuna : les compositions officielles",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | How Arsenal finally found their attacking rhythm t",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בשערים ליגה גרמנית \"המשבר מחריף\": השפל החריג ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליל ממשיכה לאבד גובה, מארסיי תצמק את הפער מפריז סן",
@@ -5704,6 +5714,12 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Deco mima a Gerard Martín con renovación a la vist",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"יותר אנרגיה משליטה, חלאילי רדף אחרי כל כדור\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La confianza de Romario",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Fermín, a un gol de su récord realizador en el Bar"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Fermín, a un gol de su récord realizador en el Bar",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית וויין רוני תקף ובחר בחלוץ ש",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 100 למוריניו: השבוע המושלם של ריאל המגוונת",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבישול הנהדר של אוסקר גלוך - והחילוף המפתיע: \"המאמ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 02:02 צפו עכשיו ליגיונרים אוסקר גלוך, שנבחר למצטיי",
+"verdict: relevant=True sport=football team=real_madrid tier=1 dup=None partial=False | השער שהזכיר לאוהדי ריאל מי זה ויניסיוס: \"תניחו לו ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | עוד סערת VAR באנגליה: \"ארסנל מחזיקה את השופטים בכי"
 ]
 }
