@@ -1,26 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0ecf166b997ced1c": 1796655300.2807398,
-"941c0cc6b8eae509": 1796655300.280745,
-"6049c586ff99e085": 1796655300.2807465,
-"8916b4571195044c": 1796655300.2807474,
-"5171822e3eef4376": 1796655300.2807486,
-"f10cb6ec7aa029b8": 1796655300.2807496,
-"9028235a0ae09211": 1796655300.2807505,
-"93ffbc8d75fc7eea": 1796655300.2807515,
-"842a548e29ac0184": 1796655300.2807517,
-"bce62efcf0c081b4": 1796655300.2807527,
-"2674e76ee975be94": 1796655300.2807534,
-"9e2f22e626242e9d": 1796655300.2807543,
-"2fb5234c3cf4d487": 1796655300.2807548,
-"f3c6bb7b90b6f82d": 1796655300.280756,
-"1c7d974d89f154c7": 1796655300.2807565,
-"45282c1307ae0dc5": 1796655300.2807589,
-"85f1b341cb5d3f15": 1796655300.2807605,
-"43315d1d136b90ee": 1796655300.2807608,
-"0f5d47f762013154": 1796655305.1083944,
-"e3d5092a6cce81a5": 1796655305.1084018,
 "240362c01e375fea": 1796655939.138093,
 "86f6139d47454432": 1796655939.341276,
 "81f115a4ef08b3ef": 1796655939.3412821,
@@ -5605,7 +5585,9 @@
 "fb0c56d713f50f7c": 1797259849.2283967,
 "b3cf3c81e66091fe": 1797259849.228401,
 "51a2f7094118ca53": 1797259849.2284014,
-"382c21564385d133": 1797259849.2284026
+"382c21564385d133": 1797259849.2284026,
+"1192bf7ff35a7feb": 1797260479.4396396,
+"6275764cef052310": 1797260483.0523455
 },
 "sent": [
 {
@@ -5781,11 +5763,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 94,
+"summaries": 95,
 "triages": 31,
 "last_triage": 1797259849.0711784,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי דיווח: זו המועמדת המובילה להחתמת דני",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל יחתום במכבי חיפה כבר בינואר? זה השחקן שרן",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | מאמן ב\"ש חוזר לליגה למפגש עם הפועל חיפה, ההרכב המש",
@@ -5814,6 +5795,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן בית\"ר ירושלים עומד בפני ההזדמנות הכי",
 "verdict: relevant=True sport=football team=הפועל חיפה tier=3 dup=None partial=False | 03:22 צפו עכשיו 20:00, ספורט2 ליגת העל 25 שנים למו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי 15 שנה: הקרע שמאיים על עתידו של סימאונה באתלט",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ברונו פרננדש מתוסכל, אמבומו יוצא בביק"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ברונו פרננדש מתוסכל, אמבומו יוצא בביק",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שלישי, ספורט4 ליגה ספרדית הרגע הגדול מתקרב: אוריין"
 ]
 }
