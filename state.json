@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"caa29f04e3745e37": 1796671684.5616958,
-"e8c18bfc859d1078": 1796671684.765498,
-"cf5e6af4f6f2248f": 1796671684.765502,
-"d7fc6c734fffb25c": 1796671684.7655044,
-"a0e741628ec8bb4d": 1796671684.7655067,
-"2b7c48b66d77c667": 1796671689.1322336,
-"1777e4ea8360b729": 1796671689.1322377,
 "52cb8237fe959ca1": 1796672320.5786695,
 "05b92eadbb71574b": 1796672320.7808454,
 "a6c2ee2e43f8d9a2": 1796672320.780849,
@@ -5582,7 +5575,10 @@
 "555c8065d8b18f0d": 1797276437.9561028,
 "99ac31e0ed598911": 1797276437.9561033,
 "b2fe1d5c20407446": 1797276437.9561043,
-"5973bc0ef7ba6196": 1797276437.9561048
+"5973bc0ef7ba6196": 1797276437.9561048,
+"b885e8250e7ecc1f": 1797277068.532044,
+"f68db1c82a0e4981": 1797277068.7493029,
+"de551ce8421238a4": 1797277072.3503973
 },
 "sent": [
 {
@@ -5794,11 +5790,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 109,
+"summaries": 110,
 "triages": 44,
 "last_triage": 1797276434.662075,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי השחקן שסירב למכבי חיפה יחתום במכבי ת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | המחליף של אלמוג כהן? \"אני רואה אותו המאמן הבא של ב",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל טל בן חיים קבע מי תניף את הצלחת במאי: \"מכ",
@@ -5827,6 +5822,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 03:51 צפו עכשיו ליגת העל בית\"ר ירושלים - הפועל תל ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | חוזרת למשחק המרכזי: ברמן תשפוט את מכבי חיפה נגד מכ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מארסקה על הערעור של סיטי: זה בזבוז של אנרגיה",
-"verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | \"חשש מיידי\": יו\"ר ההתאחדות מכנס פגישה דחופה בנוגע "
+"verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | \"חשש מיידי\": יו\"ר ההתאחדות מכנס פגישה דחופה בנוגע ",
+"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל עוד לפני שריקת הפתיחה: המעשה החריג של אוה"
 ]
 }
