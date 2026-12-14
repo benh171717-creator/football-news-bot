@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"98a131be9ac1525a": 1796618959.3901744,
-"ddde39fdba125070": 1796618959.511617,
-"41a6d1470f34d825": 1796618959.5116198,
 "9b298709ce74cda7": 1796619589.5472407,
 "fe57d5cae8a0c884": 1796619589.5473523,
 "aac2942ad7e95531": 1796620198.6181123,
@@ -5628,7 +5625,12 @@
 "83ae6be17b1e6337": 1797223458.1937156,
 "84f5350c0db4750f": 1797223479.9748816,
 "150921f6c8439f5f": 1797223501.5287435,
-"b1c7f82b731afd0e": 1797223523.6888044
+"b1c7f82b731afd0e": 1797223523.6888044,
+"8c11223247807518": 1797224132.007869,
+"d84842fb1f62bb6c": 1797224132.0078769,
+"94e93a9b712d7632": 1797224133.2813387,
+"aef96b7ade0a166c": 1797224155.5049994,
+"620dda7898a6c5f8": 1797224177.1123178
 },
 "sent": [
 {
@@ -5687,13 +5689,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 14,
+"summaries": 17,
 "triages": 4,
 "last_triage": 1797223392.1902242,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | How Arsenal finally found their attacking rhythm t",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בשערים ליגה גרמנית \"המשבר מחריף\": השפל החריג ש",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליל ממשיכה לאבד גובה, מארסיי תצמק את הפער מפריז סן",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | \"המשבר ממשיך, באיירן מינכן נראתה פגיעה\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי. ענאן חלאילי על הספסל של המארחת מהמקום האחרון, ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Polémica, análisis y reacciones del Real Madrid - ",
@@ -5720,6 +5719,9 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבישול הנהדר של אוסקר גלוך - והחילוף המפתיע: \"המאמ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 02:02 צפו עכשיו ליגיונרים אוסקר גלוך, שנבחר למצטיי",
 "verdict: relevant=True sport=football team=real_madrid tier=1 dup=None partial=False | השער שהזכיר לאוהדי ריאל מי זה ויניסיוס: \"תניחו לו ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | עוד סערת VAR באנגליה: \"ארסנל מחזיקה את השופטים בכי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | עוד סערת VAR באנגליה: \"ארסנל מחזיקה את השופטים בכי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | פוצ'טינו כבר מבין: \"ביונייטד, כל טעות גדולה יותר\" ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כבר לא תרחיש דמיוני: יונייטד בסכנת ירידה ממשית",
+"verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | כך הפך אליניב ברדה את הפועל ת\"א למועמדת לאליפות"
 ]
 }
