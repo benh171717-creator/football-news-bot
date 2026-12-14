@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9701a3bb9534b70d": 1796667933.8169625,
-"9c3106676e9ea4dd": 1796667933.8170085,
-"fcf3a17d2ec67c15": 1796667934.00999,
-"41bf0cbd8f445d6c": 1796667934.0099926,
-"ff21c1bd20550dba": 1796667934.0099957,
-"ef8eb84b3653072d": 1796667934.0099971,
-"13c19d3724eb01cd": 1796667939.34983,
-"b78f8acfaf3d310e": 1796667939.3498318,
 "9d222119834000df": 1796668572.9825265,
 "89bf053fef3e9aee": 1796668572.9825306,
 "39c849d11fde7f3d": 1796669183.729105,
@@ -5581,7 +5573,12 @@
 "d9abe1cbc9994a60": 1797272591.5234268,
 "ecb577605acd37ed": 1797272591.5234296,
 "3bd56c80348ef438": 1797272591.5234303,
-"d94346b67d2cdda9": 1797272591.5234308
+"d94346b67d2cdda9": 1797272591.5234308,
+"d282e7eb5dec1ea1": 1797273222.3617105,
+"24efd9c1937ed764": 1797273222.3617148,
+"86b9dd96ef67452e": 1797273222.3617158,
+"868c20014b3bc040": 1797273222.5122108,
+"8d5e0737e0ff55e8": 1797273226.714664
 },
 "sent": [
 {
@@ -5784,11 +5781,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 105,
+"summaries": 106,
 "triages": 41,
 "last_triage": 1797272588.5061393,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל תמורת 250 אלף יורו: השחקן הישראלי שמכבי ח",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל או ליגת העל, או ליגה א': תרחיש האימים של ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית קבוצה היסטורית: ברצלונה בדרך הבטוחה לנ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הפייבוריטית לניצחון במשחק הגדול בין בית\"ר",
@@ -5817,6 +5813,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יכריע את הכף? היתרון המפתיע של ברצלונ",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | 20:00, ספורט2 ליגת העל אחמד, גנאח וזלאטנוביץ' בהתק",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי זה מי שיציל אותה? באיירן מינכן סימנה ",
-"verdict: relevant=True sport=football team=בית״ר ירושלים tier=2 dup=None partial=False | ליגת העל מה חסר לאלמוג כהן? קפטן העבר של בית\"ר ירו"
+"verdict: relevant=True sport=football team=בית״ר ירושלים tier=2 dup=None partial=False | ליגת העל מה חסר לאלמוג כהן? קפטן העבר של בית\"ר ירו",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 03:51 צפו עכשיו ליגת העל בית\"ר ירושלים - הפועל תל "
 ]
 }
