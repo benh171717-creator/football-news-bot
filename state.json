@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3d63da0cf93c7e71": 1796647143.770363,
-"0558e5325acf18d4": 1796647143.7703664,
-"e790a0caa5f1a795": 1796647143.7703679,
-"7eb9d0b1a4a93c6a": 1796647143.7703686,
-"15e5fd81137aaa51": 1796647143.77037,
 "cabe6f11867a4d33": 1796647759.7733345,
 "9968f4e88161de40": 1796647759.9422867,
 "872968f0f324ecb8": 1796647759.94229,
@@ -5596,7 +5591,18 @@
 "2deeb0209265497c": 1797250886.216374,
 "890c51363b8f0de2": 1797250908.0801802,
 "b8b23eec48499561": 1797251536.0516195,
-"c64710a79d487cc0": 1797251536.0516236
+"c64710a79d487cc0": 1797251536.0516236,
+"dffdac81bb414daf": 1797252144.172982,
+"7e9f49fa464f1f1c": 1797252144.2922173,
+"2b6ef6c04312a364": 1797252145.975095,
+"532f250a804162c6": 1797252145.9750986,
+"e20076ec34d2e7fc": 1797252145.9751003,
+"bb3233e33b2e5087": 1797252145.9751008,
+"b0af4058e4a94cdd": 1797252145.9751017,
+"621b76ccf140eef1": 1797252167.5216987,
+"202e7bb65f85aa54": 1797252189.4449167,
+"a79a1f1d37452155": 1797252210.3514035,
+"5eb75c5e2ac9d6fb": 1797252232.049375
 },
 "sent": [
 {
@@ -5763,12 +5769,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 85,
-"triages": 24,
-"last_triage": 1797250883.9079816,
+"summaries": 87,
+"triages": 25,
+"last_triage": 1797252144.1728506,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid : José Mourinho est en train de réussi",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה החתימה כוכב שהעדיף להצטרף למכבי",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | ללא כמה משחקני המפתח: הפועל חיפה רוצה להפתיע את הפ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | חלוץ הפועל תל אביב סומן כפיתרון לטווח הארוך, עם הת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : plus de 1000 supporters attendus à Doha pour",
@@ -5796,6 +5800,8 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | המחליף של אלמוג כהן? \"אני רואה אותו המאמן הבא של ב",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל טל בן חיים קבע מי תניף את הצלחת במאי: \"מכ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | נגד בית\"ר, וקללת ה-14 בדצמבר: האתגר הכפול של הפועל",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"אני מאוד מעריך את ערן זהבי, אבל אלי אוחנ"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"אני מאוד מעריך את ערן זהבי, אבל אלי אוחנ",
+"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | \"אין לי בעיה להפסיד למכבי חיפה 4:0, אבל ככה אנחנו ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 25 שנים בלי האיש שנכנס לכדורגל עשיר ולא יצא ממנו ב"
 ]
 }
