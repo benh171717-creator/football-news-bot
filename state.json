@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a297ef8805202090": 1796633361.7372966,
-"d8026791585b6560": 1796633361.864507,
-"271f4aad8d0604d3": 1796633361.864509,
-"024a537972827c09": 1796633361.8645105,
 "02619a4c283dae5b": 1796633974.0275185,
 "153b4f8e0faf5684": 1796633974.0275264,
 "a207ee980ece244d": 1796633974.157379,
@@ -5590,7 +5586,9 @@
 "c847ded7dca288db": 1797237567.6591198,
 "cbf8c7e20a1ebbed": 1797237568.5353844,
 "fedd4c60dd1be1e3": 1797237589.5784423,
-"879df299f570347d": 1797237611.6400235
+"879df299f570347d": 1797237611.6400235,
+"f8c7829854423231": 1797238241.614131,
+"ac8465149bf6a828": 1797238243.5425062
 },
 "sent": [
 {
@@ -5748,11 +5746,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 72,
+"summaries": 73,
 "triages": 14,
 "last_triage": 1797237567.624757,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הקשר ששב לכשירות מעוניין לצבור דקות משחק. וגם: הקב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | David Sánchez: \"Penalti para el Real Madrid no es ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester United : Mauricio Pochettino est déjà a",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הקשר הישראלי קיבל את הציון הממוצע הגבוה בקבוצה בלי",
@@ -5781,6 +5778,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Mercato PSG : la presse espagnole relance la piste",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Why this must be the week for Mauricio Pochettino ",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | בעקבות הרעה בתנאים: שחקני טבריה סירבו לעלות לאימון",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | טדי צפוי להיות מלא, גדראני חוזר להרכב בית\"ר"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | טדי צפוי להיות מלא, גדראני חוזר להרכב בית\"ר",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל דרמה בעירוני טבריה: שחקנים התבקשו להתפנות"
 ]
 }
