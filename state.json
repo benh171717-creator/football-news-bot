@@ -1,22 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ec899f0ff4a12d2a": 1796623331.644729,
-"f80f94136024750c": 1796623331.644823,
-"e6a8ae9aabfae8f6": 1796623331.644855,
-"a09cade01035182a": 1796623331.7584183,
-"a21660654c0c4c73": 1796623960.1429355,
-"eacb622dd03c5b93": 1796623960.1429906,
-"17eec8a705c036e8": 1796623960.1429915,
-"9183a83a19cc9611": 1796623960.1429927,
-"9ba5adfb09824ad6": 1796623960.2764528,
-"1f1b6c9d5ebd0363": 1796623960.2764559,
-"0e034e2df1bb627b": 1796623960.2764573,
-"168ed094be0c9efd": 1796623960.368036,
-"3803683fa3e1aaa4": 1796623964.2395508,
-"e2795773e9381ce8": 1796623964.2395525,
-"0985c435f57b6c1f": 1796623964.2395537,
-"8c87a9a81193831e": 1796623964.2395546,
 "03a97dad7c690968": 1796624601.1090498,
 "8d40b564c2ff752c": 1796624601.109107,
 "a5969c240c334054": 1796624601.1092072,
@@ -5626,7 +5610,14 @@
 "82f8e23400cc770e": 1797227409.5835338,
 "84009eb5e38fe894": 1797228018.2394807,
 "e0d26991691a5b1c": 1797228018.982006,
-"5b8fc1fb273af089": 1797228040.137363
+"5b8fc1fb273af089": 1797228040.137363,
+"bd30944179335450": 1797228662.113362,
+"5447133077174b2c": 1797228663.922344,
+"90dc285aa5c72bc7": 1797228685.8573852,
+"c71262537638227d": 1797228707.6098945,
+"eb888993b6c2a9bf": 1797228728.7880445,
+"8bf1c4f42f6ebf51": 1797228749.6427877,
+"7932a596949254f1": 1797228770.926087
 },
 "sent": [
 {
@@ -5691,19 +5682,22 @@
 "url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2022219/",
 "summary": "מכבי תל אביב חווה משחק חלש נגד הפועל ירושלים, במעמד ציון 120 שנה להיווסדו, והפסידה נקודות במירוץ האליפות. מיץ' גולדהאר, הבעלים, נכח במשחק, שוחח עם השחקנים בחדר ההלבשה וצפה מהיציע, והביע התרשמות ממפגן האוהדים אך גם ביקורת על הביצועים. \"נחזיר למיץ' בסוף העונה. ניתן לו סיבות לשמוח\", נרשם כי אמר שחקן אחד. בנוסף, הקבוצה תתמודד בשבוע הבא עם מכבי חיפה של רן בן שמעון, והצפויה לחזור עם הליו וארלה לאחר בדיקה בשריר הרגל. רועי משפתי ימשיך לעמוד בשער לאחר כרטיס אדום של אופק מליקה לפני שבוע.",
 "message": "🟡 בינוני · ⚽ תוצאה · מכבי תל אביב · 🗞 דיווח\n\n<b>בעלים של מכבי ת״א מציין צורך לשפר אחרי משחק חלש מול הפועל ירושלים</b>\n\nמכבי תל אביב חווה משחק חלש נגד הפועל ירושלים, במעמד ציון 120 שנה להיווסדו, והפסידה נקודות במירוץ האליפות. מיץ&#x27; גולדהאר, הבעלים, נכח במשחק, שוחח עם השחקנים בחדר ההלבשה וצפה מהיציע, והביע התרשמות ממפגן האוהדים אך גם ביקורת על הביצועים. &quot;נחזיר למיץ&#x27; בסוף העונה. ניתן לו סיבות לשמוח&quot;, נרשם כי אמר שחקן אחד. בנוסף, הקבוצה תתמודד בשבוע הבא עם מכבי חיפה של רן בן שמעון, והצפויה לחזור עם הליו וארלה לאחר בדיקה בשריר הרגל. רועי משפתי ימשיך לעמוד בשער לאחר כרטיס אדום של אופק מליקה לפני שבוע.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2022219/\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797228686.735782,
+"title": "מוריניו: אין צורך לשחרר את ויניסיוס",
+"orig": "\"הגיע הזמן שתעזבו אותו בשקט\": מוריניו נחלץ להגנת ויניסיוס הברזילאי כבש שער נפלא ב-0:5 על אוסאסונה, מאמן ריאל גיבה אותו והתייחס למאבק האליפות: \"לא רואה זאת כאפשרי או בלתי אפשרי\" 07:54 14/12/2026 מערכת וואלה ספורט",
+"team": "real_madrid",
+"url": "https://sports.walla.co.il/item/3879421",
+"summary": "מוריניו, מאמן ריאל מדריד, הדגיש לאחר ניצחון 0:5 על אוסאסונה כי אין צורך לשחרר את ויניסיוס הברזילאי. הוא ציין שהשחקן מציג רוגע, בגרות ומקצוענות, ושקבוצת המועדון תומכת בו. בנוסף, המאמ\"ן הבהיר כי אין כוונה לשחרר את טיאגו פיטארץ' בחלון ינואר. הוא גם הביע את דעתו על סיכויי האליפות, שאינם ניתנים להערכה מראש. המאמר מתאר את תגובת המאמ\"ן לשחקנים ולקהל, תוך התמקדות בוויניסיוס ובברנרדו סילבה. המאמר אינו כולל תוצאות משחקים או נתונים כספיים, אלא מתמקד בדברים שהמאמן אמר. אין אזכור של מידע סותר או לא מדויק מהטקסט המקורי.",
+"message": "🟡 בינוני · 👔 מאמן · ריאל מדריד · 🗞 דיווח\n\n<b>מוריניו: אין צורך לשחרר את ויניסיוס</b>\n\nמוריניו, מאמן ריאל מדריד, הדגיש לאחר ניצחון 0:5 על אוסאסונה כי אין צורך לשחרר את ויניסיוס הברזילאי. הוא ציין שהשחקן מציג רוגע, בגרות ומקצוענות, ושקבוצת המועדון תומכת בו. בנוסף, המאמ&quot;ן הבהיר כי אין כוונה לשחרר את טיאגו פיטארץ&#x27; בחלון ינואר. הוא גם הביע את דעתו על סיכויי האליפות, שאינם ניתנים להערכה מראש. המאמר מתאר את תגובת המאמ&quot;ן לשחקנים ולקהל, תוך התמקדות בוויניסיוס ובברנרדו סילבה. המאמר אינו כולל תוצאות משחקים או נתונים כספיים, אלא מתמקד בדברים שהמאמן אמר. אין אזכור של מידע סותר או לא מדויק מהטקסט המקורי.\n\n📰 לפי וואלה ספורט · <a href=\"https://sports.walla.co.il/item/3879421\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-14",
-"summaries": 25,
+"summaries": 31,
 "triages": 7,
 "last_triage": 1797228018.2116024,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 2-2: Barça Atlètic - Reus FC Reddis, en directo",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית \"ההימור האחרון\": אם פוצ'טינו ייכשל, מנ",
-"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | קביעתו של בית הדין בנוגע לאירועים מול מכבי נתניה, ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | Barça Atlètic - Reus, en imágenes",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Bayern es un drama",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Rennes 4-2 Monaco et Lorient 2-0 Lille : Le double",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Dur de leur reprocher quelque chose\": comment exp",
 "verdict: relevant=True sport=football team=real_madrid tier=3 dup=None partial=True | Un partido redondo del Real Madrid",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El caso del techo infinito",
@@ -5727,6 +5721,12 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל גולדהאר התרשם ממפגן העוצמה של אוהדי מכבי ",
 "verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | Cubarsí se corona hoy con el Golden Boy",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | גלוך כיכב ונבחר למצטיין - אז למה הגיע החילוף המפתי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי אחרי ההצגה של ריאל מדריד, מוריניו נחר"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי אחרי ההצגה של ריאל מדריד, מוריניו נחר",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי תל אביב בדרך לחיזוק דרמטי בינואר? \"ז",
+"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | \"הגיע הזמן שתעזבו אותו בשקט\": מוריניו נחלץ להגנת ו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Adeyemi funciona",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Kays Ruiz: \"Descubrí las fiestas de Barcelona, que",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Raphinha cumple 30 años como 'Pichichi' total sin ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las notas de Julio Salinas: Martín Landaluce, crac"
 ]
 }
