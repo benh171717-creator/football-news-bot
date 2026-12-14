@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6876a9df04cdd998": 1796645885.418172,
-"dd6cbcb678843a9c": 1796645885.4181762,
-"97b05b88792fe1cb": 1796645885.4181778,
-"75fc27bcf34118ef": 1796645885.4181788,
-"1828221a7eb43f78": 1796645885.4181795,
-"02b5798f1cf6af5e": 1796645885.4181807,
 "243e7ac374dd5419": 1796646501.2682886,
 "3d63da0cf93c7e71": 1796647143.770363,
 "0558e5325acf18d4": 1796647143.7703664,
@@ -5593,7 +5587,15 @@
 "aea263946b5da552": 1797250276.4252071,
 "6045dee07d6d54ec": 1797250276.5399354,
 "4b0f083b3aedfa5d": 1797250276.5399392,
-"18dd009eadc03fbf": 1797250276.539941
+"18dd009eadc03fbf": 1797250276.539941,
+"f35cc7b64a96bc03": 1797250884.0256271,
+"e4ac8a72af5a0575": 1797250886.2163687,
+"46903078e6efc47a": 1797250886.2163706,
+"75b787f0c102229f": 1797250886.2163713,
+"857245510b3b17b2": 1797250886.2163723,
+"ff7cb9c4590a3190": 1797250886.2163732,
+"2deeb0209265497c": 1797250886.216374,
+"890c51363b8f0de2": 1797250908.0801802
 },
 "sent": [
 {
@@ -5760,11 +5762,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 84,
-"triages": 23,
-"last_triage": 1797249642.9662123,
+"summaries": 85,
+"triages": 24,
+"last_triage": 1797250883.9079816,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל ת\"א שוקלים שלא לרשום את הגנאי למשחק בטדי. ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid : José Mourinho est en train de réussi",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה החתימה כוכב שהעדיף להצטרף למכבי",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | ללא כמה משחקני המפתח: הפועל חיפה רוצה להפתיע את הפ",
@@ -5793,6 +5794,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | המחליף של אלמוג כהן? \"אני רואה אותו המאמן הבא של ב",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל טל בן חיים קבע מי תניף את הצלחת במאי: \"מכ",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | נגד בית\"ר, וקללת ה-14 בדצמבר: האתגר הכפול של הפועל"
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | נגד בית\"ר, וקללת ה-14 בדצמבר: האתגר הכפול של הפועל",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"אני מאוד מעריך את ערן זהבי, אבל אלי אוחנ"
 ]
 }
