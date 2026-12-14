@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"95e4e0dba7e3e0e8": 1796662901.6511016,
 "324c6311d3883f07": 1796663542.8810809,
 "1b84fd4cb5de708c": 1796663542.881085,
 "cbaf67c55a6b6a3f": 1796663542.881086,
@@ -5575,7 +5574,9 @@
 "9d1626ef7272981d": 1797267486.3538737,
 "7eed31ba31940653": 1797267486.3538747,
 "34462a7694c9cae6": 1797267486.3538754,
-"9ce1a10120cade7a": 1797267486.3538792
+"9ce1a10120cade7a": 1797267486.3538792,
+"197b387f3f367260": 1797268116.4210174,
+"c4909e792ee0f10e": 1797268120.332472
 },
 "sent": [
 {
@@ -5778,11 +5779,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 101,
+"summaries": 102,
 "triages": 37,
 "last_triage": 1797267483.100755,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | טדי צפוי להיות מלא, גדראני חוזר להרכב בית\"ר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל דרמה בעירוני טבריה: שחקנים התבקשו להתפנות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה הולנדית אוסקר גלוך אחרי הבישול:\"הופתעתי, אבל ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הסיכוי של טבריה להימנע מפירוק: 2 מיליון ש\"ח והישאר",
@@ -5811,6 +5811,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | נדב נידם חשף את הרגע בו נשבר: \"פתאום הבנתי שאני לא",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגיונרים דניאל פרץ לא קיבל שם הזדמנות: עכשיו בגרמ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית מחשב-העל בדק: האם מנצ'סטר יונייטד בדרך",
-"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | טעות יקרה: הערעור של סכנין הוביל להחמרת עונשו של א"
+"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | טעות יקרה: הערעור של סכנין הוביל להחמרת עונשו של א",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יכריע את הכף? היתרון המפתיע של ברצלונ"
 ]
 }
