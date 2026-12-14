@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fcf273c32b70b1fe": 1796631480.5794048,
-"f1c40062e8b729e6": 1796631480.7050493,
-"71b0efae3975da89": 1796631480.705053,
-"7494eda800361e31": 1796631486.3821216,
-"c8d428e69cf0890a": 1796631486.3821237,
-"75b0f2dc36229933": 1796632112.3363733,
-"3ff3c00725b6e969": 1796632112.3365169,
-"5203eeb1bcb0e732": 1796632112.3366475,
 "a3be50588500b22c": 1796632724.5008168,
 "c40d31ec21b3b6a5": 1796632724.5010684,
 "d351a2661cfc7c9b": 1796632724.501109,
@@ -5594,7 +5586,13 @@
 "19d8b4f815db5d4d": 1797236202.2091198,
 "a2e853739b0b1cbd": 1797236222.3757606,
 "be3ee6c14648e831": 1797236244.6865747,
-"945e6675ca0e1787": 1797236266.7341812
+"945e6675ca0e1787": 1797236266.7341812,
+"b8b6c8b401e284d6": 1797236875.2347877,
+"99a2cb65df9faaf1": 1797236876.7853017,
+"63526dde05b7a461": 1797236898.4087174,
+"bd547cb4291bf5e4": 1797236920.3645344,
+"d842f7ea25166c37": 1797236941.3752792,
+"f5904c8047703136": 1797236961.5183365
 },
 "sent": [
 {
@@ -5743,14 +5741,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 66,
+"summaries": 70,
 "triages": 13,
 "last_triage": 1797236135.8078232,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | זמירות חדשות במכבי חיפה לגבי יכולתו של צונאמי",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 07:05 צפו עכשיו ליגת העל שובר שוויון בכדורגל הישרא",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Manchester United: quand Harry Maguire met KO son ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 'Brain team & the professor' - how Hull City are d",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי \"זה נראה כמו ת\"א\": סערה בא",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מקום אחרון בחג המולד? המשבר ביונייטד בשפל חדש",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הקשר ששב לכשירות מעוניין לצבור דקות משחק. וגם: הקב",
@@ -5776,6 +5770,10 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"סאות'המפטון מובילה במרוץ אחר דניאל דאפה\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Le petit braquage\" du \"gang des Marseillais\": la ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי דיווח: זו המועמדת המובילה להחתמת דני",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון",
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל יחתום במכבי חיפה כבר בינואר? זה השחקן שרן",
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | מאמן ב\"ש חוזר לליגה למפגש עם הפועל חיפה, ההרכב המש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Mercato PSG : la presse espagnole relance la piste",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Why this must be the week for Mauricio Pochettino "
 ]
 }
