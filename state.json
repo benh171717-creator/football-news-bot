@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8e3a770d528ed56d": 1796603261.9568672,
-"e6f82e5a3208c741": 1796603262.1512887,
-"aae922240eee0c05": 1796603262.1512916,
-"49ef99729eeab9ab": 1796603286.9782772,
-"4da104d4bf9db5a2": 1796603308.2991805,
-"2175dfb1c5f1851c": 1796603329.2452433,
-"d15698a0210daa00": 1796603349.7160823,
-"eaeb48535cfe51b2": 1796603369.8610892,
 "7cc8235bc28ac1ef": 1796604001.6605804,
 "6944a691ca326761": 1796604001.660582,
 "741d535c8b4c0fa6": 1796604001.660583,
@@ -5586,7 +5578,16 @@
 "9940ac1c194b340a": 1797207742.9603055,
 "a5dad09f0afaca39": 1797207743.057082,
 "0279afdea6213ae7": 1797207743.2799976,
-"cda2bc66e937eb98": 1797207743.3986437
+"cda2bc66e937eb98": 1797207743.3986437,
+"705a18480f4bae37": 1797208353.9506075,
+"9b79e80e326c8fda": 1797208374.7885065,
+"7a15fe741c8fed19": 1797208396.2548664,
+"67fa9edc647594ee": 1797208416.6686468,
+"3b6a2bffe3d5a1e9": 1797208436.761126,
+"b6a002da68715842": 1797208456.978075,
+"3ad008628abee7ab": 1797208478.139341,
+"fb208ec691236f7c": 1797208498.2900467,
+"b81bff4bfb30a287": 1797208518.3757281
 },
 "sent": [
 {
@@ -5636,11 +5637,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 0,
-"triages": 1,
-"last_triage": 1797206939.0268736,
+"summaries": 1,
+"triages": 2,
+"last_triage": 1797208352.2619157,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carton jaune insolite lors de Lorient-Lille: le ge",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La 'generación Tunkara' tendrá más oportunidades",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית בין אדמס לחברו: ארסנל זכתה ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | בין אדמס לחברו: ארסנל זכתה לסיוע ב-1:4 על בורנמות'",
@@ -5669,6 +5669,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית \"ההימור האחרון\": אם פוצ'טינו ייכשל, מנ",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | קביעתו של בית הדין בנוגע לאירועים מול מכבי נתניה, ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | Barça Atlètic - Reus, en imágenes",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Bayern es un drama"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Bayern es un drama",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Rennes 4-2 Monaco et Lorient 2-0 Lille : Le double"
 ]
 }
