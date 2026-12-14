@@ -5611,7 +5611,15 @@
 "133c330af0dc3f40": 1797229377.4058235,
 "061020931d9c6895": 1797229377.8024418,
 "95427c87921d5e40": 1797229399.0117302,
-"e057e32593c5e03c": 1797229420.4889984
+"e057e32593c5e03c": 1797229420.4889984,
+"cd660363fc8baba2": 1797230029.353676,
+"da215ee0f7dd08b4": 1797230029.3536777,
+"067ff5a6c81b4691": 1797230029.3536782,
+"9ee32f1602074a87": 1797230029.3536787,
+"83dc4f0dfbe218e0": 1797230029.353679,
+"dfb8c5c4b2ee93fe": 1797230029.3536794,
+"81fbbfa5597cb7c5": 1797230029.3536801,
+"34651da269ccaf22": 1797230030.8380747
 },
 "sent": [
 {
@@ -5697,11 +5705,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 33,
+"summaries": 34,
 "triages": 8,
 "last_triage": 1797229377.3762677,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El caso del techo infinito",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Deco mima a Gerard Martín con renovación a la vist",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"יותר אנרגיה משליטה, חלאילי רדף אחרי כל כדור\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La confianza de Romario",
@@ -5730,6 +5737,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Raphinha cumple 30 años como 'Pichichi' total sin ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las notas de Julio Salinas: Martín Landaluce, crac",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי באנגליה מצפים להחתמת הכוכב מליגת העל",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | DIRECT. Mercato: entraîneur, président... du mouve"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | DIRECT. Mercato: entraîneur, président... du mouve",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"גלוך מתעתע, האיכות האישית שלו באה לידי ביטוי\""
 ]
 }
