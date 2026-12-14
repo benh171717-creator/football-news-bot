@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7cc8235bc28ac1ef": 1796604001.6605804,
-"6944a691ca326761": 1796604001.660582,
-"741d535c8b4c0fa6": 1796604001.660583,
-"4ac3a6c4e7a2e2f0": 1796604005.0665057,
-"4bf01cad2ae19e1a": 1796604006.1833324,
-"4669d44390281b0f": 1796604007.2302036,
-"8e1323629da2589d": 1796604009.0328207,
-"0ee792e01384bc08": 1796604009.4260304,
-"d2dd9aed90f258fb": 1796604009.5318642,
-"0ad78ab30d25dbb6": 1796604012.493958,
-"650784b635a27e7c": 1796604033.8926306,
 "ba647c61de95560b": 1796604669.7518828,
 "1bca72f2395a63ad": 1796604692.6369574,
 "cf7ebc1e0bb65768": 1796604714.1067863,
@@ -5587,7 +5576,17 @@
 "b6a002da68715842": 1797208456.978075,
 "3ad008628abee7ab": 1797208478.139341,
 "fb208ec691236f7c": 1797208498.2900467,
-"b81bff4bfb30a287": 1797208518.3757281
+"b81bff4bfb30a287": 1797208518.3757281,
+"e8e2659d8db1bc34": 1797209125.7631936,
+"3c7ec4e20827e3d4": 1797209125.7631962,
+"c2c406e546b5ffdc": 1797209127.5387313,
+"85908e5d2543accd": 1797209128.445527,
+"f1f9e4425ce5a9fe": 1797209128.5523493,
+"acb35714fede51f5": 1797209129.8609667,
+"fd5d8925a91da28c": 1797209151.5583975,
+"3213ad59cd7f050c": 1797209171.8077815,
+"8f6b77e4467ab8ef": 1797209191.9188323,
+"de357df2e93bba91": 1797209211.9986682
 },
 "sent": [
 {
@@ -5637,12 +5636,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 1,
+"summaries": 3,
 "triages": 2,
 "last_triage": 1797208352.2619157,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La 'generación Tunkara' tendrá más oportunidades",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית בין אדמס לחברו: ארסנל זכתה ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | בין אדמס לחברו: ארסנל זכתה לסיוע ב-1:4 על בורנמות'",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | השלושער של חלוץ הפועל ת\"א מול ברצלונה חזר לכותרות ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Bundesliga : le Bayern Munich s’enfonce dans la cr",
@@ -5670,6 +5667,8 @@
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | קביעתו של בית הדין בנוגע לאירועים מול מכבי נתניה, ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | Barça Atlètic - Reus, en imágenes",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Bayern es un drama",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Rennes 4-2 Monaco et Lorient 2-0 Lille : Le double"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Rennes 4-2 Monaco et Lorient 2-0 Lille : Le double",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Dur de leur reprocher quelque chose\": comment exp",
+"verdict: relevant=True sport=football team=real_madrid tier=3 dup=None partial=True | Un partido redondo del Real Madrid"
 ]
 }
