@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0ed1fa8ff4bc9656": 1796635866.1639886,
 "229e6e57478c3ab8": 1796636474.5278983,
 "0427515d59ce1acb": 1796636474.6721764,
 "94bb6d53e5efbaee": 1796636474.6721807,
@@ -5583,7 +5582,13 @@
 "183aba561293afa9": 1797240156.7329264,
 "852d316a22156593": 1797240156.732929,
 "a6d1a80daae54fb2": 1797240156.7329364,
-"801ee239d0f1e0f6": 1797240156.7329385
+"801ee239d0f1e0f6": 1797240156.7329385,
+"e1081ca13935f41a": 1797240782.539416,
+"573a31c6aa112ed0": 1797240782.5396445,
+"9c004066bbf367c0": 1797240782.587956,
+"727e54e1081c73b8": 1797240782.5879586,
+"c660511532bfc252": 1797240782.5879593,
+"121aa8a510d0e4af": 1797240784.9723048
 },
 "sent": [
 {
@@ -5741,11 +5746,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 75,
+"summaries": 76,
 "triages": 16,
 "last_triage": 1797240155.4727945,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הקשר הישראלי קיבל את הציון הממוצע הגבוה בקבוצה בלי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | The Silva-esque trait that proves Elliot Anderson ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue 1 : la statistique terrible de l’OL face à l",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי",
@@ -5774,6 +5778,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | טדי צפוי להיות מלא, גדראני חוזר להרכב בית\"ר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל דרמה בעירוני טבריה: שחקנים התבקשו להתפנות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה הולנדית אוסקר גלוך אחרי הבישול:\"הופתעתי, אבל ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הסיכוי של טבריה להימנע מפירוק: 2 מיליון ש\"ח והישאר"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הסיכוי של טבריה להימנע מפירוק: 2 מיליון ש\"ח והישאר",
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל תמורת 250 אלף יורו: השחקן הישראלי שמכבי ח"
 ]
 }
