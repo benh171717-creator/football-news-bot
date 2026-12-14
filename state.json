@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a7c2dca753d9ed63": 1796635229.1412864,
-"d92277714335ac1c": 1796635229.1412942,
-"9d6678ad14f575f7": 1796635229.2746644,
-"1e0fd446c7bf61b3": 1796635233.3620632,
 "0ed1fa8ff4bc9656": 1796635866.1639886,
 "229e6e57478c3ab8": 1796636474.5278983,
 "0427515d59ce1acb": 1796636474.6721764,
@@ -5582,7 +5578,12 @@
 "e5e281fbaed3b9fc": 1797238874.27329,
 "f94be8c3286d84d3": 1797239502.4467294,
 "84319f117b4ca19e": 1797239503.9648194,
-"d2fe4b5079436ac2": 1797239525.9107146
+"d2fe4b5079436ac2": 1797239525.9107146,
+"b35494575a6726cc": 1797240155.526616,
+"183aba561293afa9": 1797240156.7329264,
+"852d316a22156593": 1797240156.732929,
+"a6d1a80daae54fb2": 1797240156.7329364,
+"801ee239d0f1e0f6": 1797240156.7329385
 },
 "sent": [
 {
@@ -5741,8 +5742,8 @@
 ],
 "day": "2026-12-14",
 "summaries": 75,
-"triages": 15,
-"last_triage": 1797238874.2294052,
+"triages": 16,
+"last_triage": 1797240155.4727945,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הקשר הישראלי קיבל את הציון הממוצע הגבוה בקבוצה בלי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | The Silva-esque trait that proves Elliot Anderson ",
