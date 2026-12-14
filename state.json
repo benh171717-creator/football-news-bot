@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"aac2942ad7e95531": 1796620198.6181123,
-"2714c6d31a20149a": 1796620198.6181421,
-"dae4504f33cdbc03": 1796620198.6181436,
-"c3f98e7cbbc81990": 1796620198.6182709,
-"bf4134fb48145918": 1796620198.6183174,
-"4981ee4764b6c645": 1796620198.7381656,
-"e46e6606d3e72d43": 1796620202.6367602,
-"d84a9b49f181606a": 1796620202.6367629,
-"11ead8d5f7f7da6a": 1796620202.6367657,
-"16366d3bd7b2509f": 1796620202.6367667,
-"aa44630beb66b928": 1796620202.636769,
 "5eed8dfe88fed46a": 1796620831.4665556,
 "94f5d873ea01bd5e": 1796620831.466601,
 "250d8b6288107588": 1796620831.466672,
@@ -5636,7 +5625,8 @@
 "6246e027b36b1c31": 1797224787.4918256,
 "1db3683a9df812ff": 1797224808.5469892,
 "eff4fb1df4f262df": 1797224828.968829,
-"798079ed84436116": 1797224850.8990366
+"798079ed84436116": 1797224850.8990366,
+"37234729c2a6e3ac": 1797225458.314775
 },
 "sent": [
 {
@@ -5695,11 +5685,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 19,
+"summaries": 20,
 "triages": 5,
 "last_triage": 1797224786.6332884,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Polémica, análisis y reacciones del Real Madrid - ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | OL - OM : les compositions officielles",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל מכבי חיפה בדרך לשינוי דרמטי בהגנה? \"בן שמ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ארסנל נשמה לרווחה: \"הראינו אופי אחרי שבועות קשים\" ",
@@ -5728,6 +5717,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כבר לא תרחיש דמיוני: יונייטד בסכנת ירידה ממשית",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | כך הפך אליניב ברדה את הפועל ת\"א למועמדת לאליפות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"לא יודע למה נכנסתי שוב לכד",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר יונייטד בשפל של 95 שנה, פוצ'טינו התעקש:"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר יונייטד בשפל של 95 שנה, פוצ'טינו התעקש:",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Je suis content que ça se termine\", Bruno Genesio"
 ]
 }
