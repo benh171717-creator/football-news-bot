@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3dec2fe30b750332": 1796643367.9283261,
-"2f4132d818b12e11": 1796643368.0858023,
 "c6a0ee4bbe7f4257": 1796643977.154312,
 "b6accedb00f752e0": 1796643977.1543179,
 "190012a1f4b18512": 1796643985.1310825,
@@ -5591,7 +5589,10 @@
 "61f097b75dd5d68d": 1797247084.3919694,
 "3126a5a87a5259cc": 1797247085.232541,
 "007b61d56971cbeb": 1797247710.6726263,
-"cc10b8053f98a0f3": 1797247713.1436536
+"cc10b8053f98a0f3": 1797247713.1436536,
+"4f2a1294e190ea94": 1797248340.4461262,
+"3590649909aceb05": 1797248340.44613,
+"ca6c9876eb1a4b91": 1797248341.8499124
 },
 "sent": [
 {
@@ -5750,8 +5751,8 @@
 ],
 "day": "2026-12-14",
 "summaries": 82,
-"triages": 21,
-"last_triage": 1797247084.3218231,
+"triages": 22,
+"last_triage": 1797248340.373244,
 "debug": [
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | מסתמנת תפנית לגבי עתידו של לירן חזן: \"כרגע זה לא ע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | סאות'המפטון מחכה לדאפה - וסומכת על פרץ שיעשה את הע",
