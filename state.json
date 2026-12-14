@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"1909c54f6f5345f7": 1796656601.165838,
-"ab2896b39f82f857": 1796656601.3603282,
-"62db0662b2a8658c": 1796656607.940097,
 "460ee974e892ac12": 1796657242.0848033,
 "6d4f67124ed5a620": 1796657242.2861264,
 "0f3cdff92204c13c": 1796657242.2861311,
@@ -5582,7 +5579,10 @@
 "563e83fff128f38b": 1797261118.7210069,
 "74983b8fad8432fb": 1797261118.7210114,
 "86d9cafb60cdc234": 1797261118.7210119,
-"8ff59448f7107ac5": 1797261118.7210152
+"8ff59448f7107ac5": 1797261118.7210152,
+"1ed205d2196bc369": 1797261745.997665,
+"d381bcb7dfe7dd60": 1797261745.99767,
+"ccaca9448eca51a8": 1797261749.6983554
 },
 "sent": [
 {
@@ -5758,11 +5758,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 95,
+"summaries": 96,
 "triages": 32,
 "last_triage": 1797261115.3333447,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל יחתום במכבי חיפה כבר בינואר? זה השחקן שרן",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | מאמן ב\"ש חוזר לליגה למפגש עם הפועל חיפה, ההרכב המש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Mercato PSG : la presse espagnole relance la piste",
@@ -5791,6 +5790,7 @@
 "verdict: relevant=True sport=football team=הפועל חיפה tier=3 dup=None partial=False | 03:22 צפו עכשיו 20:00, ספורט2 ליגת העל 25 שנים למו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי 15 שנה: הקרע שמאיים על עתידו של סימאונה באתלט",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ברונו פרננדש מתוסכל, אמבומו יוצא בביק",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שלישי, ספורט4 ליגה ספרדית הרגע הגדול מתקרב: אוריין"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שלישי, ספורט4 ליגה ספרדית הרגע הגדול מתקרב: אוריין",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 06:38 צפו עכשיו ליגת העל דרמה בליגת העל: ההתאחדות "
 ]
 }
