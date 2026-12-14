@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fd197f0844ccbd29": 1796640229.2843456,
 "48658232f8a3a3d5": 1796640867.8279967,
 "a1921696612cc36c": 1796640867.8281353,
 "4997bc814d634ecd": 1796640867.9717739,
@@ -5588,7 +5587,11 @@
 "729cebb871df43bd": 1797244565.3499887,
 "d854ac329830aac1": 1797244565.349991,
 "455b7881c4a224cd": 1797244565.3499923,
-"82c2078305be3088": 1797244566.9481869
+"82c2078305be3088": 1797244566.9481869,
+"48ab2484f1b95535": 1797245196.4911654,
+"df6698b1cb9f7922": 1797245196.491168,
+"096618f3c1298b61": 1797245196.4911692,
+"e0d7702503c69c92": 1797245198.5366457
 },
 "sent": [
 {
@@ -5746,11 +5749,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 79,
+"summaries": 80,
 "triages": 19,
 "last_triage": 1797243915.9914758,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | המחווה המרגשת של פרדראג ראיקוביץ' אחרי האסון שוער ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | 10 עמדות סגורות: ההכנות של בית\"ר ירושלים להפועל תל",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | OM: \"Gouiri a passé un cap\", comment l'attaquant m",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | מסתמנת תפנית לגבי עתידו של לירן חזן: \"כרגע זה לא ע",
@@ -5779,6 +5781,7 @@
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל תמורת 250 אלף יורו: השחקן הישראלי שמכבי ח",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל או ליגת העל, או ליגה א': תרחיש האימים של ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית קבוצה היסטורית: ברצלונה בדרך הבטוחה לנ",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הפייבוריטית לניצחון במשחק הגדול בין בית\"ר"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הפייבוריטית לניצחון במשחק הגדול בין בית\"ר",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי השחקן שסירב למכבי חיפה יחתום במכבי ת"
 ]
 }
