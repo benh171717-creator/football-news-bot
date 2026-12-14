@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5eed8dfe88fed46a": 1796620831.4665556,
-"94f5d873ea01bd5e": 1796620831.466601,
-"250d8b6288107588": 1796620831.466672,
-"47d10f22c7f1a30b": 1796620831.4667122,
-"242f2cdcae31572d": 1796620831.4667487,
-"c63c1466be7be2bd": 1796620835.6087284,
 "4864f33423f49207": 1796621463.3958316,
 "7657b1d0b0d054fa": 1796621463.3958328,
 "852a2a0b71a42fc6": 1796621463.3959823,
@@ -5626,7 +5620,13 @@
 "1db3683a9df812ff": 1797224808.5469892,
 "eff4fb1df4f262df": 1797224828.968829,
 "798079ed84436116": 1797224850.8990366,
-"37234729c2a6e3ac": 1797225458.314775
+"37234729c2a6e3ac": 1797225458.314775,
+"ea49312a6dd63da4": 1797226064.2731698,
+"6c0e2a766b31752e": 1797226064.3026338,
+"a450cdbd6671b839": 1797226064.942411,
+"9adbf343bc008da5": 1797226064.942413,
+"636aa091d1fbe87b": 1797226086.9071083,
+"b51e2f1d0ff59616": 1797226107.0552151
 },
 "sent": [
 {
@@ -5685,11 +5685,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 20,
-"triages": 5,
-"last_triage": 1797224786.6332884,
+"summaries": 21,
+"triages": 6,
+"last_triage": 1797226064.2728179,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | OL - OM : les compositions officielles",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל מכבי חיפה בדרך לשינוי דרמטי בהגנה? \"בן שמ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ארסנל נשמה לרווחה: \"הראינו אופי אחרי שבועות קשים\" ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | אלמוג כהן לפני הפועל ת\"א: \"הגב שאני מקבל מאברמוב -",
@@ -5718,6 +5717,7 @@
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | כך הפך אליניב ברדה את הפועל ת\"א למועמדת לאליפות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"לא יודע למה נכנסתי שוב לכד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר יונייטד בשפל של 95 שנה, פוצ'טינו התעקש:",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Je suis content que ça se termine\", Bruno Genesio"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Je suis content que ça se termine\", Bruno Genesio",
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | נמצא החיזוק של מכבי חיפה לינואר? \"אפשר להביא משם\" "
 ]
 }
