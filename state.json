@@ -1,25 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"cabe6f11867a4d33": 1796647759.7733345,
-"9968f4e88161de40": 1796647759.9422867,
-"872968f0f324ecb8": 1796647759.94229,
-"486c538068762442": 1796647760.3921313,
-"2517aaf1afcbc083": 1796647767.700696,
-"2fcb0dca67ace723": 1796647767.7006986,
-"e170e53174d197a8": 1796647767.7006996,
-"b4b4bbe3650b777f": 1796647767.7007,
-"1a2941d23d05bc84": 1796647767.700701,
-"099cc65eb773e90d": 1796647767.7007022,
-"fea1b329233a0498": 1796647767.7007027,
-"db3fd0f20e1b032d": 1796647767.7007039,
-"0a1cf8506d9437ff": 1796647767.7007048,
-"2766d1bec4067bf8": 1796647767.7007074,
-"0d8f30ef6b618ce7": 1796647767.7007082,
-"8cd221432d0bbfd6": 1796647767.7007086,
-"ee804af1bd819b06": 1796647767.70071,
-"e30415fd036cc953": 1796647767.7007108,
-"ff78507d95e61db4": 1796647767.7007134,
 "f23ee11717c24b93": 1796648397.1159284,
 "f6f99c9112a828da": 1796648397.1159341,
 "2d964193de5c6205": 1796648397.115935,
@@ -5602,7 +5583,10 @@
 "621b76ccf140eef1": 1797252167.5216987,
 "202e7bb65f85aa54": 1797252189.4449167,
 "a79a1f1d37452155": 1797252210.3514035,
-"5eb75c5e2ac9d6fb": 1797252232.049375
+"5eb75c5e2ac9d6fb": 1797252232.049375,
+"fb917eb0ad9ed8e8": 1797252859.27887,
+"67db1a375f2a7b65": 1797252859.2788737,
+"310a630f278f1246": 1797252862.026262
 },
 "sent": [
 {
@@ -5769,11 +5753,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 87,
+"summaries": 88,
 "triages": 25,
 "last_triage": 1797252144.1728506,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | ללא כמה משחקני המפתח: הפועל חיפה רוצה להפתיע את הפ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | חלוץ הפועל תל אביב סומן כפיתרון לטווח הארוך, עם הת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : plus de 1000 supporters attendus à Doha pour",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El palmarés del Golden Boy, con dominio del Barça",
@@ -5802,6 +5785,7 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | נגד בית\"ר, וקללת ה-14 בדצמבר: האתגר הכפול של הפועל",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"אני מאוד מעריך את ערן זהבי, אבל אלי אוחנ",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | \"אין לי בעיה להפסיד למכבי חיפה 4:0, אבל ככה אנחנו ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 25 שנים בלי האיש שנכנס לכדורגל עשיר ולא יצא ממנו ב"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 25 שנים בלי האיש שנכנס לכדורגל עשיר ולא יצא ממנו ב",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=True | ליגה אנגלית הסיוט של מנצ'סטר יונייטד: כך ירידה לצ'"
 ]
 }
