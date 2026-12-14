@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"dd93da5ac50046b6": 1796628983.579319,
-"2388f58e864d888a": 1796628983.5793269,
-"de555d18d34c2ad1": 1796628983.7033517,
-"6e93d09628247972": 1796628989.8981938,
-"22bfd4b086982676": 1796628989.8982005,
 "0947a6a2adb2f0ec": 1796629621.9477046,
 "f49fd1fdbe32f01a": 1796629621.947722,
 "861a90fad8a9e605": 1796629621.9478617,
@@ -5604,7 +5599,14 @@
 "7d9afc120b16960d": 1797233385.2835956,
 "9a98e87e1742183d": 1797233406.3793736,
 "d0c9e32ae8a3c627": 1797233427.5529826,
-"ebec7eeed7942dfa": 1797233448.9069397
+"ebec7eeed7942dfa": 1797233448.9069397,
+"f9522a4bdf2d9167": 1797234058.3787699,
+"ef7814e2bc8ce984": 1797234058.4121997,
+"1c53059cbad4ca58": 1797234058.412201,
+"4d6f8b34b2d26f12": 1797234058.4122012,
+"50e03e08ce449e05": 1797234059.8927553,
+"6ba23bdcf765b15a": 1797234080.9321814,
+"f81342ec4f573a7d": 1797234101.9169242
 },
 "sent": [
 {
@@ -5726,13 +5728,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 49,
+"summaries": 52,
 "triages": 11,
 "last_triage": 1797233342.1183524,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Je suis content que ça se termine\", Bruno Genesio",
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | נמצא החיזוק של מכבי חיפה לינואר? \"אפשר להביא משם\" ",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל גולדהאר התרשם ממפגן העוצמה של אוהדי מכבי ",
 "verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | Cubarsí se corona hoy con el Golden Boy",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | גלוך כיכב ונבחר למצטיין - אז למה הגיע החילוף המפתי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי אחרי ההצגה של ריאל מדריד, מוריניו נחר",
@@ -5759,6 +5758,9 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | הקשר הישראלי קיבל את הציון הממוצע הגבוה בקבוצה בלי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | The Silva-esque trait that proves Elliot Anderson ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue 1 : la statistique terrible de l’OL face à l",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי"
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | המחווה המרגשת של פרדראג ראיקוביץ' אחרי האסון שוער ",
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | 10 עמדות סגורות: ההכנות של בית\"ר ירושלים להפועל תל",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | OM: \"Gouiri a passé un cap\", comment l'attaquant m"
 ]
 }
