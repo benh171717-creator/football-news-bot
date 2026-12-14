@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5be2e8d05ea43fb2": 1796652786.5814548,
-"caf01b91c925ed5d": 1796652792.5274997,
-"14afa6038edd9e73": 1796652792.5275013,
-"7f8ababb2cb06be8": 1796652792.5275025,
-"29033d5ecca2eee0": 1796652792.5275052,
-"a424a2d234b911fd": 1796652792.5275083,
 "aead3bcb85c1f161": 1796653426.6888633,
 "e6a52b0568dacb24": 1796653426.6888673,
 "15e9b1c71e3c7f84": 1796653426.6888695,
@@ -5607,7 +5601,11 @@
 "da1fff311cead283": 1797257293.3257008,
 "639d8089764ffbef": 1797257293.3257024,
 "52e05884539c8296": 1797257293.3257031,
-"471e88a53b16508d": 1797257293.3257034
+"471e88a53b16508d": 1797257293.3257034,
+"d2c7d22135a96240": 1797257927.1153357,
+"cd8f1ac0aa7108a0": 1797257927.2627034,
+"4859ca0c966d1eed": 1797257930.599179,
+"9ca3091a8196d96c": 1797257952.6649861
 },
 "sent": [
 {
@@ -5783,12 +5781,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 91,
+"summaries": 93,
 "triages": 29,
 "last_triage": 1797257293.175427,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | 20:00, ספורט2 ליגת העל למרות מכת הפציעות והחיסורים",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"סאות'המפטון מובילה במרוץ אחר דניאל דאפה\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Le petit braquage\" du \"gang des Marseillais\": la ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי דיווח: זו המועמדת המובילה להחתמת דני",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון",
@@ -5816,6 +5812,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=True | ליגה אנגלית הסיוט של מנצ'סטר יונייטד: כך ירידה לצ'",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית בדרך החוצה? המשבר שמאיים על עתידו של ד",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי הפועל באר שבע מעל מכבי חיפה: זו הקבו",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן בית\"ר ירושלים עומד בפני ההזדמנות הכי"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן בית\"ר ירושלים עומד בפני ההזדמנות הכי",
+"verdict: relevant=True sport=football team=הפועל חיפה tier=3 dup=None partial=False | 03:22 צפו עכשיו 20:00, ספורט2 ליגת העל 25 שנים למו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי 15 שנה: הקרע שמאיים על עתידו של סימאונה באתלט"
 ]
 }
