@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4a6353f72642e363": 1796617710.1834815,
-"0bd8345e231112fc": 1796617712.1172187,
 "946c76d121891884": 1796618343.3740025,
 "7028c5091f0cf756": 1796618343.3740833,
 "8f835f573cb84020": 1796618345.0903904,
@@ -5619,7 +5617,11 @@
 "fb2d64ebe28b402a": 1797221482.7251382,
 "4533bb0da2f68200": 1797221503.648012,
 "a81bb6e86f4753f4": 1797222110.282772,
-"e4fde4a4c359ad64": 1797222110.7763045
+"e4fde4a4c359ad64": 1797222110.7763045,
+"f79d66ef54165776": 1797222719.6718442,
+"0b86589193c66476": 1797222741.1120927,
+"1de2167f3227de95": 1797222761.3590915,
+"ee70a3fb6f7f71ba": 1797222782.553352
 },
 "sent": [
 {
@@ -5669,13 +5671,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 5,
+"summaries": 8,
 "triages": 3,
 "last_triage": 1797221482.0289934,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Bundesliga : le Bayern Munich s’enfonce dans la cr",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. Real Madrid-Osasuna: suivez le match de la",
-"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | Jackson scores hat-trick as Villa hit Coventry for",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי מכבי ת\"א הגישה הצעה אסטרונומית לכוכב",
 "verdict: relevant=True sport=football team=הפועל פתח תקווה tier=2 dup=None partial=False | נדחתה בקשת הפועל פתח תקוה לדיון נוסף בנוגע להפסד ה",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | מחצית ראשונה: קריסטל פאלאס - יונייטד 0:0",
@@ -5702,6 +5701,9 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Dur de leur reprocher quelque chose\": comment exp",
 "verdict: relevant=True sport=football team=real_madrid tier=3 dup=None partial=True | Un partido redondo del Real Madrid",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El caso del techo infinito",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Deco mima a Gerard Martín con renovación a la vist"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Deco mima a Gerard Martín con renovación a la vist",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"יותר אנרגיה משליטה, חלאילי רדף אחרי כל כדור\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La confianza de Romario",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Fermín, a un gol de su récord realizador en el Bar"
 ]
 }
