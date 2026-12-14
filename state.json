@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"71e5f6207f941992": 1796644628.4013555,
-"627aee22fa3149fa": 1796644628.4013581,
 "fc8c2870d48ea18c": 1796645243.625302,
 "b292d54065c88f0e": 1796645243.7913544,
 "f3beac98634a0c85": 1796645250.7789364,
@@ -5763,8 +5761,8 @@
 ],
 "day": "2026-12-14",
 "summaries": 84,
-"triages": 22,
-"last_triage": 1797248340.373244,
+"triages": 23,
+"last_triage": 1797249642.9662123,
 "debug": [
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | בהפועל ת\"א שוקלים שלא לרשום את הגנאי למשחק בטדי. ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid : José Mourinho est en train de réussi",
