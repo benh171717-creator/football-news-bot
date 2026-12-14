@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f8e7c221a9ab5b18": 1796630868.1690009,
-"d8c46ce2eb40483c": 1796630868.1690056,
-"fe99930226119ea7": 1796630868.1690068,
-"22f968ba9a4db27d": 1796630868.1690319,
-"06a12582cf61c1ec": 1796630868.1691668,
-"0abee82d73dfe4fd": 1796630868.1692052,
-"2580a14d27bb46df": 1796630868.2914984,
-"d63c31244c4700a6": 1796630868.2915008,
-"8f13ed5b6fd08052": 1796630868.2915025,
-"d142c12bd9f887fa": 1796630868.291504,
-"1a31e7ae607b6b99": 1796630868.2915049,
 "fcf273c32b70b1fe": 1796631480.5794048,
 "f1c40062e8b729e6": 1796631480.7050493,
 "71b0efae3975da89": 1796631480.705053,
@@ -5596,7 +5585,16 @@
 "392494427aaa28e5": 1797235465.2737157,
 "dbb445ac728f5daf": 1797235487.5876534,
 "27069bafeadf6d27": 1797235509.246537,
-"b7690da106b99eab": 1797235530.108632
+"b7690da106b99eab": 1797235530.108632,
+"8d894b158b9f5582": 1797236135.841638,
+"68e2b844f616497a": 1797236136.6536145,
+"f4660fafb7935e10": 1797236136.6536164,
+"ba6058f9b9b738b5": 1797236158.6642544,
+"9112ffd7d03d9354": 1797236181.06059,
+"19d8b4f815db5d4d": 1797236202.2091198,
+"a2e853739b0b1cbd": 1797236222.3757606,
+"be3ee6c14648e831": 1797236244.6865747,
+"945e6675ca0e1787": 1797236266.7341812
 },
 "sent": [
 {
@@ -5745,15 +5743,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 61,
-"triages": 12,
-"last_triage": 1797234707.9749715,
+"summaries": 66,
+"triages": 13,
+"last_triage": 1797236135.8078232,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי באנגליה מצפים להחתמת הכוכב מליגת העל",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | DIRECT. Mercato: entraîneur, président... du mouve",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"גלוך מתעתע, האיכות האישית שלו באה לידי ביטוי\"",
-"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ב-Winner קבעו: היחסים למשחק בין בית\"ר להפועל",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Real Madrid: \"Il est tout nu dans le vestiaire\", l",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | זמירות חדשות במכבי חיפה לגבי יכולתו של צונאמי",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 07:05 צפו עכשיו ליגת העל שובר שוויון בכדורגל הישרא",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Manchester United: quand Harry Maguire met KO son ",
@@ -5778,6 +5771,11 @@
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | ללא כמה משחקני המפתח: הפועל חיפה רוצה להפתיע את הפ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | חלוץ הפועל תל אביב סומן כפיתרון לטווח הארוך, עם הת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : plus de 1000 supporters attendus à Doha pour",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El palmarés del Golden Boy, con dominio del Barça"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El palmarés del Golden Boy, con dominio del Barça",
+"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | 20:00, ספורט2 ליגת העל למרות מכת הפציעות והחיסורים",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"סאות'המפטון מובילה במרוץ אחר דניאל דאפה\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Le petit braquage\" du \"gang des Marseillais\": la ",
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי דיווח: זו המועמדת המובילה להחתמת דני",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלגן בטבריה: השחקנים מסרבים לעלות לאימון"
 ]
 }
