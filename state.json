@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"cc05081330dc5e8b": 1796660389.1966953,
-"9e84fb66cf59413a": 1796660389.1966999,
-"e98bcb85d9affba8": 1796660389.1967006,
-"872a636fb868efcc": 1796660389.1967037,
-"282f7472bbee39b7": 1796660389.196704,
-"bad81e4e21f370a0": 1796660389.3265598,
-"48795e83f8a1be6b": 1796660395.555957,
-"76c0bcb663f4917a": 1796660395.555959,
-"27f3e7fe357e85c0": 1796660395.555966,
 "e4b73ac9902aca77": 1796661029.540174,
 "79de4ec93318ddb6": 1796661029.5403404,
 "7a3e381af22ee3ee": 1796661029.7355328,
@@ -5584,7 +5575,13 @@
 "3be746ce4c8e2bb6": 1797264928.120674,
 "ad2b70091c6adeed": 1797264928.120676,
 "32edd28ed445591a": 1797264928.1206808,
-"8f1162708f46be1f": 1797264949.9702234
+"8f1162708f46be1f": 1797264949.9702234,
+"31ef81d76d0fd61f": 1797265578.5572362,
+"9909a8d2663822b9": 1797265578.7496223,
+"1fea76f729be39be": 1797265578.7496243,
+"85da048754a32e27": 1797265578.7496266,
+"555f7b15067f3e33": 1797265578.7496276,
+"83fbf9e800d314df": 1797265581.9632626
 },
 "sent": [
 {
@@ -5778,11 +5775,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 99,
+"summaries": 100,
 "triages": 35,
 "last_triage": 1797264924.8750956,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Why this must be the week for Mauricio Pochettino ",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | בעקבות הרעה בתנאים: שחקני טבריה סירבו לעלות לאימון",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | טדי צפוי להיות מלא, גדראני חוזר להרכב בית\"ר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל דרמה בעירוני טבריה: שחקנים התבקשו להתפנות",
@@ -5811,6 +5807,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 06:38 צפו עכשיו ליגת העל דרמה בליגת העל: ההתאחדות ",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | ליגת העל דווקא אחרי שנענש: ההתפתחות המפתיעה בעניינ",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | נדב נידם חשף את הרגע בו נשבר: \"פתאום הבנתי שאני לא",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגיונרים דניאל פרץ לא קיבל שם הזדמנות: עכשיו בגרמ"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגיונרים דניאל פרץ לא קיבל שם הזדמנות: עכשיו בגרמ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית מחשב-העל בדק: האם מנצ'סטר יונייטד בדרך"
 ]
 }
