@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5046ef9028d01c0f": 1796641482.0199676,
-"91b4a9b0824922f9": 1796641482.0200832,
-"f09090bfa1856143": 1796641482.165536,
-"ccc45d5800459788": 1796641482.1655393,
-"6646868a60face2e": 1796641489.0903997,
-"3da8665dd0deccb6": 1796641489.090404,
 "d840c13c38beed70": 1796642119.0215297,
 "7c418583616db9f1": 1796642119.021531,
 "bad3ded60bddba01": 1796642119.1664228,
@@ -5590,7 +5584,9 @@
 "90fabaa164b35b07": 1797245825.3154998,
 "1e91272521704164": 1797245826.2880914,
 "2a7f1197ee853409": 1797245826.288094,
-"b36a545695bb2cf2": 1797245826.2880948
+"b36a545695bb2cf2": 1797245826.2880948,
+"e5aa455b5836f7af": 1797246455.7753673,
+"225216b770bd1aaa": 1797246457.209081
 },
 "sent": [
 {
@@ -5748,11 +5744,10 @@
 }
 ],
 "day": "2026-12-14",
-"summaries": 80,
+"summaries": 81,
 "triages": 20,
 "last_triage": 1797245825.2498932,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | 10 עמדות סגורות: ההכנות של בית\"ר ירושלים להפועל תל",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | OM: \"Gouiri a passé un cap\", comment l'attaquant m",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | מסתמנת תפנית לגבי עתידו של לירן חזן: \"כרגע זה לא ע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | סאות'המפטון מחכה לדאפה - וסומכת על פרץ שיעשה את הע",
@@ -5781,6 +5776,7 @@
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל או ליגת העל, או ליגה א': תרחיש האימים של ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית קבוצה היסטורית: ברצלונה בדרך הבטוחה לנ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הפייבוריטית לניצחון במשחק הגדול בין בית\"ר",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי השחקן שסירב למכבי חיפה יחתום במכבי ת"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי השחקן שסירב למכבי חיפה יחתום במכבי ת",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי"
 ]
 }
