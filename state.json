@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"aead3bcb85c1f161": 1796653426.6888633,
-"e6a52b0568dacb24": 1796653426.6888673,
-"15e9b1c71e3c7f84": 1796653426.6888695,
 "ba6a02e80960fe40": 1796654042.7394516,
 "3968220d7dbfa00c": 1796654042.7394545,
 "b0c78559641ae51d": 1796654042.7394562,
@@ -5605,7 +5602,8 @@
 "d2c7d22135a96240": 1797257927.1153357,
 "cd8f1ac0aa7108a0": 1797257927.2627034,
 "4859ca0c966d1eed": 1797257930.599179,
-"9ca3091a8196d96c": 1797257952.6649861
+"9ca3091a8196d96c": 1797257952.6649861,
+"5922dd8c016391fb": 1797258585.5457149
 },
 "sent": [
 {
@@ -5782,8 +5780,8 @@
 ],
 "day": "2026-12-14",
 "summaries": 93,
-"triages": 29,
-"last_triage": 1797257293.175427,
+"triages": 30,
+"last_triage": 1797258585.3955512,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Le petit braquage\" du \"gang des Marseillais\": la ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי דיווח: זו המועמדת המובילה להחתמת דני",
