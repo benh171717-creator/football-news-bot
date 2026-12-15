@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8a8a77f0de2a6736": 1796754883.4878016,
-"5398cc17fe978f77": 1796754883.4881387,
-"68eea50bcf31cc38": 1796754883.634206,
-"b5013b5b96e9d19e": 1796754883.6342087,
-"4f8f8ed5ea04d0e6": 1796754883.6342099,
-"368e626f18880a31": 1796754888.3704443,
-"6041240c7504191e": 1796754888.3704467,
 "c054599337ef5d61": 1796755524.1146586,
 "6fffedd8bb05d24b": 1796755524.2522402,
 "d0ff9425a8b8b77e": 1796755524.2522435,
@@ -5599,7 +5592,16 @@
 "e3678b66071cad85": 1797359198.7399683,
 "b64f67416becac01": 1797359198.7399702,
 "de484432880bcd06": 1797359198.7399719,
-"64a5e79e25df9f80": 1797359202.9704745
+"64a5e79e25df9f80": 1797359202.9704745,
+"b96e85fd42795f86": 1797359837.3911023,
+"1efe343157b347cc": 1797359837.3911572,
+"02b7e73633e63ad2": 1797359837.3912392,
+"eccd2997cd437412": 1797359837.513091,
+"054b51b343089971": 1797359837.513094,
+"181b01fdb3baae5c": 1797359837.5130947,
+"58bb4666dd124860": 1797359837.513095,
+"0c0101aed263a96d": 1797359837.513096,
+"79f148cfa6d76c9f": 1797359862.4043863
 },
 "sent": [
 {
@@ -5982,11 +5984,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 80,
-"triages": 41,
-"last_triage": 1797358536.281286,
+"summaries": 81,
+"triages": 42,
+"last_triage": 1797359837.3909886,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ענאן חלאילי בסכנה? השינוי שעשוי להשפי",
 "verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל לא רק משכורות: הבעיה הכלכלית שמסבכת את עי",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל אחרי הפריצה לכר הדשא בטדי: אריאל הרוש במס",
@@ -6015,6 +6016,7 @@
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רביעי, ספורט4 ליגה ספרדית יעזוב את אתלטיקו מדריד? ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח בספרד: אחד החלוצים הלוהטים באיר",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי מצאה את הפיתרון לפציעות בהתקפה? החלוץ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי מצאה את הפיתרון לפציעות בהתקפה? החלוץ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה גברה על ריאל מדריד בהכנסות: הפ"
 ]
 }
