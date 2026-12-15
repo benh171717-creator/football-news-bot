@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"501782872260dc07": 1796742288.1653504,
-"df35df3ffa0ef95b": 1796742288.1653538,
-"ff38d9176a307c68": 1796742288.1653545,
-"69cda0fa24417697": 1796742288.1653552,
-"adadbdf281844236": 1796742288.1653557,
-"b12c9991f8c2ad37": 1796742288.1653564,
-"728e949303c2dbc2": 1796742288.1653574,
-"7931cd813b8e1b59": 1796742288.1653583,
-"aab21661bea4f2fd": 1796742288.165359,
-"a8e04a8edad17a76": 1796742288.1653607,
-"942850d42e07cb33": 1796742288.1653616,
 "ec9751810f177523": 1796742927.829034,
 "2dfb8b5a515acb05": 1796742927.8290403,
 "5c52bdb0476b93f1": 1796743553.2370882,
@@ -5628,7 +5617,13 @@
 "bfd46d9bdbe16573": 1797347002.487065,
 "c530b7585da73942": 1797347002.4870656,
 "b379e756f523db3f": 1797347002.4870665,
-"dfc3ad4ae9b72bc8": 1797347024.3865287
+"dfc3ad4ae9b72bc8": 1797347024.3865287,
+"7b9fa0a1ca1b8d44": 1797347658.0951335,
+"534cb5033a1d3963": 1797347658.095138,
+"248776a5fa727b12": 1797347658.0951385,
+"30aa81b7da7157d9": 1797347658.0951395,
+"442313187cf5906f": 1797347658.0951397,
+"751be6747df733bc": 1797347662.1947725
 },
 "sent": [
 {
@@ -5966,11 +5961,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 68,
+"summaries": 69,
 "triages": 32,
 "last_triage": 1797346999.1390684,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Ils ont tendance à plonger facilement\", un ancien",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | ליגת העל הפועל תל אביב קופחה מול בית\"ר בטדי? הקביע",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | L’Inter veut déjà se débarrasser de John Stones",
@@ -5999,6 +5993,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית רוני התפוצץ על מנצ'סטר יונייטד וברונו ",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי סוכנו של שחקן ברצלונה הטיל פצצה: \"יש ",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי אלונה ברקת על שחקן הפועל באר שבע: \"ה"
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי אלונה ברקת על שחקן הפועל באר שבע: \"ה",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפחתת נקודה על הפרק: התובע קיבל החלטה דרמ"
 ]
 }
