@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e8cfba8ce4d5a6b2": 1796722137.0507343,
 "f0644a1dafe0c10c": 1796722780.0714211,
 "ff2fecc00fccfa90": 1796722780.0714421,
 "472c1e677b2503f2": 1796722780.2181675,
@@ -5604,7 +5603,9 @@
 "ffeaaa04f6a6aa65": 1797326051.409822,
 "5bcfe9a46005050f": 1797326051.4098225,
 "812d68d88fb7e8a3": 1797326685.431175,
-"47e2319700b548aa": 1797326687.735762
+"47e2319700b548aa": 1797326687.735762,
+"3c465b8e6a00ae5c": 1797327318.254359,
+"ee1c628cfa2aca39": 1797327321.2715166
 },
 "sent": [
 {
@@ -5906,11 +5907,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 50,
+"summaries": 51,
 "triages": 16,
 "last_triage": 1797326050.2237225,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כעס בבאר-שבע על ז'ואו ויקטור בעקבות הסטורי, גנאח מ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | צפו בתקציר מונה רשמית למאמן: אלמוג כהן פתח דף חדש ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un ex del Barça denuncia que \"por norma los jugado",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | הפועל באר שבע לא תעבור לסדר היום: ויקטור צפוי לעמו",
@@ -5939,6 +5939,7 @@
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו "
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות"
 ]
 }
