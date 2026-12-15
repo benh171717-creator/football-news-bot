@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"bbca4c23637a592d": 1796688044.531464,
-"c268143bab5aae97": 1796688044.7186673,
-"5e57646a1aada445": 1796688070.5884194,
-"79215b4dee3bd443": 1796688091.4173062,
-"47ce9452eddb27ef": 1796688112.477397,
-"1f485eb8c9d1fcee": 1796688133.8006403,
 "b945ba195decbdb7": 1796688765.9641116,
 "a6de676766f6018f": 1796688765.9643142,
 "1e589bdd501ff035": 1796688765.9643514,
@@ -5585,7 +5579,18 @@
 "b3902f04bbb0c57b": 1797291803.8166046,
 "ce4069d46be8822b": 1797292412.0798562,
 "6ec91aeddde7ceaf": 1797292412.0799465,
-"98016a8912352a92": 1797292412.0800347
+"98016a8912352a92": 1797292412.0800347,
+"675bbb59161cc151": 1797293023.0471673,
+"abacc58ca1b3f241": 1797293023.0472243,
+"a065844b1b758df7": 1797293023.0472937,
+"a3c24546a3f59439": 1797293026.1662064,
+"dfeca0b91279b39f": 1797293027.8011773,
+"226f2aa26d6f6a74": 1797293028.70791,
+"cd1b25ee1b3da5e1": 1797293029.0831091,
+"64191d20feda2051": 1797293029.172652,
+"07b99b4fdb2dab59": 1797293029.5717943,
+"c2829a2a6436bd51": 1797293031.5959244,
+"c8e419d1dff0c239": 1797293033.9874768
 },
 "sent": [
 {
@@ -5796,12 +5801,11 @@
 "message": "🟡 בינוני · ⚽ חדשות · עירוני טבריה · 🗞 דיווח\n\n<b>עירוני טבריה מתכוננים לפגישה דחופה</b>\n\nההתאחדות לכדורגל הודיעה על כינוס דחוף מחר בראשות יו&quot;ר שינו זוארץ, כדי לבחון את מצב המועדון בעירוני טבריה. שחקני הקבוצה לא הגיעו לאימון עקב תנאים רעה, והקבוצה מתמודדת עם חוב של מעל 3 מיליון שקלים ונדרשת לגייס 2 מיליון שקלים כדי להמשיך בליגת העל. בפגישה מוזמנים ראש עיריית טבריה, יועמ&quot;ש ההתאחדות, רו&quot;ח בקרה תקציבית ונאמנת המועדון. המועדון מציין כי הוא ממשיך לשלם שכר ומאמין ביכולת השיקום.\n\n📰 לפי וואלה ספורט · <a href=\"https://sports.walla.co.il/item/3879486\">לכתבה המלאה</a>"
 }
 ],
-"day": "2026-12-14",
-"summaries": 110,
-"triages": 57,
+"day": "2026-12-15",
+"summaries": 1,
+"triages": 0,
 "last_triage": 1797292412.0797112,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל בעקבות הערעור של בני סכנין: בית הדין החמי",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | המחליף של אלמוג כהן? \"אני רואה אותו המאמן הבא של ב",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל טל בן חיים קבע מי תניף את הצלחת במאי: \"מכ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | נגד בית\"ר, וקללת ה-14 בדצמבר: האתגר הכפול של הפועל",
@@ -5830,6 +5834,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | חוזרת למשחק המרכזי: ברמן תשפוט את מכבי חיפה נגד מכ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מארסקה על הערעור של סיטי: זה בזבוז של אנרגיה",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | \"חשש מיידי\": יו\"ר ההתאחדות מכנס פגישה דחופה בנוגע ",
-"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל עוד לפני שריקת הפתיחה: המעשה החריג של אוה"
+"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל עוד לפני שריקת הפתיחה: המעשה החריג של אוה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Kvaratskhelia sans béquilles, des fans du PSG s’en"
 ]
 }
