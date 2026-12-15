@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c57ba169b87f6ff2": 1796711511.2283862,
 "9257481939a99a99": 1796712125.8332634,
 "8074e40b7a21a8e1": 1796712125.8332665,
 "e538d58a570600f4": 1796712125.833268,
@@ -5584,7 +5583,12 @@
 "d721ba02a1ec8e92": 1797314575.4934077,
 "ac90b62c59df6098": 1797314601.1922562,
 "9eeff2b24a3388fa": 1797315234.789683,
-"e114445e0c48faa0": 1797315236.332345
+"e114445e0c48faa0": 1797315236.332345,
+"fc66cb6b940d7fa2": 1797316502.2880292,
+"e4875710dbfad5a9": 1797316502.2880309,
+"fbc866bda1cd3798": 1797316502.2880318,
+"38453765b1745ede": 1797316504.5408084,
+"6c0dcc9c26a05d36": 1797316525.523918
 },
 "sent": [
 {
@@ -5877,12 +5881,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 40,
+"summaries": 42,
 "triages": 8,
 "last_triage": 1797315869.378047,
 "debug": [
-"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | צפו. כעס בהפועל ת\"א אחרי ה-1:0: \"איבדנו חמש נק` על",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | אחרי המהומה בטדי: הצעדים הבאים של התובע חומרים שלא",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן מכבי תל אביב: \"רציתי לעבור לבית\"ר יר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו. יואב כץ ביקר: \"נראינו נורא ואיום\". וגם: הפצוע",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | צפו. ההצגה של גנאח שלא האמין שיפתח וההכרזה: \"ניצחו",
@@ -5910,6 +5912,8 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל ת\"א סוערת מאירועי טדי: \"על סף אסון, לא להלבי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Ils ont tendance à plonger facilement\", un ancien"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Ils ont tendance à plonger facilement\", un ancien",
+"verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | ליגת העל הפועל תל אביב קופחה מול בית\"ר בטדי? הקביע",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | L’Inter veut déjà se débarrasser de John Stones"
 ]
 }
