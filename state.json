@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"60c2c1b651e8084f": 1796739152.0465753,
-"6bdfa281ba792384": 1796739152.046582,
 "ea5dd7ce2efcb355": 1796739769.1490893,
 "76d8756cbff114c4": 1796739769.1490939,
 "0cc4ec6127304b78": 1796739769.1490955,
@@ -5626,7 +5624,9 @@
 "d185f786de7f7a99": 1797343855.8243098,
 "0fadf9e698668243": 1797343855.9510918,
 "b33afbce40a30e07": 1797343855.951095,
-"58a3aa94782467fb": 1797343859.0031862
+"58a3aa94782467fb": 1797343859.0031862,
+"90db13b9fbddf9ea": 1797344488.2906835,
+"4320d14ac61bce04": 1797344488.4181592
 },
 "sent": [
 {
@@ -5947,8 +5947,8 @@
 ],
 "day": "2026-12-15",
 "summaries": 66,
-"triages": 29,
-"last_triage": 1797343223.306004,
+"triages": 30,
+"last_triage": 1797344488.290297,
 "debug": [
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל ת\"א סוערת מאירועי טדי: \"על סף אסון, לא להלבי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006",
