@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f5546ebc03b72899": 1796712762.8642297,
 "43e33637fc0bfa3a": 1796713376.7466426,
 "53e14293494487a7": 1796713376.8509467,
 "61637caf39482b80": 1796713376.850949,
@@ -5591,7 +5590,11 @@
 "a9ed1e16775ece27": 1797317157.2950773,
 "59de1353eccb2e20": 1797317157.2950797,
 "512f7a6599ecedd0": 1797317157.2950807,
-"4647de7ce35bdd8d": 1797317157.2950814
+"4647de7ce35bdd8d": 1797317157.2950814,
+"cb20b651d214680d": 1797317791.882743,
+"a0565f0e1273139a": 1797317791.9280226,
+"30c7eb50e1ca01fa": 1797317791.9280236,
+"bbe8814ae7f582c5": 1797317793.9101057
 },
 "sent": [
 {
@@ -5884,11 +5887,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 42,
+"summaries": 43,
 "triages": 9,
 "last_triage": 1797317155.9814527,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן מכבי תל אביב: \"רציתי לעבור לבית\"ר יר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו. יואב כץ ביקר: \"נראינו נורא ואיום\". וגם: הפצוע",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | צפו. ההצגה של גנאח שלא האמין שיפתח וההכרזה: \"ניצחו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי שמונה משחקים בלבד: אקס מכבי תל א",
@@ -5917,6 +5919,7 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Ils ont tendance à plonger facilement\", un ancien",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | ליגת העל הפועל תל אביב קופחה מול בית\"ר בטדי? הקביע",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | L’Inter veut déjà se débarrasser de John Stones"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | L’Inter veut déjà se débarrasser de John Stones",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי אוריין גורן יערוך בכורה"
 ]
 }
