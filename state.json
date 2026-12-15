@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5e8f0df6c1e0b828": 1796770020.4050472,
-"813458183c66943a": 1796770020.405049,
-"50dd8107a7c835d6": 1796770020.645936,
-"b7d47687f2442143": 1796770026.9265249,
 "e39b375eb39dd42d": 1796770660.0046916,
 "c6b30e5918c15790": 1796770660.0049288,
 "f51be479f5d5006b": 1796770660.2464905,
@@ -5648,7 +5644,9 @@
 "f5797560526bb311": 1797374620.8980448,
 "fd4ec03ea384ca5e": 1797374620.8980484,
 "cfc2f0e5fdc7a345": 1797374620.898051,
-"867088249f91f560": 1797374621.83351
+"867088249f91f560": 1797374621.83351,
+"e56c6c58a5ba68c7": 1797375256.7681918,
+"391e7d3ab497ad83": 1797375262.4440413
 },
 "sent": [
 {
@@ -6004,11 +6002,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 97,
+"summaries": 98,
 "triages": 53,
 "last_triage": 1797374620.6446266,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי אלונה ברקת על שחקן הפועל באר שבע: \"ה",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפחתת נקודה על הפרק: התובע קיבל החלטה דרמ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי שחקן הפועל באר שבע למכבי חיפה? \"הוא ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אקס מכבי חיפה התסיס: \"חכימי משחק בבית\"ר ו",
@@ -6037,6 +6034,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי מאמן בליגת העל \"מתאבד\" על אליאל פרץ:",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | המשטרה אוסרת על ארגון אוהדי מכבי חיפה להכניס ציוד ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בשערים ליגה אנגלית שרקי חזר עם שלושה בישולים ו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אתלטיקו תשתכנע למכור? \"אלברס עדיין עובר מסכת ייסור"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אתלטיקו תשתכנע למכור? \"אלברס עדיין עובר מסכת ייסור",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה ספרדית אוריין גורן עשה היסטוריה, ב"
 ]
 }
