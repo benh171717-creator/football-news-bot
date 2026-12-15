@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2221d115d367b825": 1796702716.4228945,
 "c729483beabcd10b": 1796703356.015694,
 "0417092793d48ef3": 1796703972.5721953,
 "260b88d5fc7293d2": 1796703993.2243438,
@@ -5574,7 +5573,9 @@
 "472c12aaa455db45": 1797302845.4523942,
 "ab9a056e7774c917": 1797302845.566719,
 "e95e2b543a071744": 1797305893.29337,
-"66c96a615a6f00e1": 1797306502.6206732
+"66c96a615a6f00e1": 1797306502.6206732,
+"02d6c598ea1ac6ac": 1797307721.1708338,
+"c2b2805b878d0a59": 1797307722.3858047
 },
 "sent": [
 {
@@ -5786,11 +5787,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 6,
+"summaries": 7,
 "triages": 2,
 "last_triage": 1797295034.6096988,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 25 שנים בלי האיש שנכנס לכדורגל עשיר ולא יצא ממנו ב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=True | ליגה אנגלית הסיוט של מנצ'סטר יונייטד: כך ירידה לצ'",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית בדרך החוצה? המשבר שמאיים על עתידו של ד",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי הפועל באר שבע מעל מכבי חיפה: זו הקבו",
@@ -5819,6 +5819,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | המשטרה: התקרית החלה כשאוהדי הפועל ת\"א פירקו את גדר",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | שר הספורט קריב התייחס לבית\"ר - הפועל ת\"א: \"אסור לא",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כ-200 מאוהדי הקבוצה פרצו למגרש אחרי המשחק מול הפוע",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Palabra de Raphinha"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Palabra de Raphinha",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, formador de equipos"
 ]
 }
