@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"dfd19ce90ca00823": 1796717768.2056165,
 "69c7ab6f9f651892": 1796718379.9759686,
 "7c36ec2b5afce373": 1796718379.975971,
 "b0fa1c3cfff5349e": 1796718379.9759727,
@@ -5595,7 +5594,13 @@
 "57fc47a2b4841a1f": 1797322211.584765,
 "3288b39a7d2132ec": 1797322211.5848134,
 "1688c24db0f9cd2e": 1797322213.1645555,
-"58db714a2f4225b6": 1797322234.971019
+"58db714a2f4225b6": 1797322234.971019,
+"660a55f6ac906467": 1797322868.4736226,
+"32e6268966ac43f4": 1797322868.5485127,
+"7c3b2053beaae26b": 1797322868.5485156,
+"88dc428fd33a3917": 1797322868.5485168,
+"319c45048d3d2913": 1797322868.5485177,
+"fb2f32b59bf013db": 1797322871.2140217
 },
 "sent": [
 {
@@ -5897,11 +5902,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 46,
+"summaries": 47,
 "triages": 13,
 "last_triage": 1797322211.5844293,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Cubarsí: por encima de todo, un gran futbolista",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | La mezcla entre Piqué y Puyol",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Ibai, un 'bielsista' en Zaragoza: \"Le gusta más en",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים בדרך חזרה לכדורגל הישראלי? נשיא אמדספור ",
@@ -5930,6 +5934,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי אוריין גורן יערוך בכורה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | ליגת העל בכיר במכבי תל אביב על היהלום הצעיר: \"צריך",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ",
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו"
 ]
 }
