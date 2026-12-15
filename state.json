@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"67da5b209884f4ee": 1796732857.0201895,
-"a5494068ec03eda9": 1796732857.0201933,
-"8757b509493d7a53": 1796732857.0201952,
 "6c0dbe53e98ef2c8": 1796733472.9439313,
 "b8da573b554ef690": 1796733473.1203575,
 "114fefab98f97c52": 1796733473.1203601,
@@ -5618,7 +5615,11 @@
 "bb709e5776e913c0": 1797336851.5252078,
 "cf97b1418eb33982": 1797336851.5252094,
 "74f9e90068941163": 1797336851.5252101,
-"ba5583b26e8f92b9": 1797336851.5252106
+"ba5583b26e8f92b9": 1797336851.5252106,
+"046cd466ce00bb20": 1797338095.5072832,
+"f02598908b4a93ca": 1797338097.2130058,
+"9a7dda5a8bb67401": 1797338097.213008,
+"dd6d3f74f70d4085": 1797338118.324641
 },
 "sent": [
 {
@@ -5929,11 +5930,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 59,
-"triages": 24,
-"last_triage": 1797336849.542681,
+"summaries": 60,
+"triages": 25,
+"last_triage": 1797338095.3961942,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El Barça recibe hoy al Jaén tras el KO en Palma",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | קרב גרסאות בין בית\"ר להפועל בנוגע לכאוס בטדי: \"זה ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | צפו בתקציר ליגת העל שחקן הפועל באר שבע עשוי להיענש",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El gol de Aitana desnuda las vergüenzas de la desi",
@@ -5962,6 +5962,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | אחד הופך לפנים של מכבי חיפה, השני הולך לאיבוד בהפו",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | אחרי ההשפלה, גנאח הקפיץ את באר שבע: \"חשוב להחזיר ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי גם פיפ\"א תושפע? ההחלטה האירופית שעשוי",
-"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל \"זה נותן פרס לחוליגנים\": המסר החריף של הפ"
+"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל \"זה נותן פרס לחוליגנים\": המסר החריף של הפ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אשאיר את מנצ'סטר יונייטד בליגה בחינם\": המתקפה על "
 ]
 }
