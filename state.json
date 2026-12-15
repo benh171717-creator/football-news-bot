@@ -5628,7 +5628,15 @@
 "34c3760029347558": 1797369471.2866645,
 "d717893e014a1882": 1797369471.2866879,
 "f4759cdfa44f92a3": 1797369471.2868028,
-"f10a6986f5797949": 1797369471.417944
+"f10a6986f5797949": 1797369471.417944,
+"e6fa46c1c9773680": 1797370086.985029,
+"c347ca6fc8b28080": 1797370086.9851754,
+"5a8f494dcb42faf0": 1797370087.112464,
+"daefb047bcf9a6b7": 1797370087.1124654,
+"0b3ea78c6837314d": 1797370087.1124656,
+"8d4f3fc10345b5da": 1797370089.7457845,
+"109b98539ffca121": 1797370089.7457874,
+"b1638b5383c1dbba": 1797370111.843181
 },
 "sent": [
 {
@@ -5984,11 +5992,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 90,
-"triages": 49,
-"last_triage": 1797368811.742521,
+"summaries": 91,
+"triages": 50,
+"last_triage": 1797370086.9848542,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצל המשבר: באיירן מינכן מעוניינת בקאי האברץ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כפור שלם הנתונים המדאיגים של שני מחזורי החורף הראש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הפועל ת\"א דורשת עונש חמור: \"הרעיון לאסור קהל חוץ -",
@@ -6017,6 +6024,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי"
 ]
 }
