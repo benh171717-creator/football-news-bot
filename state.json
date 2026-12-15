@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"468c74fca5e5404b": 1796721522.9020298,
-"6016e9b6f67bcc4f": 1796721527.547054,
 "e8cfba8ce4d5a6b2": 1796722137.0507343,
 "f0644a1dafe0c10c": 1796722780.0714211,
 "ff2fecc00fccfa90": 1796722780.0714421,
@@ -5604,7 +5602,9 @@
 "bb71f649928e9fe0": 1797326051.4098186,
 "3868d7e88714ba61": 1797326051.4098213,
 "ffeaaa04f6a6aa65": 1797326051.409822,
-"5bcfe9a46005050f": 1797326051.4098225
+"5bcfe9a46005050f": 1797326051.4098225,
+"812d68d88fb7e8a3": 1797326685.431175,
+"47e2319700b548aa": 1797326687.735762
 },
 "sent": [
 {
@@ -5906,11 +5906,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 49,
+"summaries": 50,
 "triages": 16,
 "last_triage": 1797326050.2237225,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים בדרך חזרה לכדורגל הישראלי? נשיא אמדספור ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כעס בבאר-שבע על ז'ואו ויקטור בעקבות הסטורי, גנאח מ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | צפו בתקציר מונה רשמית למאמן: אלמוג כהן פתח דף חדש ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un ex del Barça denuncia que \"por norma los jugado",
@@ -5939,6 +5938,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו "
 ]
 }
