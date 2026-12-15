@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f5e54746686ade49": 1796705245.5768766,
-"60b88ec817a19f84": 1796705247.9780827,
 "19353e45b1c1d184": 1796705861.262954,
 "7204f88030f6ccef": 1796705864.290784,
 "6b6f1e45e9182a9c": 1796705864.2907856,
@@ -5578,7 +5576,12 @@
 "2eaa1a0fe06cbdf8": 1797309030.383456,
 "b9387f2583aa2d7e": 1797309052.0877342,
 "a42cb15069bc31ad": 1797309660.7607596,
-"e067708517be5cff": 1797309682.5497901
+"e067708517be5cff": 1797309682.5497901,
+"da6ff44fdc01e98b": 1797310291.6949992,
+"4a28bafe8cec9417": 1797310313.537812,
+"bc295373b8797549": 1797310334.8069,
+"b88e890cb29c9286": 1797310355.1088681,
+"fc6bce0f8d1b6059": 1797310376.026879
 },
 "sent": [
 {
@@ -5817,12 +5820,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 13,
-"triages": 3,
-"last_triage": 1797308964.7949398,
+"summaries": 15,
+"triages": 4,
+"last_triage": 1797310291.6946514,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ברונו פרננדש מתוסכל, אמבומו יוצא בביק",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שלישי, ספורט4 ליגה ספרדית הרגע הגדול מתקרב: אוריין",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | 06:38 צפו עכשיו ליגת העל דרמה בליגת העל: ההתאחדות ",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | ליגת העל דווקא אחרי שנענש: ההתפתחות המפתיעה בעניינ",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | נדב נידם חשף את הרגע בו נשבר: \"פתאום הבנתי שאני לא",
@@ -5850,6 +5851,8 @@
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שוער האדומים דיבר בהרחבה על התבוסה באירופה והמשחק ",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | צפו. כעס בהפועל ת\"א אחרי ה-1:0: \"איבדנו חמש נק` על",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | אחרי המהומה בטדי: הצעדים הבאים של התובע חומרים שלא",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן מכבי תל אביב: \"רציתי לעבור לבית\"ר יר"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן מכבי תל אביב: \"רציתי לעבור לבית\"ר יר",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו. יואב כץ ביקר: \"נראינו נורא ואיום\". וגם: הפצוע",
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | צפו. ההצגה של גנאח שלא האמין שיפתח וההכרזה: \"ניצחו"
 ]
 }
