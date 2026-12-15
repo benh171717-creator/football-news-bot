@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d83416be3e97d69e": 1796752373.4324427,
-"f302b8e2080f2c20": 1796752373.4324481,
-"bf7b8df5b5f95206": 1796752373.4324496,
-"ad0845849e2ec8eb": 1796752373.4324505,
-"39cd81d13874b95e": 1796752380.33952,
-"2423b26e73d851f2": 1796752380.3395236,
-"0406e1301759424b": 1796752380.3395247,
-"8dcf72e3668406af": 1796752380.3395302,
 "9c90805ca9c7dab5": 1796753014.1624298,
 "5218dfd16d0b522c": 1796753014.162431,
 "f007dba939af98b4": 1796753014.162432,
@@ -5620,7 +5612,11 @@
 "f00eb0ca023d04a2": 1797356644.4582865,
 "b69cb71f444699f4": 1797356644.4582868,
 "3415e289f88072af": 1797356644.4582884,
-"dfde4c7807cbdded": 1797356644.4582887
+"dfde4c7807cbdded": 1797356644.4582887,
+"3498f3f7d23eda25": 1797357260.569223,
+"330ab3f29b9acb6b": 1797357260.5692253,
+"a3f676b3c28650b9": 1797357263.4831736,
+"8f01d596f48e7bca": 1797357285.479201
 },
 "sent": [
 {
@@ -6003,11 +5999,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 77,
-"triages": 39,
-"last_triage": 1797355942.6889844,
+"summaries": 78,
+"triages": 40,
+"last_triage": 1797357260.4489858,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות",
@@ -6036,6 +6031,7 @@
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | בהפועל ירושלים מזהירים: למרות המאזן, המשחק נגד בור",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל \"אם ההגנה של מכבי ת\"א הייתה במכבי חיפה הי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי 60 מיליון יורו על הפרק: מנצ'סטר יוניי",
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס"
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רביעי, ספורט4 ליגה ספרדית יעזוב את אתלטיקו מדריד? "
 ]
 }
