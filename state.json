@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"557f5ef3868a735a": 1796696248.3122253,
-"b449cf4ec57fc180": 1796696268.4861143,
-"7a639a093f3d760a": 1796696288.7908235,
-"e954cefa489d0f72": 1796696309.473006,
-"77d0a33a3c4f4e1a": 1796696329.7593412,
-"15ef852e7b28a452": 1796696350.0368736,
-"5cd719446f7ed71c": 1796696370.1647875,
-"95675dd973753262": 1796696390.4859376,
 "c302ed496be725ca": 1796697019.2214863,
 "23ea0018b4a0b754": 1796697019.2215607,
 "f708185f0a45500c": 1796697020.956277,
@@ -5629,7 +5621,15 @@
 "368cd94ba4e96a8a": 1797300867.0320199,
 "683e5561dc2352d1": 1797300867.3864367,
 "199ca953d75ded8b": 1797300867.549183,
-"d4f1cbafb35d49e1": 1797300868.0310845
+"d4f1cbafb35d49e1": 1797300868.0310845,
+"d0879a4855a8071e": 1797301481.7172399,
+"6145cc100431dbb7": 1797301502.066684,
+"29933bfb31a87626": 1797301522.4117277,
+"c9ce3c446c8e15f5": 1797301542.524767,
+"e337fbee5008f307": 1797301562.6155796,
+"437f69f7b38d26be": 1797301582.700082,
+"7cba1defc6de7282": 1797301603.1750734,
+"f86dcc82d2a5a068": 1797301623.5919719
 },
 "sent": [
 {
@@ -5841,11 +5841,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 4,
+"summaries": 5,
 "triages": 2,
 "last_triage": 1797295034.6096988,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"אני מאוד מעריך את ערן זהבי, אבל אלי אוחנ",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | \"אין לי בעיה להפסיד למכבי חיפה 4:0, אבל ככה אנחנו ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 25 שנים בלי האיש שנכנס לכדורגל עשיר ולא יצא ממנו ב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=True | ליגה אנגלית הסיוט של מנצ'סטר יונייטד: כך ירידה לצ'",
@@ -5874,6 +5873,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Kvaratskhelia sans béquilles, des fans du PSG s’en",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | La explosión de Güler no tiene límites",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | המשטרה: התקרית החלה כשאוהדי הפועל ת\"א פירקו את גדר",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | שר הספורט קריב התייחס לבית\"ר - הפועל ת\"א: \"אסור לא"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | שר הספורט קריב התייחס לבית\"ר - הפועל ת\"א: \"אסור לא",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כ-200 מאוהדי הקבוצה פרצו למגרש אחרי המשחק מול הפוע"
 ]
 }
