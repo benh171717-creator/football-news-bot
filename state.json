@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2aa0753e8c954946": 1796759920.0161915,
-"c2cf2ca901978a2d": 1796759920.0161955,
-"dc523b408fcf14f0": 1796759925.6485622,
-"48ff0886b7025f84": 1796759925.6485672,
-"3aa43064fd914c9a": 1796759925.6485689,
 "92e170676929d975": 1796760563.0926359,
 "0885c7a12c6badb3": 1796760563.0931108,
 "31a882afc2f846ab": 1796760563.2521417,
@@ -5612,7 +5607,12 @@
 "d6d17adb3f1d325c": 1797364328.6359909,
 "da7d10a6b043b705": 1797364328.6359913,
 "8e977b6383de3b2b": 1797364328.7728367,
-"106bf5425652c6d6": 1797364332.910083
+"106bf5425652c6d6": 1797364332.910083,
+"4e3ad639f6487571": 1797364966.783139,
+"1aa238a09662b849": 1797364966.9145885,
+"89ad319a6c7c1117": 1797364966.9145896,
+"7b0446b161a9ab15": 1797364969.8125525,
+"d0ffbc3921393433": 1797364990.9221568
 },
 "sent": [
 {
@@ -5959,11 +5959,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 85,
-"triages": 45,
-"last_triage": 1797363688.1493888,
+"summaries": 86,
+"triages": 46,
+"last_triage": 1797364966.7829123,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | אחד הופך לפנים של מכבי חיפה, השני הולך לאיבוד בהפו",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | אחרי ההשפלה, גנאח הקפיץ את באר שבע: \"חשוב להחזיר ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי גם פיפ\"א תושפע? ההחלטה האירופית שעשוי",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל \"זה נותן פרס לחוליגנים\": המסר החריף של הפ",
@@ -5992,6 +5991,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי ברצלונה ספגה \"עוינות קי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי היקר בהיסטוריה, בגיל 19 בלבד: שווי הש",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | פאפוס רוצה את בלם בית\"ר ירושלים, שלא מתכוונת לשחרר",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בעקבות סערת אמבפה: ריאל מדריד יצאה למ"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בעקבות סערת אמבפה: ריאל מדריד יצאה למ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל שחקני הפועל ר\"ג ביקרו בשניידר: \"שווה יותר"
 ]
 }
