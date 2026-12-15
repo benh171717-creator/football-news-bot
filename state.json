@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fa6607d0383a19d0": 1796700874.9240777,
-"a1d7a1b7f4753480": 1796700875.3464563,
-"a9bed7e3d3319aa9": 1796700875.6852028,
-"272c90f663704576": 1796700875.9842122,
-"0f9b36be3a37d8d8": 1796700876.1366246,
-"0c42668fb564b86f": 1796700876.2988124,
-"083763effb6c95f9": 1796700876.418436,
-"ef26c181608d4da6": 1796700876.591706,
-"7be0f9a3300613a7": 1796700876.7700841,
 "15fb5f6882425e8a": 1796701489.3965673,
 "bb32a37115eb93dc": 1796701489.6068382,
 "2221d115d367b825": 1796702716.4228945,
@@ -5583,7 +5574,8 @@
 "36bd272bdeb34ef3": 1797302233.1988096,
 "72a6550d97eff68a": 1797302233.3159928,
 "472c12aaa455db45": 1797302845.4523942,
-"ab9a056e7774c917": 1797302845.566719
+"ab9a056e7774c917": 1797302845.566719,
+"e95e2b543a071744": 1797305893.29337
 },
 "sent": [
 {
@@ -5795,11 +5787,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 5,
+"summaries": 6,
 "triages": 2,
 "last_triage": 1797295034.6096988,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | \"אין לי בעיה להפסיד למכבי חיפה 4:0, אבל ככה אנחנו ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 25 שנים בלי האיש שנכנס לכדורגל עשיר ולא יצא ממנו ב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=True | ליגה אנגלית הסיוט של מנצ'סטר יונייטד: כך ירידה לצ'",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית בדרך החוצה? המשבר שמאיים על עתידו של ד",
@@ -5828,6 +5819,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | La explosión de Güler no tiene límites",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | המשטרה: התקרית החלה כשאוהדי הפועל ת\"א פירקו את גדר",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | שר הספורט קריב התייחס לבית\"ר - הפועל ת\"א: \"אסור לא",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כ-200 מאוהדי הקבוצה פרצו למגרש אחרי המשחק מול הפוע"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כ-200 מאוהדי הקבוצה פרצו למגרש אחרי המשחק מול הפוע",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Palabra de Raphinha"
 ]
 }
