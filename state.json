@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f9ba429ae4eba4d8": 1796768746.210906,
-"f3be7fc1c5229cd9": 1796768746.2109077,
-"20016659f97a550d": 1796768746.2109084,
-"46a8a9f7bb5cf817": 1796768746.2109087,
-"e742907dd1af66fe": 1796768746.210909,
-"5d75a34f76a8f824": 1796768752.1975284,
-"7ead8a2035f4227c": 1796768752.1975322,
 "2cf5d18e18e8833b": 1796769403.3819206,
 "c945bb6bc7a48623": 1796769403.381924,
 "685f80bc1b1c4255": 1796769403.3819249,
@@ -5648,7 +5641,14 @@
 "2f1c82e28203de4a": 1797373334.210079,
 "504140d58f9032a7": 1797373334.3390899,
 "fef86e042b2cb8a1": 1797373334.3390932,
-"466aae98e6c98651": 1797373334.339096
+"466aae98e6c98651": 1797373334.339096,
+"29a3ac6eac4870cc": 1797373961.7035725,
+"b515e62713062dbf": 1797373961.7036865,
+"52e7d933bf43aaa9": 1797373961.7036874,
+"3736f8a9528cd00c": 1797373961.9537165,
+"04602762da480514": 1797373961.9537208,
+"f2b6ed75090c8b3b": 1797373967.4996803,
+"bdaba9408664a9a1": 1797373989.65115
 },
 "sent": [
 {
@@ -6004,12 +6004,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 95,
+"summaries": 97,
 "triages": 52,
 "last_triage": 1797372653.0273619,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית רוני התפוצץ על מנצ'סטר יונייטד וברונו ",
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי סוכנו של שחקן ברצלונה הטיל פצצה: \"יש ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי אלונה ברקת על שחקן הפועל באר שבע: \"ה",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפחתת נקודה על הפרק: התובע קיבל החלטה דרמ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי שחקן הפועל באר שבע למכבי חיפה? \"הוא ",
@@ -6037,6 +6035,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית כוכב העבר של מנצ'סטר יונייטד הדהים: \"א",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מכבי תל אביב ומטה אשר מוכנות לקלאסיקו",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי מאמן בליגת העל \"מתאבד\" על אליאל פרץ:",
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | המשטרה אוסרת על ארגון אוהדי מכבי חיפה להכניס ציוד "
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | המשטרה אוסרת על ארגון אוהדי מכבי חיפה להכניס ציוד ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בשערים ליגה אנגלית שרקי חזר עם שלושה בישולים ו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אתלטיקו תשתכנע למכור? \"אלברס עדיין עובר מסכת ייסור"
 ]
 }
