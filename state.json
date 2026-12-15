@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d0d497c694a88974": 1796763717.281018,
-"4efe02cc3704764a": 1796763717.4249516,
-"6747ca5313a8fd38": 1796763717.4249527,
-"a3d81bd6067b059b": 1796763723.201303,
-"dbcd4201961ca1fb": 1796763723.2013056,
-"5658c58b28a5c62f": 1796763723.2013094,
-"c5b8fd5a490c9c23": 1796763723.2013104,
-"006b146ebdae4e98": 1796763723.2013113,
-"f147fde9c1748b37": 1796763723.2013125,
-"8c54e9127b5bfb68": 1796763723.201313,
 "236f0cc4bcb5a55a": 1796764358.5101936,
 "ae6d5b01f06306f2": 1796764358.6532292,
 "47327239449cbc2f": 1796765612.0403974,
@@ -5627,7 +5617,14 @@
 "454fc942768772b0": 1797368173.123932,
 "2c701d2d20246052": 1797368173.2629323,
 "efc4c10d67c5729b": 1797368173.2629354,
-"3fa1c4bf368b3d4b": 1797368177.5968573
+"3fa1c4bf368b3d4b": 1797368177.5968573,
+"63b4a8d51f798760": 1797368811.7427626,
+"3a9949a2c2a3f256": 1797368811.8775442,
+"4beb9ee42b53cf9c": 1797368811.877548,
+"a7e40b7e0c6a7970": 1797368811.8775487,
+"a75fa126ae4782f2": 1797368814.500726,
+"1896861ed8e86d84": 1797368814.5007288,
+"fbed2ad886b2b254": 1797368836.729927
 },
 "sent": [
 {
@@ -5983,11 +5980,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 89,
-"triages": 48,
-"last_triage": 1797367535.8339283,
+"summaries": 90,
+"triages": 49,
+"last_triage": 1797368811.742521,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אשאיר את מנצ'סטר יונייטד בליגה בחינם\": המתקפה על ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצל המשבר: באיירן מינכן מעוניינת בקאי האברץ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כפור שלם הנתונים המדאיגים של שני מחזורי החורף הראש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ",
@@ -6016,6 +6012,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל שחקני הפועל ר\"ג ביקרו בשניידר: \"שווה יותר",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה",
-"verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש"
+"verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו"
 ]
 }
