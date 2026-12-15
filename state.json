@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"87a2077ed6936ac4": 1796723399.419195,
 "da8ba8e5dd872d7a": 1796724034.8657727,
 "07653cdfaef9ab8c": 1796724035.0253515,
 "6ead84dd21b5bd4a": 1796724035.0253553,
@@ -5606,7 +5605,10 @@
 "7fe1b4f035d7a461": 1797327954.9903963,
 "9d63f4e001a5d473": 1797327956.2535217,
 "1f88d368503ef239": 1797327956.253524,
-"5584eb516e16455d": 1797327956.2535262
+"5584eb516e16455d": 1797327956.2535262,
+"6689c625034be5a0": 1797328586.3913684,
+"f87ee47dbeac4d0d": 1797328586.391373,
+"3447c3dfec4adcbe": 1797328588.8521702
 },
 "sent": [
 {
@@ -5908,11 +5910,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 51,
+"summaries": 52,
 "triages": 17,
 "last_triage": 1797327954.898717,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | צפו בתקציר מונה רשמית למאמן: אלמוג כהן פתח דף חדש ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un ex del Barça denuncia que \"por norma los jugado",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | הפועל באר שבע לא תעבור לסדר היום: ויקטור צפוי לעמו",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mourinho y la frase de Rodney Marsh",
@@ -5941,6 +5942,7 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו ",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ענאן חלאילי בסכנה? השינוי שעשוי להשפי"
 ]
 }
