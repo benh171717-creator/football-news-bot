@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"69c7ab6f9f651892": 1796718379.9759686,
-"7c36ec2b5afce373": 1796718379.975971,
-"b0fa1c3cfff5349e": 1796718379.9759727,
-"638fbcdbeb63021c": 1796718379.9759738,
-"009052efcc311124": 1796718379.975974,
-"357e8596b586dc35": 1796718379.9759746,
-"283f852719aad9d4": 1796718379.9759758,
-"db38d81964db6814": 1796718383.8645399,
 "aaaba59c14d7237c": 1796719015.6999242,
 "0f1072ba452d7660": 1796719015.8384483,
 "18d57d6b7c27082d": 1796719631.1231377,
@@ -5600,7 +5592,13 @@
 "7c3b2053beaae26b": 1797322868.5485156,
 "88dc428fd33a3917": 1797322868.5485168,
 "319c45048d3d2913": 1797322868.5485177,
-"fb2f32b59bf013db": 1797322871.2140217
+"fb2f32b59bf013db": 1797322871.2140217,
+"18aafaa7daed340f": 1797323504.8897905,
+"ceac28f03079e396": 1797323504.889795,
+"6c227908c80f1f6f": 1797323504.8897965,
+"1428980aee5424cf": 1797323504.889798,
+"8855e6a2ff3abe6a": 1797323504.8897984,
+"32c56a722b689546": 1797323528.5701194
 },
 "sent": [
 {
@@ -5902,11 +5900,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 47,
-"triages": 13,
-"last_triage": 1797322211.5844293,
+"summaries": 48,
+"triages": 14,
+"last_triage": 1797323504.8120298,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | La mezcla entre Piqué y Puyol",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Ibai, un 'bielsista' en Zaragoza: \"Le gusta más en",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים בדרך חזרה לכדורגל הישראלי? נשיא אמדספור ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כעס בבאר-שבע על ז'ואו ויקטור בעקבות הסטורי, גנאח מ",
@@ -5935,6 +5932,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | ליגת העל בכיר במכבי תל אביב על היהלום הצעיר: \"צריך",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ",
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו"
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע"
 ]
 }
