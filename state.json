@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"da8ba8e5dd872d7a": 1796724034.8657727,
-"07653cdfaef9ab8c": 1796724035.0253515,
-"6ead84dd21b5bd4a": 1796724035.0253553,
-"cf22797580204d5c": 1796724041.1201339,
 "792441bc3202a5ec": 1796724653.7663596,
 "ac5d8082b0e72864": 1796724653.9387412,
 "809a997086cf92bc": 1796725288.1132095,
@@ -5608,7 +5604,15 @@
 "5584eb516e16455d": 1797327956.2535262,
 "6689c625034be5a0": 1797328586.3913684,
 "f87ee47dbeac4d0d": 1797328586.391373,
-"3447c3dfec4adcbe": 1797328588.8521702
+"3447c3dfec4adcbe": 1797328588.8521702,
+"d25f149a063f7ebc": 1797329219.4554207,
+"83581db0422b3515": 1797329219.5608354,
+"b5de2d9452365a58": 1797329219.5608385,
+"52aa0667bd706b79": 1797329219.5608397,
+"c54affd415900520": 1797329219.5608406,
+"9a3c54f2dc037593": 1797329219.5608416,
+"e610b072ebf4930b": 1797329219.5608432,
+"e82bc4b20d04839d": 1797329242.7470367
 },
 "sent": [
 {
@@ -5910,11 +5914,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 52,
-"triages": 17,
-"last_triage": 1797327954.898717,
+"summaries": 53,
+"triages": 18,
+"last_triage": 1797329219.4550405,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un ex del Barça denuncia que \"por norma los jugado",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | הפועל באר שבע לא תעבור לסדר היום: ויקטור צפוי לעמו",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mourinho y la frase de Rodney Marsh",
 "verdict: relevant=True sport=football team=הפועל חיפה tier=2 dup=None partial=False | ביקורת בהפועל חיפה: \"אי אפשר לשחק כל כך נרפה ולא מ",
@@ -5943,6 +5946,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ענאן חלאילי בסכנה? השינוי שעשוי להשפי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ענאן חלאילי בסכנה? השינוי שעשוי להשפי",
+"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל לא רק משכורות: הבעיה הכלכלית שמסבכת את עי"
 ]
 }
