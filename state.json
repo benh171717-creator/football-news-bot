@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d1fe670939d86999": 1796767489.849388,
-"afef3847a9af33dd": 1796767489.8493893,
-"8222d0ff668cb59e": 1796767490.008008,
-"d0d111e0181e7876": 1796767496.9915807,
-"6816a209fe877b26": 1796767496.9915857,
 "e672c7ab9e08fd1a": 1796768130.4392219,
 "f8554fd52c85d16b": 1796768130.4393609,
 "7446c28b559bfccb": 1796768130.600002,
@@ -5645,7 +5640,18 @@
 "17641f2a7a4f7ba1": 1797372040.0489666,
 "4c67982ef6a7ffea": 1797372040.0490193,
 "2832fbadfdfe6bfa": 1797372040.1780293,
-"9bf67c172abb25d1": 1797372040.1780307
+"9bf67c172abb25d1": 1797372040.1780307,
+"3cb84508153ec8a6": 1797372653.0274835,
+"a387bbb874938445": 1797372653.0277176,
+"3b6b63f27ac2aaf8": 1797372653.1561894,
+"eb18f150a0da4e78": 1797372653.1561916,
+"b028313debbd3827": 1797372656.605437,
+"1171847102644a25": 1797372656.6054394,
+"594c7728ee4ab87a": 1797372656.60544,
+"2f72bc06c2fb304f": 1797372656.6054416,
+"ae65e979129fe2ed": 1797372656.6054423,
+"580dfc7b494a119e": 1797372678.2980933,
+"255bd90fda50c1ec": 1797372701.220959
 },
 "sent": [
 {
@@ -6001,12 +6007,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 93,
-"triages": 51,
-"last_triage": 1797371382.4603941,
+"summaries": 95,
+"triages": 52,
+"last_triage": 1797372653.0273619,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הפועל ת\"א דורשת עונש חמור: \"הרעיון לאסור קהל חוץ -",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית רוני התפוצץ על מנצ'סטר יונייטד וברונו ",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי סוכנו של שחקן ברצלונה הטיל פצצה: \"יש ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי אלונה ברקת על שחקן הפועל באר שבע: \"ה",
@@ -6034,6 +6038,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית כוכב העבר של מנצ'סטר יונייטד הדהים: \"א",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מכבי תל אביב ומטה אשר מוכנות לקלאסיקו"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מכבי תל אביב ומטה אשר מוכנות לקלאסיקו",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי מאמן בליגת העל \"מתאבד\" על אליאל פרץ:",
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | המשטרה אוסרת על ארגון אוהדי מכבי חיפה להכניס ציוד "
 ]
 }
