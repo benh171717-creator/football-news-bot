@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4ae904fbc3ebcf2c": 1796736632.5659626,
-"a8416488175b77c8": 1796736632.5659661,
 "4991459c32f5e9bd": 1796737248.7247326,
 "9b333ae27d2ec3d2": 1796737248.7248178,
 "c4a11e1e01d26cbc": 1796737248.9182963,
@@ -5629,7 +5627,11 @@
 "f315706e75b7abc6": 1797340647.7466254,
 "377603efca072b2c": 1797341277.0738566,
 "8e12d28a4c3809a0": 1797341277.194865,
-"4bb1a73b8eb4b275": 1797341279.5282764
+"4bb1a73b8eb4b275": 1797341279.5282764,
+"7d0fa59de9594bc0": 1797341910.5864222,
+"8a2c30523db373f0": 1797341913.0071573,
+"6cdf069fdb873707": 1797341913.0071616,
+"93444740080d7878": 1797341933.161279
 },
 "sent": [
 {
@@ -5950,8 +5952,8 @@
 ],
 "day": "2026-12-15",
 "summaries": 63,
-"triages": 27,
-"last_triage": 1797340645.262327,
+"triages": 28,
+"last_triage": 1797341910.4635186,
 "debug": [
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | 03:51 צפו עכשיו צפו בתקציר ליגת העל לא הבינו במה מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Lo que Flick no contó de la eliminación con Messi ",
