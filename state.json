@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"af238aea56971418": 1796730344.7117455,
-"79b8f930e7c643ae": 1796730344.8722045,
-"9d74b10898bf9518": 1796730344.8722088,
 "d04fd29930bd2693": 1796730961.0371175,
 "75da060db2221f63": 1796730961.2025557,
 "022b58f5b22b624b": 1796730961.2025597,
@@ -5613,7 +5610,12 @@
 "2b9f734756d53a24": 1797334960.7522476,
 "d9d62cba0e93b57e": 1797334960.752248,
 "46277be404eb7ab8": 1797334960.7522485,
-"559a3a1a7d07678f": 1797334960.752249
+"559a3a1a7d07678f": 1797334960.752249,
+"0d5e74c5417ed27c": 1797335567.929125,
+"1718765b31de6def": 1797335567.9291286,
+"1da1a952a0b09a29": 1797335567.9291303,
+"30a6528529200a89": 1797335567.9291313,
+"bfeded82a48cdf2f": 1797335591.0455658
 },
 "sent": [
 {
@@ -5924,11 +5926,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 57,
-"triages": 22,
-"last_triage": 1797334309.397995,
+"summaries": 58,
+"triages": 23,
+"last_triage": 1797335567.8232465,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"אי אפשר לשחק ככה\": הזעם בהפועל חיפה אח",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | זעם בהפועל ת\"א: הכרטיס האדום גמר את המשחק",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El Barça recibe hoy al Jaén tras el KO en Palma",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | קרב גרסאות בין בית\"ר להפועל בנוגע לכאוס בטדי: \"זה ",
@@ -5957,6 +5958,7 @@
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל אחרי הפריצה לכר הדשא בטדי: אריאל הרוש במס",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | צפו באירוע ליגת העל ההתייחסות הרשמית של איגוד השופ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | אחד הופך לפנים של מכבי חיפה, השני הולך לאיבוד בהפו",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | אחרי ההשפלה, גנאח הקפיץ את באר שבע: \"חשוב להחזיר ל"
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | אחרי ההשפלה, גנאח הקפיץ את באר שבע: \"חשוב להחזיר ל",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי גם פיפ\"א תושפע? ההחלטה האירופית שעשוי"
 ]
 }
