@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e7a0c02e2b2ce8ba": 1796717124.918726,
-"a8e523f41b773dc7": 1796717125.0465376,
-"2db14b7b43d444f4": 1796717132.808428,
-"8c47075497201043": 1796717132.8084323,
 "dfd19ce90ca00823": 1796717768.2056165,
 "69c7ab6f9f651892": 1796718379.9759686,
 "7c36ec2b5afce373": 1796718379.975971,
@@ -5595,7 +5591,11 @@
 "bc3c33c222e1875c": 1797320938.7998636,
 "b7e2aca1eb3e8291": 1797320961.35351,
 "6833f6f153df5dc5": 1797321597.851572,
-"f372a87197079575": 1797321597.9197378
+"f372a87197079575": 1797321597.9197378,
+"57fc47a2b4841a1f": 1797322211.584765,
+"3288b39a7d2132ec": 1797322211.5848134,
+"1688c24db0f9cd2e": 1797322213.1645555,
+"58db714a2f4225b6": 1797322234.971019
 },
 "sent": [
 {
@@ -5897,11 +5897,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 45,
-"triages": 12,
-"last_triage": 1797320937.6067681,
+"summaries": 46,
+"triages": 13,
+"last_triage": 1797322211.5844293,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי שמונה משחקים בלבד: אקס מכבי תל א",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Cubarsí: por encima de todo, un gran futbolista",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | La mezcla entre Piqué y Puyol",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Ibai, un 'bielsista' en Zaragoza: \"Le gusta más en",
@@ -5930,6 +5929,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | L’Inter veut déjà se débarrasser de John Stones",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי אוריין גורן יערוך בכורה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | ליגת העל בכיר במכבי תל אביב על היהלום הצעיר: \"צריך",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של "
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ"
 ]
 }
