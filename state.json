@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3fb77077b79a4c14": 1796761844.2637627,
-"09cdaaf54d9de54e": 1796761844.4131718,
 "f55793aa37184020": 1796762460.395608,
 "f9549cbefc87d9a4": 1796762460.3958502,
 "0b85fdf1dc4d7209": 1796762460.560165,
@@ -5613,7 +5611,12 @@
 "92dbceb9ee78f35f": 1797366259.9467795,
 "060cc97743413624": 1797366260.0726595,
 "641717a3a48ab9e5": 1797366260.072662,
-"7883bca3964cd446": 1797366260.0726628
+"7883bca3964cd446": 1797366260.0726628,
+"278ebecc7b71b7e1": 1797366897.7909467,
+"9a18ed26a2a309a5": 1797366897.7909493,
+"c04039619c875255": 1797366897.7909517,
+"3cbd2b21f4ea1752": 1797366897.7909532,
+"b6f6f98622bcafdb": 1797366901.5623775
 },
 "sent": [
 {
@@ -5969,11 +5972,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 87,
+"summaries": 88,
 "triages": 47,
 "last_triage": 1797366259.9464586,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי גם פיפ\"א תושפע? ההחלטה האירופית שעשוי",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל \"זה נותן פרס לחוליגנים\": המסר החריף של הפ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אשאיר את מנצ'סטר יונייטד בליגה בחינם\": המתקפה על ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצל המשבר: באיירן מינכן מעוניינת בקאי האברץ",
@@ -6002,6 +6004,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | פאפוס רוצה את בלם בית\"ר ירושלים, שלא מתכוונת לשחרר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בעקבות סערת אמבפה: ריאל מדריד יצאה למ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל שחקני הפועל ר\"ג ביקרו בשניידר: \"שווה יותר",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה"
 ]
 }
