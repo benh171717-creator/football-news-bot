@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b3a2931d027ac652": 1796710263.7249615,
 "cfef5688b68e8515": 1796710874.7398708,
 "02d496a46a29c688": 1796710874.7398727,
 "a3f8b1d1dec246a8": 1796710874.739874,
@@ -5590,7 +5589,9 @@
 "64ff4ecfafa940c1": 1797314574.5702198,
 "63ead7ac19de6c37": 1797314575.4934056,
 "d721ba02a1ec8e92": 1797314575.4934077,
-"ac90b62c59df6098": 1797314601.1922562
+"ac90b62c59df6098": 1797314601.1922562,
+"9eeff2b24a3388fa": 1797315234.789683,
+"e114445e0c48faa0": 1797315236.332345
 },
 "sent": [
 {
@@ -5883,11 +5884,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 39,
+"summaries": 40,
 "triages": 7,
 "last_triage": 1797314574.533314,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שוער האדומים דיבר בהרחבה על התבוסה באירופה והמשחק ",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | צפו. כעס בהפועל ת\"א אחרי ה-1:0: \"איבדנו חמש נק` על",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | אחרי המהומה בטדי: הצעדים הבאים של התובע חומרים שלא",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל שחקן מכבי תל אביב: \"רציתי לעבור לבית\"ר יר",
@@ -5916,6 +5916,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח באנגליה: מאמן ליברפול הסתבך בפר",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל ת\"א סוערת מאירועי טדי: \"על סף אסון, לא להלבי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי"
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"Ils ont tendance à plonger facilement\", un ancien"
 ]
 }
