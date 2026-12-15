@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4ab239ed4ffd468c": 1796720268.9132211,
-"2a3d11f33129cdf3": 1796720269.057881,
-"d07c096679a14b6e": 1796720269.057884,
-"886cf4fe92d6067d": 1796720269.0578847,
-"24f37d8ccb23e1b6": 1796720269.0578854,
 "f0803a7712828813": 1796720885.1839714,
 "c30c794a02823974": 1796720885.1839745,
 "f52130b1f17d6732": 1796720885.1839762,
@@ -5604,7 +5599,11 @@
 "ad9dc0d70f87fbf8": 1797324779.6661572,
 "8ebca3fc955d7bcb": 1797324779.6661584,
 "4ec6373107d12aac": 1797324779.6661592,
-"da5ef7e278983519": 1797324779.6661599
+"da5ef7e278983519": 1797324779.6661599,
+"5223e02bb9ade240": 1797325413.2926567,
+"de555d18d34c2ad1": 1797325413.2926595,
+"f6916afa3a1e559f": 1797325413.29266,
+"70379a237116c7fe": 1797325415.6218128
 },
 "sent": [
 {
@@ -5906,11 +5905,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 48,
+"summaries": 49,
 "triages": 15,
 "last_triage": 1797324778.1618927,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Ibai, un 'bielsista' en Zaragoza: \"Le gusta más en",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים בדרך חזרה לכדורגל הישראלי? נשיא אמדספור ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כעס בבאר-שבע על ז'ואו ויקטור בעקבות הסטורי, גנאח מ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | צפו בתקציר מונה רשמית למאמן: אלמוג כהן פתח דף חדש ",
@@ -5939,6 +5937,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו",
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע"
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש"
 ]
 }
