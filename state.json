@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5d80849e45bae166": 1796715882.3939142,
-"932dba53b9bd6392": 1796715882.393922,
-"b3927b0627711255": 1796715882.3939238,
-"5c553320352dd9b0": 1796715882.3939247,
-"670bc90cefdaa2fb": 1796715882.3939269,
-"299bcde410095370": 1796715882.3939276,
 "5bc9145aae078431": 1796716513.569229,
 "63b953fc7aaaa817": 1796716513.5692313,
 "93108ae1ab9be536": 1796716513.5692322,
@@ -5597,7 +5591,12 @@
 "6decbb4c74a30713": 1797319694.166077,
 "bdcdbfffbd6c9b75": 1797320327.4969153,
 "7b0466bb16f116ed": 1797320327.5578067,
-"ce6aa9ec23ceb5d2": 1797320327.5578086
+"ce6aa9ec23ceb5d2": 1797320327.5578086,
+"1b8c0079dc31ce1a": 1797320937.6723218,
+"868bcd0e6f523fdd": 1797320938.7998593,
+"36409fe907adc3fc": 1797320938.7998617,
+"bc3c33c222e1875c": 1797320938.7998636,
+"b7e2aca1eb3e8291": 1797320961.35351
 },
 "sent": [
 {
@@ -5899,11 +5898,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 44,
-"triages": 11,
-"last_triage": 1797319693.1497912,
+"summaries": 45,
+"triages": 12,
+"last_triage": 1797320937.6067681,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | צפו. ההצגה של גנאח שלא האמין שיפתח וההכרזה: \"ניצחו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי שמונה משחקים בלבד: אקס מכבי תל א",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Cubarsí: por encima de todo, un gran futbolista",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | La mezcla entre Piqué y Puyol",
@@ -5932,6 +5930,7 @@
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=1 dup=None partial=False | ליגת העל הפועל תל אביב קופחה מול בית\"ר בטדי? הקביע",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | L’Inter veut déjà se débarrasser de John Stones",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי אוריין גורן יערוך בכורה",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | ליגת העל בכיר במכבי תל אביב על היהלום הצעיר: \"צריך"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | ליגת העל בכיר במכבי תל אביב על היהלום הצעיר: \"צריך",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של "
 ]
 }
