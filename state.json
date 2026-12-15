@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9ed0ae352020fa99": 1796773177.445246,
-"77d4b854c5c8533f": 1796773177.445259,
-"5037a88eb01752c1": 1796773177.684296,
-"cf2089fc7572bb33": 1796773177.6843007,
-"6626831ccec2f1e4": 1796773177.6843035,
-"9897f305cbc77ed4": 1796773177.6843047,
-"1ef9b9dfcf9d739a": 1796773177.6843057,
-"5e19c8850ef342c9": 1796773185.4560874,
 "c0d545e29132c06e": 1796773826.7307205,
 "58f0595459805b8a": 1796774462.4163067,
 "0ae09197c4ac2cd0": 1796774462.6644495,
@@ -5653,7 +5645,12 @@
 "7e1754a8113c7373": 1797377841.15902,
 "77ae0772a61a4060": 1797377841.1590722,
 "6228ea5d04099616": 1797377841.4212792,
-"4511544194ce51d7": 1797377841.421286
+"4511544194ce51d7": 1797377841.421286,
+"65cff01ebabcb659": 1797378453.8850327,
+"527eadb119ed916d": 1797378453.8852134,
+"f015dacb1e3bf340": 1797378454.1367536,
+"47752ed19f8d201a": 1797378458.530119,
+"332b93bf0d32740e": 1797378481.5216978
 },
 "sent": [
 {
@@ -6009,11 +6006,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 100,
-"triages": 55,
-"last_triage": 1797377205.3461018,
+"summaries": 101,
+"triages": 56,
+"last_triage": 1797378453.884919,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אקס מכבי חיפה התסיס: \"חכימי משחק בבית\"ר ו",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=1 dup=None partial=False | האזינו לפודקאסט כדורגל ישראלי הטרייד שעשוי לשנות א",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=1 dup=None partial=False | ליגת העל המשטרה אוסרת על אוהדי מכבי חיפה להכניס צי",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | בהפועל ירושלים מזהירים: למרות המאזן, המשחק נגד בור",
@@ -6042,6 +6038,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אתלטיקו תשתכנע למכור? \"אלברס עדיין עובר מסכת ייסור",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה ספרדית אוריין גורן עשה היסטוריה, ב",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | מכבי תל אביב נקנסה ב-60 אלף שקל בעקבות חגיגות ה-12",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG, Kurzawa : « j’ai joué derrière Ney à son prim"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG, Kurzawa : « j’ai joué derrière Ney à son prim",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | טבריה הודיעה: \"לא נעבור תהליך פירוק\". אלה הצעדים ש"
 ]
 }
