@@ -1,19 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4991459c32f5e9bd": 1796737248.7247326,
-"9b333ae27d2ec3d2": 1796737248.7248178,
-"c4a11e1e01d26cbc": 1796737248.9182963,
-"500c3f9c5669261f": 1796737248.9183,
-"f39b405cc2772958": 1796737258.987076,
-"206daa840f40efec": 1796737258.987079,
-"7b0633bfceababd4": 1796737258.9870799,
-"42bc2d67058c43c1": 1796737258.9870837,
-"74f457eb055b7df4": 1796737258.9870858,
-"d52d5dffd3618e3a": 1796737258.9870868,
-"82e285f104d9f9ea": 1796737258.9870887,
-"0ed67a2105c74a4f": 1796737258.9870903,
-"4a13f44992017726": 1796737258.9870913,
 "494eafbff9ac9e97": 1796738509.1369848,
 "286fb465d2b282ce": 1796738509.1369896,
 "d3fcd254f0505652": 1796738509.1369915,
@@ -5631,7 +5618,12 @@
 "7d0fa59de9594bc0": 1797341910.5864222,
 "8a2c30523db373f0": 1797341913.0071573,
 "6cdf069fdb873707": 1797341913.0071616,
-"93444740080d7878": 1797341933.161279
+"93444740080d7878": 1797341933.161279,
+"4d80a41bcb92b299": 1797342568.284278,
+"a724319464664028": 1797342568.2842824,
+"7fd8ebba59e3e661": 1797342568.2842836,
+"0672793b0b035182": 1797342570.9316835,
+"94a88085cab21978": 1797342592.6546574
 },
 "sent": [
 {
@@ -5951,12 +5943,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 63,
+"summaries": 65,
 "triages": 28,
 "last_triage": 1797341910.4635186,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | 03:51 צפו עכשיו צפו בתקציר ליגת העל לא הבינו במה מ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Lo que Flick no contó de la eliminación con Messi ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח באנגליה: מאמן ליברפול הסתבך בפר",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל ת\"א סוערת מאירועי טדי: \"על סף אסון, לא להלבי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006",
@@ -5984,6 +5974,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אשאיר את מנצ'סטר יונייטד בליגה בחינם\": המתקפה על ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצל המשבר: באיירן מינכן מעוניינת בקאי האברץ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כפור שלם הנתונים המדאיגים של שני מחזורי החורף הראש",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הפועל ת\"א דורשת עונש חמור: \"הרעיון לאסור קהל חוץ -",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה"
 ]
 }
