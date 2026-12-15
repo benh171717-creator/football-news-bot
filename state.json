@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"809a997086cf92bc": 1796725288.1132095,
-"8dcf734f6d4aa7e1": 1796725288.1132126,
-"dd066824a289e7a1": 1796725288.1132145,
 "9c08426a10fcc95a": 1796725899.5274866,
 "e136e2d4da12c798": 1796725899.7041376,
 "3563ab6408a1334e": 1796725899.704141,
@@ -5611,7 +5608,18 @@
 "9a3c54f2dc037593": 1797329219.5608416,
 "e610b072ebf4930b": 1797329219.5608432,
 "e82bc4b20d04839d": 1797329242.7470367,
-"50ca64f890061b6f": 1797329874.2939231
+"50ca64f890061b6f": 1797329874.2939231,
+"a6a5eb7b3875085f": 1797330485.9149508,
+"f5cf59e68e4f730f": 1797330486.0170236,
+"d7690fdb013b4f2c": 1797330486.0170276,
+"f81f45805fe05c96": 1797330487.6417794,
+"5b7806f11f332328": 1797330487.6417818,
+"85c36c70317f5e6a": 1797330487.6417828,
+"5c6a6c43c45e15d1": 1797330487.6417832,
+"9756784e0a2c3f1f": 1797330487.641784,
+"1585675d5a9c120b": 1797330487.641785,
+"ad32dbb53caa9d71": 1797330487.6417854,
+"b238f761cdf727b4": 1797330509.407226
 },
 "sent": [
 {
@@ -5913,11 +5921,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 53,
-"triages": 18,
-"last_triage": 1797329219.4550405,
+"summaries": 54,
+"triages": 19,
+"last_triage": 1797330485.9145586,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | הפועל באר שבע לא תעבור לסדר היום: ויקטור צפוי לעמו",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mourinho y la frase de Rodney Marsh",
 "verdict: relevant=True sport=football team=הפועל חיפה tier=2 dup=None partial=False | ביקורת בהפועל חיפה: \"אי אפשר לשחק כל כך נרפה ולא מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | La 'desaparición' del 9 del millón de euros",
@@ -5946,6 +5953,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ענאן חלאילי בסכנה? השינוי שעשוי להשפי",
-"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל לא רק משכורות: הבעיה הכלכלית שמסבכת את עי"
+"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל לא רק משכורות: הבעיה הכלכלית שמסבכת את עי",
+"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל אחרי הפריצה לכר הדשא בטדי: אריאל הרוש במס"
 ]
 }
