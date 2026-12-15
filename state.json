@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"47327239449cbc2f": 1796765612.0403974,
-"67ab9215b2da7229": 1796765612.0403984,
-"42a29e9af15a3023": 1796765612.0403986,
-"c4d9affb2bedfe4a": 1796765612.0403993,
-"21192c63c6d40de1": 1796765612.0403996,
-"2b5e6adabb00e33b": 1796765612.0404015,
 "89f78e56028881ef": 1796766230.477455,
 "495045423e654f58": 1796766235.9836419,
 "ec8651b728cbf733": 1796766871.5874515,
@@ -5636,7 +5630,14 @@
 "0b3ea78c6837314d": 1797370087.1124656,
 "8d4f3fc10345b5da": 1797370089.7457845,
 "109b98539ffca121": 1797370089.7457874,
-"b1638b5383c1dbba": 1797370111.843181
+"b1638b5383c1dbba": 1797370111.843181,
+"2274a896c1edfbfa": 1797370746.1230054,
+"d8d0dbfe13cb0bae": 1797370746.1230545,
+"349de2530c8890cc": 1797370746.123078,
+"908f4cdcb58a2168": 1797370746.2489085,
+"6459729342e1d017": 1797370746.2489104,
+"4318df438fb251f0": 1797370746.2489111,
+"a7ea9b6f75c24b8f": 1797370750.2064471
 },
 "sent": [
 {
@@ -5992,11 +5993,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 91,
+"summaries": 92,
 "triages": 50,
 "last_triage": 1797370086.9848542,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כפור שלם הנתונים המדאיגים של שני מחזורי החורף הראש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הפועל ת\"א דורשת עונש חמור: \"הרעיון לאסור קהל חוץ -",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה",
@@ -6025,6 +6025,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית כוכב העבר של מנצ'סטר יונייטד הדהים: \"א"
 ]
 }
