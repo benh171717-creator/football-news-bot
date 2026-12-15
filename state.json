@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"89f78e56028881ef": 1796766230.477455,
-"495045423e654f58": 1796766235.9836419,
 "ec8651b728cbf733": 1796766871.5874515,
 "d1fe670939d86999": 1796767489.849388,
 "afef3847a9af33dd": 1796767489.8493893,
@@ -5637,7 +5635,13 @@
 "908f4cdcb58a2168": 1797370746.2489085,
 "6459729342e1d017": 1797370746.2489104,
 "4318df438fb251f0": 1797370746.2489111,
-"a7ea9b6f75c24b8f": 1797370750.2064471
+"a7ea9b6f75c24b8f": 1797370750.2064471,
+"1fd6c4f26c2c7886": 1797371382.4606135,
+"0731196bce7bc9fd": 1797371382.460731,
+"0e197cad14647415": 1797371382.4607327,
+"69f005f2e41285a1": 1797371382.5858436,
+"495b1856f5d3b020": 1797371385.4020388,
+"e3ed39ba49a5fb4e": 1797371407.3870778
 },
 "sent": [
 {
@@ -5993,11 +5997,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 92,
-"triages": 50,
-"last_triage": 1797370086.9848542,
+"summaries": 93,
+"triages": 51,
+"last_triage": 1797371382.4603941,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הפועל ת\"א דורשת עונש חמור: \"הרעיון לאסור קהל חוץ -",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית רוני התפוצץ על מנצ'סטר יונייטד וברונו ",
@@ -6026,6 +6029,7 @@
 "verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית כוכב העבר של מנצ'סטר יונייטד הדהים: \"א"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית כוכב העבר של מנצ'סטר יונייטד הדהים: \"א",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מכבי תל אביב ומטה אשר מוכנות לקלאסיקו"
 ]
 }
