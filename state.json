@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"494eafbff9ac9e97": 1796738509.1369848,
-"286fb465d2b282ce": 1796738509.1369896,
-"d3fcd254f0505652": 1796738509.1369915,
-"2eb225ee89887345": 1796738516.6105647,
-"abe62791e3780494": 1796738516.6105695,
-"97fd0d6326b08526": 1796738516.6105704,
-"a9476eb4c1bfa5af": 1796738516.6105752,
 "60c2c1b651e8084f": 1796739152.0465753,
 "6bdfa281ba792384": 1796739152.046582,
 "ea5dd7ce2efcb355": 1796739769.1490893,
@@ -5629,7 +5622,11 @@
 "85a9209393542e9b": 1797343225.5668192,
 "fcc5bccc2cebebed": 1797343225.5668216,
 "b58739d250c5bcaf": 1797343225.5668232,
-"c41fd9f42ae13afb": 1797343225.5668237
+"c41fd9f42ae13afb": 1797343225.5668237,
+"d185f786de7f7a99": 1797343855.8243098,
+"0fadf9e698668243": 1797343855.9510918,
+"b33afbce40a30e07": 1797343855.951095,
+"58a3aa94782467fb": 1797343859.0031862
 },
 "sent": [
 {
@@ -5949,11 +5946,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 65,
+"summaries": 66,
 "triages": 29,
 "last_triage": 1797343223.306004,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח באנגליה: מאמן ליברפול הסתבך בפר",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל ת\"א סוערת מאירועי טדי: \"על סף אסון, לא להלבי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי",
@@ -5982,6 +5978,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כפור שלם הנתונים המדאיגים של שני מחזורי החורף הראש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זוארץ אחרי הפגישה על טבריה: \"המצב קריטי\". הוכרז סכ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הפועל ת\"א דורשת עונש חמור: \"הרעיון לאסור קהל חוץ -",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברייטון של ספרד? קאסטיון דוהרת לליגה הראשונה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית רוני התפוצץ על מנצ'סטר יונייטד וברונו "
 ]
 }
