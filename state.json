@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f0644a1dafe0c10c": 1796722780.0714211,
-"ff2fecc00fccfa90": 1796722780.0714421,
-"472c1e677b2503f2": 1796722780.2181675,
-"f57daff62e8648f1": 1796722780.21817,
-"9eeafc72fa6a3ae5": 1796722784.8245041,
 "87a2077ed6936ac4": 1796723399.419195,
 "da8ba8e5dd872d7a": 1796724034.8657727,
 "07653cdfaef9ab8c": 1796724035.0253515,
@@ -5605,7 +5600,13 @@
 "812d68d88fb7e8a3": 1797326685.431175,
 "47e2319700b548aa": 1797326687.735762,
 "3c465b8e6a00ae5c": 1797327318.254359,
-"ee1c628cfa2aca39": 1797327321.2715166
+"ee1c628cfa2aca39": 1797327321.2715166,
+"5f1434436dfcfa5a": 1797327954.9903893,
+"9b25395448bdc2b3": 1797327954.9903932,
+"7fe1b4f035d7a461": 1797327954.9903963,
+"9d63f4e001a5d473": 1797327956.2535217,
+"1f88d368503ef239": 1797327956.253524,
+"5584eb516e16455d": 1797327956.2535262
 },
 "sent": [
 {
@@ -5908,8 +5909,8 @@
 ],
 "day": "2026-12-15",
 "summaries": 51,
-"triages": 16,
-"last_triage": 1797326050.2237225,
+"triages": 17,
+"last_triage": 1797327954.898717,
 "debug": [
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | צפו בתקציר מונה רשמית למאמן: אלמוג כהן פתח דף חדש ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un ex del Barça denuncia que \"por norma los jugado",
