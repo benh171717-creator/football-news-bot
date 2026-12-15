@@ -5626,7 +5626,9 @@
 "589f3824c6c9b247": 1797339401.6013975,
 "35169786696d8cf3": 1797340033.6474504,
 "27f244c584615627": 1797340033.6474535,
-"f42f7f22df2b4c8c": 1797340033.647454
+"f42f7f22df2b4c8c": 1797340033.647454,
+"8c9a6715cc5c0503": 1797340645.3820107,
+"f315706e75b7abc6": 1797340647.7466254
 },
 "sent": [
 {
@@ -5947,8 +5949,8 @@
 ],
 "day": "2026-12-15",
 "summaries": 62,
-"triages": 26,
-"last_triage": 1797339378.1209226,
+"triages": 27,
+"last_triage": 1797340645.262327,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El gol de Aitana desnuda las vergüenzas de la desi",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | 03:51 צפו עכשיו צפו בתקציר ליגת העל לא הבינו במה מ",
