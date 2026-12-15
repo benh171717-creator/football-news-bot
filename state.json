@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b945ba195decbdb7": 1796688765.9641116,
-"a6de676766f6018f": 1796688765.9643142,
-"1e589bdd501ff035": 1796688765.9643514,
-"7616ea8136b1ce45": 1796688766.1473634,
-"9b3ac8edc0828fca": 1796688768.9847693,
-"febffaf11cab0bc5": 1796688769.248366,
-"c70d81f202a9b8ff": 1796688770.0779214,
-"286ae08f45199b53": 1796688770.531,
 "f3652c9e0b54269c": 1796689404.5515506,
 "ae6df406ce483120": 1796689425.6880817,
 "913caa700aac5854": 1796689446.7555172,
@@ -5590,7 +5582,16 @@
 "64191d20feda2051": 1797293029.172652,
 "07b99b4fdb2dab59": 1797293029.5717943,
 "c2829a2a6436bd51": 1797293031.5959244,
-"c8e419d1dff0c239": 1797293033.9874768
+"c8e419d1dff0c239": 1797293033.9874768,
+"5ed9d24b4d6b0e18": 1797293643.8703613,
+"192e7aba832d550d": 1797293667.0021875,
+"1ea91cdc8268972c": 1797293688.455323,
+"000a632dfcea5cb0": 1797293709.3862422,
+"6798b5636763311c": 1797293730.4018705,
+"b2c44a343f041491": 1797293750.526048,
+"08253ec07b5a88be": 1797293771.8746147,
+"6a8314af1d254c60": 1797293791.9909713,
+"f09a648553a782c6": 1797293812.2041943
 },
 "sent": [
 {
@@ -5802,11 +5803,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 1,
-"triages": 0,
-"last_triage": 1797292412.0797112,
+"summaries": 2,
+"triages": 1,
+"last_triage": 1797293643.8700323,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | המחליף של אלמוג כהן? \"אני רואה אותו המאמן הבא של ב",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל טל בן חיים קבע מי תניף את הצלחת במאי: \"מכ",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | נגד בית\"ר, וקללת ה-14 בדצמבר: האתגר הכפול של הפועל",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"אני מאוד מעריך את ערן זהבי, אבל אלי אוחנ",
@@ -5835,6 +5835,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מארסקה על הערעור של סיטי: זה בזבוז של אנרגיה",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | \"חשש מיידי\": יו\"ר ההתאחדות מכנס פגישה דחופה בנוגע ",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל עוד לפני שריקת הפתיחה: המעשה החריג של אוה",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Kvaratskhelia sans béquilles, des fans du PSG s’en"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Kvaratskhelia sans béquilles, des fans du PSG s’en",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | La explosión de Güler no tiene límites"
 ]
 }
