@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2038f678dd4d42d7": 1796771920.3015695,
 "a3f218598623631e": 1796772537.286767,
 "429ae64836997575": 1796772543.2012944,
 "9ed0ae352020fa99": 1796773177.445246,
@@ -5647,7 +5646,11 @@
 "d59ab554bcf898b7": 1797376528.8841877,
 "d07fe603fcb35bd2": 1797376534.7703106,
 "ef95fc069b3dc000": 1797376555.5889707,
-"19f20dd088c4c0b1": 1797376577.4750388
+"19f20dd088c4c0b1": 1797376577.4750388,
+"ed8939771e97184a": 1797377205.34632,
+"54e15dcc39d60b48": 1797377205.3463213,
+"9f6a109d36f7ec30": 1797377205.596851,
+"a79d1d20d6eb9f25": 1797377205.5968535
 },
 "sent": [
 {
@@ -6004,8 +6007,8 @@
 ],
 "day": "2026-12-15",
 "summaries": 100,
-"triages": 54,
-"last_triage": 1797375892.6127205,
+"triages": 55,
+"last_triage": 1797377205.3461018,
 "debug": [
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אקס מכבי חיפה התסיס: \"חכימי משחק בבית\"ר ו",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=1 dup=None partial=False | האזינו לפודקאסט כדורגל ישראלי הטרייד שעשוי לשנות א",
