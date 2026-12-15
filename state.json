@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e1975910fef2fa4d": 1796740409.0552194,
-"cf729d592ad63753": 1796740409.250305,
-"657331c651963fc1": 1796740409.2503083,
 "436bb74a4bb34b7d": 1796741026.4945843,
 "f336326db10b5d1f": 1796741026.4945898,
 "9eee58e29c012e5a": 1796741034.3740644,
@@ -5621,7 +5618,17 @@
 "58a3aa94782467fb": 1797343859.0031862,
 "90db13b9fbddf9ea": 1797344488.2906835,
 "4320d14ac61bce04": 1797344488.4181592,
-"ecd8f110cdcb6a54": 1797345126.8246841
+"ecd8f110cdcb6a54": 1797345126.8246841,
+"abdc24c42a48c313": 1797345756.997301,
+"9b41c1f56ba458cc": 1797345757.1344438,
+"e0cf1ae8e6cea674": 1797345757.1344457,
+"19b8537d6def8669": 1797345757.1344461,
+"f900b0a2a8beacaf": 1797345759.5019329,
+"340ed3ae829a79d9": 1797345759.501935,
+"c852fdfcf43d80d3": 1797345759.501936,
+"a2ca4c5ca2094335": 1797345759.5019374,
+"0f4e86bb2dc369de": 1797345759.501939,
+"06674d33e907af4b": 1797345759.5019395
 },
 "sent": [
 {
@@ -5951,8 +5958,8 @@
 ],
 "day": "2026-12-15",
 "summaries": 67,
-"triages": 30,
-"last_triage": 1797344488.290297,
+"triages": 31,
+"last_triage": 1797345756.9969018,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמי",
