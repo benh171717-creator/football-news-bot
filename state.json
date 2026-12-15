@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8eb8a81ef97b7400": 1796753631.0242655,
-"aec5e9ee3b3f316e": 1796753631.024267,
-"a43bfa0fd4de1d03": 1796753631.0242677,
-"738786d2bd010e3b": 1796753631.0242689,
-"0f048a8ddabdcc0f": 1796753631.0242696,
-"035c2073c0eacbbf": 1796753636.0065856,
-"982067399f8ac4dd": 1796753636.0066166,
-"e982d45450347804": 1796753636.006617,
-"1f187b7215bbe5b7": 1796753636.0066178,
-"7029a8a2862b364a": 1796753636.0066183,
 "ffc050f347499e2c": 1796754266.0996304,
 "37d6b556e77beacb": 1796754266.099801,
 "a19b3b265d29e004": 1796754266.2398062,
@@ -5601,7 +5591,16 @@
 "a3f676b3c28650b9": 1797357263.4831736,
 "8f01d596f48e7bca": 1797357285.479201,
 "f73bf4fe8f63a16d": 1797357919.1497154,
-"b5a9fb824e8323ef": 1797357919.1497173
+"b5a9fb824e8323ef": 1797357919.1497173,
+"e0e35bb24e5c1e93": 1797358536.281401,
+"dad10eb1dc9906f5": 1797358536.4024322,
+"a3fc004bbd97bc43": 1797358536.4024348,
+"19b57f61b5a70bab": 1797358536.4024355,
+"7d162b46a962375e": 1797358536.402437,
+"cddb7b7af2497ca1": 1797358540.311213,
+"6d4d56461f7fd954": 1797358540.3112154,
+"d69ec850b5ca7b99": 1797358540.3112159,
+"c1a1f3c7d727e181": 1797358562.9947867
 },
 "sent": [
 {
@@ -5984,11 +5983,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 78,
-"triages": 40,
-"last_triage": 1797357260.4489858,
+"summaries": 79,
+"triages": 41,
+"last_triage": 1797358536.281286,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 01:32 צפו עכשיו צפו במהומה ליגת העל ראיית הזהב שעש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי התרחיש ההזוי שהועלה באנגליה: כך ינסו ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בכאוס בטדי הפועל תוקפת, בית\"ר מאשימה: ההתפרעות",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ענאן חלאילי בסכנה? השינוי שעשוי להשפי",
@@ -6017,6 +6015,7 @@
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל \"אם ההגנה של מכבי ת\"א הייתה במכבי חיפה הי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי 60 מיליון יורו על הפרק: מנצ'סטר יוניי",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רביעי, ספורט4 ליגה ספרדית יעזוב את אתלטיקו מדריד? "
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רביעי, ספורט4 ליגה ספרדית יעזוב את אתלטיקו מדריד? ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח בספרד: אחד החלוצים הלוהטים באיר"
 ]
 }
