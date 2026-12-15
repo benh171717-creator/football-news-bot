@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f9bf313fae1358f3": 1796749239.7155857,
 "49c13b3d85e5731f": 1796749856.6479225,
 "bbc9e867f20df0f1": 1796749856.8057425,
 "c6486860ac208c4f": 1796749856.8057446,
@@ -5623,7 +5622,10 @@
 "a4da59fc1cc46e8c": 1797353414.4035769,
 "75effe9221d1c47d": 1797353417.243136,
 "d81d19ba8dd528c3": 1797353417.243142,
-"eff547ef42574be9": 1797353417.2431424
+"eff547ef42574be9": 1797353417.2431424,
+"170646fcfbcfe6ea": 1797354046.6499505,
+"715825d574486002": 1797354046.7678401,
+"c04b905db4e3f0bb": 1797354051.1512706
 },
 "sent": [
 {
@@ -5997,11 +5999,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 74,
+"summaries": 75,
 "triages": 37,
 "last_triage": 1797353414.286492,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לקראת חלון ההעברות בינואר: ההחלטה של ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי כמעט 33 מיליון פיצות: העקיצה של דומינ",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | צפו בתקציר ליגת העל בהפועל באר שבע הסבירו את הספסו",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | המגזין סגרו חשבון הניצחון של בית\"ר לא בהכרח מעיד ע",
@@ -6030,6 +6031,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אקס מכבי חיפה התסיס: \"חכימי משחק בבית\"ר ו",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=1 dup=None partial=False | האזינו לפודקאסט כדורגל ישראלי הטרייד שעשוי לשנות א",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=1 dup=None partial=False | ליגת העל המשטרה אוסרת על אוהדי מכבי חיפה להכניס צי",
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | בהפועל ירושלים מזהירים: למרות המאזן, המשחק נגד בור"
+"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | בהפועל ירושלים מזהירים: למרות המאזן, המשחק נגד בור",
+"verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל \"אם ההגנה של מכבי ת\"א הייתה במכבי חיפה הי"
 ]
 }
