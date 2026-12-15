@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"58381af3aa73692d": 1796763099.9898963,
 "d0d497c694a88974": 1796763717.281018,
 "4efe02cc3704764a": 1796763717.4249516,
 "6747ca5313a8fd38": 1796763717.4249527,
@@ -5624,7 +5623,11 @@
 "d2b8ddee3912f1e9": 1797367539.0712352,
 "2312c0270c273700": 1797367539.0712357,
 "51bc02bdf06ed09b": 1797367539.0712368,
-"16212a4ce4a507ff": 1797367539.0712373
+"16212a4ce4a507ff": 1797367539.0712373,
+"454fc942768772b0": 1797368173.123932,
+"2c701d2d20246052": 1797368173.2629323,
+"efc4c10d67c5729b": 1797368173.2629354,
+"3fa1c4bf368b3d4b": 1797368177.5968573
 },
 "sent": [
 {
@@ -5980,11 +5983,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 88,
+"summaries": 89,
 "triages": 48,
 "last_triage": 1797367535.8339283,
 "debug": [
-"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל \"זה נותן פרס לחוליגנים\": המסר החריף של הפ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אשאיר את מנצ'סטר יונייטד בליגה בחינם\": המתקפה על ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצל המשבר: באיירן מינכן מעוניינת בקאי האברץ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כפור שלם הנתונים המדאיגים של שני מחזורי החורף הראש",
@@ -6013,6 +6015,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בעקבות סערת אמבפה: ריאל מדריד יצאה למ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל שחקני הפועל ר\"ג ביקרו בשניידר: \"שווה יותר",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה",
+"verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש"
 ]
 }
