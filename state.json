@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"88d1fda4dadd9715": 1796709012.8999581,
-"02b312bc8f34bf52": 1796709012.8999624,
-"e08882ee98d20940": 1796709012.9906335,
 "56ec87afed8a2bc4": 1796709624.589295,
 "cfbd1deddcece5e6": 1796709628.5692,
 "451b5bfc8c151d9d": 1796709628.569202,
@@ -5585,7 +5582,12 @@
 "c5021bb6b7061cc2": 1797313214.2112858,
 "47ae1cf064297972": 1797313236.186251,
 "a0e9ec20ddb8395a": 1797313257.2133422,
-"dc69f03890a3a6bd": 1797313278.6910634
+"dc69f03890a3a6bd": 1797313278.6910634,
+"bf4a9bec4970327d": 1797313891.711781,
+"2ef2d3386c061e52": 1797313894.4435017,
+"e5cc90cc0e04eb8d": 1797313916.4386246,
+"16bbd9a93f5aed85": 1797313937.3095381,
+"38ea40934d5ee143": 1797313958.3476007
 },
 "sent": [
 {
@@ -5869,13 +5871,10 @@
 }
 ],
 "day": "2026-12-15",
-"summaries": 35,
+"summaries": 38,
 "triages": 6,
 "last_triage": 1797313104.5130165,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Palabra de Raphinha",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, formador de equipos",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל במשטרה טוענים: התקרית החלה כשאוהדי הפועל ",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=1 dup=None partial=False | בית\"ר מאושרת: השארנו את הפועל ת\"א בלי תשובות",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | שוער האדומים דיבר בהרחבה על התבוסה באירופה והמשחק ",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | צפו. כעס בהפועל ת\"א אחרי ה-1:0: \"איבדנו חמש נק` על",
@@ -5902,6 +5901,9 @@
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | צפו בתקציר ליגת העל שחקן הפועל באר שבע עשוי להיענש",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El gol de Aitana desnuda las vergüenzas de la desi",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | 03:51 צפו עכשיו צפו בתקציר ליגת העל לא הבינו במה מ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Lo que Flick no contó de la eliminación con Messi "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Lo que Flick no contó de la eliminación con Messi ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח באנגליה: מאמן ליברפול הסתבך בפר",
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל ת\"א סוערת מאירועי טדי: \"על סף אסון, לא להלבי",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall, talismán en Wembley 92 y en París 2006"
 ]
 }
