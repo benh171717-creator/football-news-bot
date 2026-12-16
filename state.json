@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d00cdb0fa7804e49": 1796846349.9820423,
-"8a6cb80080edce24": 1796846350.197776,
 "d4fbf98397e91030": 1796846962.0644524,
 "68928c388af2f372": 1796846962.0645044,
 "5dec0b1143fb2c19": 1796846962.0645058,
@@ -5657,7 +5655,14 @@
 "165a1338e1df36f4": 1797450889.328089,
 "b7aa4967a284e100": 1797450889.32809,
 "bb1d42269d2d80d6": 1797450889.328091,
-"6280ce3a5369fe27": 1797450889.3280926
+"6280ce3a5369fe27": 1797450889.3280926,
+"88ad06d5f574ce0f": 1797451508.0264788,
+"f50d2a93d8c2990b": 1797451508.3081045,
+"e323e344958bb2eb": 1797451508.3081114,
+"c058c6cedbb4358e": 1797451514.482569,
+"9e1eafd553a381b8": 1797451514.4825716,
+"9e15583d444a1a2e": 1797451514.4825726,
+"c9c6ac46534b3f49": 1797451536.2546287
 },
 "sent": [
 {
@@ -6004,11 +6009,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 77,
-"triages": 46,
-"last_triage": 1797450249.0074856,
+"summaries": 78,
+"triages": 47,
+"last_triage": 1797451508.026229,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ווטארה כשיר לבית\"ר, בנתניה הזהירו את בעלי המנויים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברצלונה מגנה על גורן מפני ה\"שנאה\": הפוסט שהצית אש ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעללי מייסון גרינווד במארסיי נחשפים: \"אפס כבוד למו",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | המטרה המרכזית של בני סכנין: מעוניינת בחלוץ טבריה ה",
@@ -6037,6 +6041,7 @@
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי יעזוב לפני סיום חוזהו? לאמין ימאל הצי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב ברצלונה הצהיר: \"אנחנו לא צריכים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל \"קיבלתי הצעות מבית\"ר ב-80 אלף דולר יותר. ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"האגדה מקבלת משימה חדשה\": גוראן פאנדב מונה למאמן ה"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"האגדה מקבלת משימה חדשה\": גוראן פאנדב מונה למאמן ה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים פעיל קטלאני הפתיע והגן על אוריין גורן: \""
 ]
 }
