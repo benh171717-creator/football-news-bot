@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"03f9a59fdeaf2b93": 1796823153.0749102,
 "d7dc3c4193aadd95": 1796823786.6597893,
 "287a68075af3f88a": 1796824401.7293687,
 "d7bb37f9316e47ba": 1796824401.7293704,
@@ -5617,7 +5616,15 @@
 "d114d2ef2afe5b1f": 1797427009.7652955,
 "f4ab10e7233f03e7": 1797427643.4671865,
 "3a8736e6b00d1114": 1797427643.46719,
-"96adfc53bdf20cd6": 1797427643.4671907
+"96adfc53bdf20cd6": 1797427643.4671907,
+"3a5d6cb7e14bfa4b": 1797428259.2332008,
+"895aaad45e2e9712": 1797428259.4351645,
+"8f8e988dbcc51300": 1797428259.4351673,
+"27f549fda7fe6076": 1797428259.4351687,
+"f072799e6a683dc6": 1797428259.4351707,
+"7522075f935d1fb0": 1797428262.4248812,
+"4fc9e183778ce3b2": 1797428284.3847191,
+"2fdf4ee8cccc8692": 1797428306.0791967
 },
 "sent": [
 {
@@ -5955,12 +5962,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 51,
-"triages": 30,
-"last_triage": 1797427006.898105,
+"summaries": 53,
+"triages": 31,
+"last_triage": 1797428259.2327504,
 "debug": [
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | El Madrid va vaciando la enfermería",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City: la déclaration d'amour et le rapp",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | בתקשורת המקומית התלהבו מיכולת מפתיעה של הישראלי: \"",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל מדריד תחת חשד: קיבלה סיוע בלתי חוקי מהמדינה ב",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי מעבר מפתיע על הפרק: שחקן הפועל באר ש",
@@ -5988,6 +5993,8 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ווטארה כשיר לבית\"ר, בנתניה הזהירו את בעלי המנויים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברצלונה מגנה על גורן מפני ה\"שנאה\": הפוסט שהצית אש ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעללי מייסון גרינווד במארסיי נחשפים: \"אפס כבוד למו",
-"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | המטרה המרכזית של בני סכנין: מעוניינת בחלוץ טבריה ה"
+"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | המטרה המרכזית של בני סכנין: מעוניינת בחלוץ טבריה ה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זלאטן איברהימוביץ' חשף את הקעקוע הענק על ישבנו והו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מאמן הכוכב האדום הטיל וטו: אבו פאני לא יעזוב בינוא"
 ]
 }
