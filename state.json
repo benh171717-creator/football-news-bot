@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"89a498be29b67fe5": 1796820047.9763892,
-"832e1ff418b74bd3": 1796820048.138495,
-"99f94d6c3fdc5986": 1796820048.1384995,
-"641980d485b4c429": 1796820048.1385005,
-"428833cbeb3f1d9f": 1796820048.1385014,
-"eb13458a5e3c4ec2": 1796820048.1385024,
-"6f3f06ce1ec99094": 1796820048.1385026,
-"fd3194e08590968d": 1796820048.1385043,
-"f6f86b918f314d65": 1796820048.1385045,
 "2e1d6cd879681f5e": 1796820660.8838866,
 "9631d2fe3f5e15fe": 1796820660.8838909,
 "495b0f9270ac495b": 1796820660.8838925,
@@ -5626,7 +5617,12 @@
 "0c04be7b6cb4bd3f": 1797424458.5591335,
 "da638c9ed2399373": 1797424458.5591354,
 "94750376832167c5": 1797424458.5591362,
-"0ca7516432d4332f": 1797424458.5591388
+"0ca7516432d4332f": 1797424458.5591388,
+"c953f81e3d17539f": 1797425092.9801633,
+"d191f2ca085352ba": 1797425092.9801812,
+"77d4b854c5c8533f": 1797425093.168514,
+"b1c60b544cd9a256": 1797425093.1685197,
+"2689ba19e10fe147": 1797425097.2123218
 },
 "sent": [
 {
@@ -5955,11 +5951,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 49,
+"summaries": 50,
 "triages": 28,
 "last_triage": 1797424455.2407825,
 "debug": [
-"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מכוכב לדמות שולית: בושנאק בדרך החוצה מסכנין",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית אחרי הופעת הבכורה שלו במדי ",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | El Madrid va vaciando la enfermería",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City: la déclaration d'amour et le rapp",
@@ -5988,6 +5983,7 @@
 "verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | עירוני טבריה זקוקה ל-10 מיליון שקל וחוששת מנטישת ש",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים בדרך לרכוש כוכב מיליון ש\"ח: \"חריג לכ",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ווטארה כשיר לבית\"ר, בנתניה הזהירו את בעלי המנויים ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברצלונה מגנה על גורן מפני ה\"שנאה\": הפוסט שהצית אש "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברצלונה מגנה על גורן מפני ה\"שנאה\": הפוסט שהצית אש ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעללי מייסון גרינווד במארסיי נחשפים: \"אפס כבוד למו"
 ]
 }
