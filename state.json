@@ -1,18 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b768ac80e90c7ca7": 1796854498.3909364,
-"97bc8845c3ffc4d3": 1796854498.6073713,
-"b26b1a7e0aeb1c22": 1796854498.6073742,
-"78f54d7d69983cd1": 1796854498.607375,
-"4d60d42f55adc883": 1796854498.6073756,
-"5de0131f684c3d40": 1796854498.607376,
-"c2901aa8e4dee834": 1796854498.6073763,
-"fe50ca5d79efb55e": 1796854498.6073763,
-"ff5ce683770d71ca": 1796854498.6073782,
-"10f4b4d90d5b55c4": 1796854498.6073797,
-"ce1cd385263dabfd": 1796854505.6830995,
-"3ed5b7d71d91ce1d": 1796854505.6831036,
 "be8c07e6597d6f28": 1796855131.8925626,
 "56eb3399f94e38ca": 1796855132.1053178,
 "d759a9a87b553c72": 1796855132.1053216,
@@ -5670,7 +5658,13 @@
 "6c5a20d0282c9812": 1797459239.6044757,
 "9aa81e7be5d829a5": 1797459239.6044793,
 "50ed1059be12e32f": 1797459239.60448,
-"533c24c0d4fa6af1": 1797459243.6431143
+"533c24c0d4fa6af1": 1797459243.6431143,
+"e92fe5ea2efa9ba3": 1797459871.5326464,
+"787fc33bca7b94e9": 1797459871.5327013,
+"da613bfdc5335abf": 1797459871.5329103,
+"5b9f4fe720cc3db6": 1797459871.7122676,
+"e8953065c9df2245": 1797459871.7122707,
+"31a907c8b2ff1e66": 1797459876.1295264
 },
 "sent": [
 {
@@ -6044,11 +6038,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 86,
+"summaries": 87,
 "triages": 53,
 "last_triage": 1797459239.4244583,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי אמו של שחקן שלחה הודעה קשה לאופיר חי",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ליגת העל \"הייתי חלוץ אדיר. אמרו לי שאסור ללכת להפו",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל עולמי חתם לשלוש שנים, שיחק רק פעם אחת: העונ",
@@ -6077,6 +6070,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני גילה: \"אני אומר מידיעה, מכבי תל ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלו"
 ]
 }
