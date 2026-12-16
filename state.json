@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7cabab72c5b66ba1": 1796807530.4904678,
-"ddae70cfdc719ddd": 1796807530.490475,
-"92c5d9cf9c3a8932": 1796807530.7295265,
-"efe203b60640deab": 1796807530.7295294,
-"50e0a7ed1579d36d": 1796807530.7295299,
-"c43e56a4d35aa0dc": 1796807530.7295332,
-"d460558040cbf076": 1796808140.885392,
-"b2576bf7219cd030": 1796808141.1230965,
-"b7eebe6e35e0f54c": 1796808141.1231005,
-"3a7160d25af1166f": 1796808147.9711869,
-"e89a59580b241910": 1796808147.971191,
 "ec9c1a81d32777a4": 1796808776.115033,
 "4cb2ffd67b3086c8": 1796808776.115071,
 "21a7705d2d4e5c40": 1796808776.115187,
@@ -5697,7 +5686,9 @@
 "cba0f0c357add1cb": 1797411660.971359,
 "61f305afd927f4fb": 1797411683.0401862,
 "4ecf5832b308bf81": 1797412314.4151483,
-"558f43f04e61914f": 1797412314.5126662
+"558f43f04e61914f": 1797412314.5126662,
+"8d017e03c014de2b": 1797412925.4883907,
+"18afa090e5e67bf7": 1797412947.0191004
 },
 "sent": [
 {
@@ -5999,11 +5990,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 37,
-"triages": 18,
-"last_triage": 1797411638.0662007,
+"summaries": 38,
+"triages": 19,
+"last_triage": 1797412924.0317616,
 "debug": [
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | צפו בתקציר בספרד הצהירו: אוריין גורן יכול לשבור את",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים אוריין גורן לאחר הבכורה: \"מדה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"תודה על קבלת הפנים החמה\": העקיצה של אדיימי",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | \"קאנסלו אמר לי שהוא מצטער, אצטרך לדבר איתו\"",
@@ -6032,6 +6022,7 @@
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל בית\"ר ירושלים בדרך לעסקה היקרה בתולדותיה?",
 "verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל תאבד שחקנים? החשש הגדול בעירוני טבריה לקר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית בספרד הצהירו: אוריין גורן י",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ"
 ]
 }
