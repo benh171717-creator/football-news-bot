@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b3066812a28ea237": 1796847602.0942748,
-"bc0ce6084a3692b5": 1796847602.3115191,
-"eb121c993d960eae": 1796847602.5577772,
 "b7537886892ad9f5": 1796848219.883824,
 "0491802f4093b1ad": 1796848220.0999446,
 "d17da39e2cb8109a": 1796848220.0999486,
@@ -5660,7 +5657,15 @@
 "e9b3120d18c65b15": 1797452166.1876655,
 "8164ec4ea892189f": 1797452166.4611633,
 "df0a9b22887b7ea0": 1797452166.4611704,
-"0b31e72481963136": 1797452173.1380131
+"0b31e72481963136": 1797452173.1380131,
+"36b243afc384b3e7": 1797452810.3093433,
+"9ead2418c6c732e2": 1797452810.3093467,
+"4d9fd249ac913d06": 1797452810.3093488,
+"9d5e300e9e423f74": 1797452810.309353,
+"a0ee4540d98e2c0b": 1797452810.3093545,
+"e3a4b1af7786b759": 1797452816.0808203,
+"5127ad3bc31811ea": 1797452816.080825,
+"bc31aaa5591c12e4": 1797452837.4613059
 },
 "sent": [
 {
@@ -6007,11 +6012,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 79,
-"triages": 47,
-"last_triage": 1797451508.026229,
+"summaries": 80,
+"triages": 48,
+"last_triage": 1797452810.0223827,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעללי מייסון גרינווד במארסיי נחשפים: \"אפס כבוד למו",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | המטרה המרכזית של בני סכנין: מעוניינת בחלוץ טבריה ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זלאטן איברהימוביץ' חשף את הקעקוע הענק על ישבנו והו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מאמן הכוכב האדום הטיל וטו: אבו פאני לא יעזוב בינוא",
@@ -6040,6 +6044,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל \"קיבלתי הצעות מבית\"ר ב-80 אלף דולר יותר. ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"האגדה מקבלת משימה חדשה\": גוראן פאנדב מונה למאמן ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים פעיל קטלאני הפתיע והגן על אוריין גורן: \"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעבר ענק על הפרק? אוסקר גלוך סומן כ\"התאמה מושלמת\" "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעבר ענק על הפרק? אוסקר גלוך סומן כ\"התאמה מושלמת\" ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים למה אוסקר גלוך כבר לא משחק בקישור? ההסבר"
 ]
 }
