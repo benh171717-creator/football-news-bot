@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6f72c8773027351e": 1796821905.5805142,
-"693b4075f75a754d": 1796821905.7390985,
-"119ddf249029bea7": 1796821905.7391012,
-"52c2f56e1d4bf68a": 1796821913.1723032,
-"a5fb203ac0ce696d": 1796821913.1723077,
-"1c5c7228c00a6069": 1796821913.1723087,
-"44b5f39e0b5ac8a7": 1796821913.1723099,
-"0c76ba8c0c10d945": 1796821913.1723118,
-"6bf41108a07be45a": 1796821913.172314,
 "5170ebf0a454ec9d": 1796822543.3531237,
 "2eef478625166b81": 1796822543.3531277,
 "03f9a59fdeaf2b93": 1796823153.0749102,
@@ -5622,7 +5613,10 @@
 "504cef751ef8c3db": 1797426366.8131247,
 "a30cd7e115c48279": 1797426367.0011117,
 "3fb80cb80fd1c310": 1797426367.0011175,
-"41b1c0f1e32ebef2": 1797426371.3696673
+"41b1c0f1e32ebef2": 1797426371.3696673,
+"0d0ec002366a93d9": 1797427007.091486,
+"47ad8e069ec1030e": 1797427009.7652934,
+"d114d2ef2afe5b1f": 1797427009.7652955
 },
 "sent": [
 {
@@ -5961,8 +5955,8 @@
 ],
 "day": "2026-12-16",
 "summaries": 51,
-"triages": 29,
-"last_triage": 1797425730.2489069,
+"triages": 30,
+"last_triage": 1797427006.898105,
 "debug": [
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | El Madrid va vaciando la enfermería",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City: la déclaration d'amour et le rapp",
