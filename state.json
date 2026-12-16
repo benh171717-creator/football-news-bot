@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5ec4c2036d4b7821": 1796829390.4925756,
-"1e8185ef5d5a2c15": 1796829390.49258,
-"0a0e9a8a7ce36af8": 1796829390.4925814,
-"e4b72d742a65bdf5": 1796829390.4925828,
-"28b80660d3103980": 1796829390.492584,
-"4198b76796951698": 1796829390.4925845,
-"b0939b861518b7cd": 1796829390.4925861,
 "110475c96fd2695a": 1796830023.3110678,
 "ab219f95ad68403f": 1796830023.3110735,
 "00676480c93f2d2a": 1796830634.4062996,
@@ -5647,7 +5640,11 @@
 "9658341cb0d3f79a": 1797434067.1548834,
 "e1dbb8606b4e1684": 1797434067.1548858,
 "a2e06cd86bb7103b": 1797434067.1548867,
-"1378af0cf4264c28": 1797434072.8427312
+"1378af0cf4264c28": 1797434072.8427312,
+"4889528fdb9c1a20": 1797434706.3434305,
+"6a9b5772718930f1": 1797434706.3434348,
+"7ac001bbaddcc9e5": 1797434710.925164,
+"e7dde9e26986f345": 1797434732.8354769
 },
 "sent": [
 {
@@ -5985,11 +5982,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 59,
-"triages": 35,
-"last_triage": 1797433406.5637162,
+"summaries": 60,
+"triages": 36,
+"last_triage": 1797434706.3430474,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Is Liverpool v Bournemouth on TV? Channel, kick-of",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אוריין גורן? אנחנו לא מבינים איזה אוצר יש לנו!\" ה",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | “Gabriel Jesus lleva nueve goles, ¿te gustaría dar",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בדרך לריאל מדריד? דיווח: באיירן מינכן",
@@ -6018,6 +6014,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה בליברפול: המועדון פרסם אזהרה חרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי אמו של שחקן שלחה הודעה קשה לאופיר חי",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ליגת העל \"הייתי חלוץ אדיר. אמרו לי שאסור ללכת להפו",
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש"
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל עולמי חתם לשלוש שנים, שיחק רק פעם אחת: העונ"
 ]
 }
