@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9d9a5f3a2fa27f83": 1796782327.7152195,
-"0a6fc8f8621344ca": 1796782941.9419963,
-"85a5ad4f76d0bc07": 1796782966.9471047,
 "ced65bff6b08059b": 1796783600.4796135,
 "3c0ddf27519e7cd1": 1796783600.4797175,
 "0cb12e01ebc390b3": 1796783600.4798138,
@@ -5705,7 +5702,16 @@
 "e07cb3b20adf3986": 1797387058.9906783,
 "ac43998a859b1778": 1797387079.2342331,
 "90ba4e91f9a8bbe1": 1797387100.442077,
-"e5dea12cd626abab": 1797387125.9568238
+"e5dea12cd626abab": 1797387125.9568238,
+"5185d8f5fac89f5e": 1797387733.7985685,
+"de72552ed4d70057": 1797387736.3949676,
+"944aca219c73b458": 1797387756.5936692,
+"38329152cf7da350": 1797387776.9261522,
+"d9332e8c225fed4d": 1797387797.1982129,
+"edb564eca3698d92": 1797387817.3659136,
+"c11e3e8f76eb1105": 1797387837.6507347,
+"27a76fded6cafeec": 1797387858.8830185,
+"5304672d8420479d": 1797387879.2778952
 },
 "sent": [
 {
@@ -6070,11 +6076,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 4,
+"summaries": 5,
 "triages": 5,
 "last_triage": 1797385448.3865952,
 "debug": [
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רביעי, ספורט4 ליגה ספרדית יעזוב את אתלטיקו מדריד? ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח בספרד: אחד החלוצים הלוהטים באיר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי מצאה את הפיתרון לפציעות בהתקפה? החלוץ",
@@ -6103,6 +6108,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | אחרי הבכורה של גורן, הנשיא החמיא לאקדמיה: \"יש שם ש",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | היהלום של ברצלונה התרגש לאחר הבכורה: \"מאושר מאוד. ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר הצעיר ערך את הבכורה הרשמית בבארסה וזכה למחמאו"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר הצעיר ערך את הבכורה הרשמית בבארסה וזכה למחמאו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בכורה לאוריין גורן, 0:3 לברצלונה בדרך לשמינית הגמר"
 ]
 }
