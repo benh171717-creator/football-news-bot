@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"24fac301aeb11b60": 1796853250.440886,
-"ace1ff5fbc2bd8cf": 1796853250.44089,
-"c266c01755546a62": 1796853250.4408925,
-"3e48d028cec77b68": 1796853250.440893,
-"3263523b2727f85b": 1796853250.4408934,
-"faa0bb1186ea6881": 1796853257.8857348,
 "7dfc3fa7f058ab3f": 1796853883.865221,
 "ec5e084207538cca": 1796853883.8652246,
 "35623c210bd7baf5": 1796853883.8652263,
@@ -5674,7 +5668,13 @@
 "a7eb2b8d03ff2210": 1797457929.7730033,
 "feba370c3f328929": 1797457929.7731547,
 "ec13fdd5761eecc0": 1797457933.7585497,
-"02b2a9d73ef14cec": 1797457955.4746537
+"02b2a9d73ef14cec": 1797457955.4746537,
+"538be81bce346f7c": 1797458583.4268703,
+"b34cd56f1da5844a": 1797458583.4273012,
+"3ecdac572edd49a5": 1797458583.6056724,
+"6d3b3e41aaa86d29": 1797458583.890438,
+"a1856984f43960dd": 1797458588.3850954,
+"9fe033525344a62e": 1797458611.0027268
 },
 "sent": [
 {
@@ -6048,12 +6048,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 84,
+"summaries": 86,
 "triages": 52,
 "last_triage": 1797457929.772739,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי המרד נגד מנצ'סטר סיטי: הצעד החריג שדו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה בליברפול: המועדון פרסם אזהרה חרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי אמו של שחקן שלחה הודעה קשה לאופיר חי",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ליגת העל \"הייתי חלוץ אדיר. אמרו לי שאסור ללכת להפו",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש",
@@ -6081,6 +6079,8 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אלמוג כהן לא קיבל קרדיט? אקס בית\"ר הפתיע:",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | סתיו למקין חשף: ניסיתי להביא את שחקן הפועל באר שבע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני גילה: \"אני אומר מידיעה, מכבי תל ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר"
 ]
 }
