@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8f8a8387c9de3dd4": 1796804399.104129,
-"b3b43baf139c671c": 1796804399.1043,
-"380cee5f0ce5c313": 1796804399.3465257,
-"7511804ca17ebcf5": 1796804399.3465328,
-"e0c2a84027ef7add": 1796804404.876942,
-"dffa7c25ee10ca56": 1796804404.8769488,
-"54c3a2129741d975": 1796804404.8769495,
 "8d352f42010ac70c": 1796805032.6390514,
 "7bd7fa865fc4953b": 1796805032.6391482,
 "886286722addf5a7": 1796805032.6392093,
@@ -5706,7 +5699,12 @@
 "7d242fd41d037757": 1797409133.6527424,
 "2d194c9bef791179": 1797409133.6527448,
 "917267f9b9ae6b29": 1797409133.6527455,
-"fa293594b562d985": 1797409133.652746
+"fa293594b562d985": 1797409133.652746,
+"34be09defc7bd258": 1797409765.423929,
+"03a4640eb1181db4": 1797409765.4239318,
+"439fc7e9a15b4f98": 1797409765.4239335,
+"85dc9b1c50ca33ad": 1797409765.423934,
+"9bbb208de5f7bee9": 1797409767.949427
 },
 "sent": [
 {
@@ -6017,11 +6015,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 34,
+"summaries": 35,
 "triages": 16,
 "last_triage": 1797409132.0279994,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בכורה לאוריין גורן, 0:3 לברצלונה בדרך לשמינית הגמר",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Daños colaterales",
 "verdict: relevant=False sport=basketball team=None tier=3 dup=None partial=False | Xavier Bosch: me ha gustado y no me ha gustado",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | צפו בתקציר בספרד הצהירו: אוריין גורן יכול לשבור את",
@@ -6050,6 +6047,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אוריין גורן? אנחנו לא מבינים איזה אוצר יש לנו!\" ה",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | “Gabriel Jesus lleva nueve goles, ¿te gustaría dar",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בדרך לריאל מדריד? דיווח: באיירן מינכן",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל בית\"ר ירושלים בדרך לעסקה היקרה בתולדותיה?"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל בית\"ר ירושלים בדרך לעסקה היקרה בתולדותיה?",
+"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל תאבד שחקנים? החשש הגדול בעירוני טבריה לקר"
 ]
 }
