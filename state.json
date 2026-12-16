@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"76713cbad6c4be3c": 1796837566.6928923,
-"6c5b7e6af101662d": 1796837566.894618,
-"67bc526d23d39b5d": 1796837566.8946235,
-"9af124c4726dcfbf": 1796837566.8946254,
-"68ff4625ce00ba76": 1796837567.294939,
 "ca7e2d72106b9a62": 1796838178.9221432,
 "eb2d33660dfd6b54": 1796838179.2841215,
 "06df345b4d9038e7": 1796838184.4638467,
@@ -5632,7 +5627,24 @@
 "bf8b52abe10386fd": 1797441857.4287353,
 "5e280e362268c175": 1797441857.4287682,
 "710b4b1e6cae1e20": 1797441857.6974187,
-"d550543ac932fb2d": 1797441857.6974235
+"d550543ac932fb2d": 1797441857.6974235,
+"d0c14c181442618d": 1797442475.3349915,
+"b21d6360e33a872b": 1797442475.334994,
+"80ad970351087bb2": 1797442475.6138735,
+"a245dc746c4c487c": 1797442475.6138766,
+"0666d532a8a38eab": 1797442475.6138773,
+"ed851724fd935cdc": 1797442475.613878,
+"834a903d18c9fe99": 1797442475.613879,
+"3629af726cf10a0c": 1797442475.6138802,
+"696b8abc9672097d": 1797442475.6138804,
+"035fd652fc54732b": 1797442475.613882,
+"3c7905a512caf903": 1797442475.6138837,
+"121cbd3f06db6317": 1797442475.6138856,
+"1adfb8df6c223e1c": 1797442481.2795622,
+"d2b6b1d91288b970": 1797442481.2795663,
+"621cffdca97dc979": 1797442481.279569,
+"e819557f5b804685": 1797442481.2795696,
+"802f6652d9ccfa99": 1797442503.0626063
 },
 "sent": [
 {
@@ -5961,11 +5973,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 68,
-"triages": 40,
-"last_triage": 1797441197.9583864,
+"summaries": 69,
+"triages": 41,
+"last_triage": 1797442475.3347397,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל שחקן ערבי לבית\"ר ירושלים? \"אני מביא אותו ",
@@ -5994,6 +6005,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל \"חשבתי ברצינות שאלמוג כהן הובהל לבית חולי"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל \"חשבתי ברצינות שאלמוג כהן הובהל לבית חולי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות רעות למוריניו: שחקן ריאל מדריד"
 ]
 }
