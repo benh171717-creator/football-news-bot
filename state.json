@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5be8594cd3e8d660": 1796812536.5432217,
-"6d3dffe8fa8376d4": 1796812536.5432563,
-"62d47bf195e811bd": 1796812536.5432577,
-"951e722223892645": 1796812536.5433536,
-"42441b04fba862ca": 1796812536.5433943,
-"d87e1b53f460c3ce": 1796812536.5434515,
-"75cbc86d9432d3d8": 1796812536.6983798,
 "69cdb7f92e26b6a3": 1796813148.5697155,
 "3ccc9056bc67024c": 1796813148.5697553,
 "43a7353876f35b83": 1796813148.5697958,
@@ -5669,7 +5662,11 @@
 "b6d4a99b12b5591f": 1797416771.936213,
 "62a2d2c6ccf0eaa4": 1797416771.9362156,
 "7d7b8c6b27d15ca4": 1797416771.9362166,
-"b0b1f4c17ba93253": 1797416771.9362175
+"b0b1f4c17ba93253": 1797416771.9362175,
+"e23d763a07673c6a": 1797417405.4545805,
+"87dbe6fb039ad874": 1797417405.6000555,
+"21311c5885113c3a": 1797417409.051496,
+"a6bdd3d3a85727cb": 1797417431.2833781
 },
 "sent": [
 {
@@ -5980,12 +5977,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 41,
+"summaries": 43,
 "triages": 22,
 "last_triage": 1797416770.0915213,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו באירוע אחרי הופעת הענק: קאנסלו יורחק משני משחק",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Actitud y mayor calidad",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | PSG - Sundowns : sur quelle chaîne TV et à quelle ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"קשר עם כישרון מטורף\": בספרד מפרגנים לאוריין גורן ",
@@ -6013,6 +6008,8 @@
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו"
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו",
+"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל שחקן ערבי לבית\"ר ירושלים? \"אני מביא אותו ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | בית\"ר ירושלים לא תסכים להסדר שיכלול הפחתת נקודה הד"
 ]
 }
