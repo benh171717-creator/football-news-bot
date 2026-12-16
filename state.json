@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"95ad01151bd398e7": 1796826892.4573214,
-"7ec90dbbc2877c64": 1796826898.4890573,
-"518156ade1c725c5": 1796826898.4890602,
-"68176c96e68c0649": 1796826898.4890609,
 "0c11c26c48095c79": 1796827527.0555198,
 "d55fcc54be663e85": 1796827527.055524,
 "454144ca163ffc1e": 1796828142.7486484,
@@ -5642,7 +5638,11 @@
 "2995bb80b9d7f997": 1797431492.4756925,
 "c5f4e31b52a70b58": 1797431492.475697,
 "00129293172685ae": 1797431492.4756978,
-"4df938f0209d2d94": 1797431497.369507
+"4df938f0209d2d94": 1797431497.369507,
+"c4637cd14fc313c9": 1797432128.512288,
+"fd0395851592a73a": 1797432128.5122933,
+"83c4af036bfc2a07": 1797432128.5122952,
+"7f018f6c66b556cf": 1797432154.3425114
 },
 "sent": [
 {
@@ -5971,11 +5971,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 56,
-"triages": 33,
-"last_triage": 1797430833.1957972,
+"summaries": 57,
+"triages": 34,
+"last_triage": 1797432128.2808406,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Barça: Joao Cancelo exclu pour avoir mimé des lune",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | התפתחות משמעותית לגבי עתידו של עומר אצילי: \"הוא סי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Is Liverpool v Bournemouth on TV? Channel, kick-of",
@@ -6004,6 +6003,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מאמן הכוכב האדום הטיל וטו: אבו פאני לא יעזוב בינוא",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי צ'ק פתוח ויורש מפתיע לד",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי המרד נגד מנצ'סטר סיטי: הצעד החריג שדו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה בליברפול: המועדון פרסם אזהרה חרי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה בליברפול: המועדון פרסם אזהרה חרי",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי אמו של שחקן שלחה הודעה קשה לאופיר חי"
 ]
 }
