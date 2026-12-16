@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9ba121e7deb01ccd": 1796835669.3913274,
-"120a920952921510": 1796835669.3913326,
-"5a72efc3ec8cb602": 1796835669.3913357,
-"fe4efeae43086cc6": 1796835677.3369586,
-"7b65996771e00836": 1796835677.336961,
-"7cca4d0838cc9447": 1796835677.3369672,
-"1297f2969d63d8be": 1796835677.3369684,
 "d4fdb4508e3af562": 1796836313.0431979,
 "07252629f19e2f85": 1796836313.0432034,
 "c1723d3e1db437ee": 1796836313.0432062,
@@ -5639,7 +5632,11 @@
 "4bda1604175d49a9": 1797439881.5070148,
 "2e8f4b43019f3d8d": 1797439881.5070152,
 "2079c338f3d14935": 1797439903.4103765,
-"ae7c07c269acf070": 1797439925.586738
+"ae7c07c269acf070": 1797439925.586738,
+"d8f17bc1c4bc5997": 1797440558.155368,
+"f959403796a7d9f3": 1797440558.4188554,
+"38ea9eb4bd629b41": 1797440558.4188578,
+"a34dbabc25cf26ff": 1797440564.396073
 },
 "sent": [
 {
@@ -5968,11 +5965,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 66,
+"summaries": 67,
 "triages": 39,
 "last_triage": 1797439876.070823,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש",
@@ -6001,6 +5997,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בית\"ר ירושלים אירחה את ילדי מרכז החירום שוסטרמן עו",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים אירחה את ילדי מרכז החי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ"
 ]
 }
