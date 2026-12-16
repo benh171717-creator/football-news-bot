@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"efc4c748bae66381": 1796780346.4660745,
-"dc2cc749b8d67f26": 1796780371.92962,
-"ab0340cc26359831": 1796780392.7875066,
 "95911b4871e08796": 1796781026.4739826,
 "afe8b9ea44b60bf8": 1796781026.4740405,
 "39b76638b51f4abc": 1796781030.1347349,
@@ -5688,7 +5685,15 @@
 "1d2fbeddfdacfa5a": 1797384780.1973658,
 "d0e651c8f3db647b": 1797384800.4340997,
 "60e9545488039373": 1797384820.769799,
-"e4d51dfe1475be7f": 1797384841.1598783
+"e4d51dfe1475be7f": 1797384841.1598783,
+"0a1a73556d312586": 1797385471.8624113,
+"4042f9b75e6a2f46": 1797385492.0722344,
+"10056f60b2d8d46f": 1797385512.3986988,
+"23ba038a352f7112": 1797385532.6906953,
+"7d250a07c1f43e27": 1797385552.91992,
+"0b03e3c437df5a4b": 1797385573.1384258,
+"a46bdb4002daacb9": 1797385593.2981932,
+"ffd7e8f3761193de": 1797385614.7987626
 },
 "sent": [
 {
@@ -6044,11 +6049,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 1,
-"triages": 4,
-"last_triage": 1797383920.1298473,
+"summaries": 2,
+"triages": 5,
+"last_triage": 1797385448.3865952,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | בהפועל ירושלים מזהירים: למרות המאזן, המשחק נגד בור",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל \"אם ההגנה של מכבי ת\"א הייתה במכבי חיפה הי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי 60 מיליון יורו על הפרק: מנצ'סטר יוניי",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס",
@@ -6077,6 +6081,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG, Kurzawa : « j’ai joué derrière Ney à son prim",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | טבריה הודיעה: \"לא נעבור תהליך פירוק\". אלה הצעדים ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האוטובוס של שחקני ברצלונה הותקף בסראגוסה, חלונות נ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | אחרי הבכורה של גורן, הנשיא החמיא לאקדמיה: \"יש שם ש"
 ]
 }
