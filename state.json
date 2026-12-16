@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d8757ba9987496b9": 1796800653.935617,
-"0510f7c347c763a1": 1796800653.9357445,
-"974940f66e55f374": 1796800654.1679566,
-"1b9400141a94b507": 1796800654.1679611,
-"a9cb3c341f499805": 1796800654.1679623,
-"586e2cdbdbf92b20": 1796800658.68106,
 "557ad19e111cbc7a": 1796801290.6432333,
 "9288bc2128ae6a75": 1796801290.6432626,
 "954ebccb3f00ad19": 1796801900.675529,
@@ -5704,7 +5698,9 @@
 "e6980c14409d8a04": 1797405281.0928404,
 "dac0d5506a38a792": 1797405281.0928442,
 "b8296762c36715a7": 1797405281.0928466,
-"aea7ec344e8860d4": 1797405302.648964
+"aea7ec344e8860d4": 1797405302.648964,
+"3db8ca76896c5526": 1797405933.164533,
+"cf0015602de10a34": 1797405934.8579984
 },
 "sent": [
 {
@@ -6042,11 +6038,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 29,
+"summaries": 30,
 "triages": 13,
 "last_triage": 1797405280.0125802,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האוטובוס של שחקני ברצלונה הותקף בסראגוסה, חלונות נ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | אחרי הבכורה של גורן, הנשיא החמיא לאקדמיה: \"יש שם ש",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | היהלום של ברצלונה התרגש לאחר הבכורה: \"מאושר מאוד. ",
@@ -6075,6 +6070,7 @@
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי מעבר מפתיע על הפרק: שחקן הפועל באר ש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Barça: Joao Cancelo exclu pour avoir mimé des lune",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | התפתחות משמעותית לגבי עתידו של עומר אצילי: \"הוא סי"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | התפתחות משמעותית לגבי עתידו של עומר אצילי: \"הוא סי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Is Liverpool v Bournemouth on TV? Channel, kick-of"
 ]
 }
