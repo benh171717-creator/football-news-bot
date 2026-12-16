@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"32f96d17f609c55b": 1796825648.876617,
-"7c49201ca86432e9": 1796825649.0422528,
-"cdbb4140f8b1e502": 1796825649.0422568,
-"faa5d2ea63892c3a": 1796825654.788658,
 "e6f5f0da64462dc5": 1796826282.562381,
 "a585e0e6e3e6a2fe": 1796826282.736269,
 "3a78697c408935ed": 1796826282.7362726,
@@ -5639,7 +5635,14 @@
 "b893f565252d9dac": 1797430217.6149406,
 "0e6dce6be1d257f3": 1797430217.6149423,
 "aa5854f391f81401": 1797430217.6149433,
-"d829dd42a7c17e98": 1797430217.6149445
+"d829dd42a7c17e98": 1797430217.6149445,
+"b061ea959bebb1b6": 1797430833.4210343,
+"3becf1d6c5de11ee": 1797430833.4210417,
+"34705a8b9ff95f39": 1797430836.8349223,
+"47373bd1936cbeda": 1797430836.834924,
+"ea50140daae6f4db": 1797430836.8349247,
+"2bcc6f02d1d76920": 1797430836.834926,
+"f5f0683588a413c0": 1797430858.5248525
 },
 "sent": [
 {
@@ -5968,11 +5971,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 54,
-"triages": 32,
-"last_triage": 1797429556.8820405,
+"summaries": 55,
+"triages": 33,
+"last_triage": 1797430833.1957972,
 "debug": [
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל מדריד תחת חשד: קיבלה סיוע בלתי חוקי מהמדינה ב",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי מעבר מפתיע על הפרק: שחקן הפועל באר ש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Barça: Joao Cancelo exclu pour avoir mimé des lune",
@@ -6001,6 +6003,7 @@
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | המטרה המרכזית של בני סכנין: מעוניינת בחלוץ טבריה ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זלאטן איברהימוביץ' חשף את הקעקוע הענק על ישבנו והו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מאמן הכוכב האדום הטיל וטו: אבו פאני לא יעזוב בינוא",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי צ'ק פתוח ויורש מפתיע לד"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי צ'ק פתוח ויורש מפתיע לד",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי המרד נגד מנצ'סטר סיטי: הצעד החריג שדו"
 ]
 }
