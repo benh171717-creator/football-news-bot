@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5505f7443b0697a8": 1796810024.3630462,
-"e1228abc8b2b9d9c": 1796810024.3630478,
-"e868b1113600e747": 1796810024.3630493,
-"2ee43e518e339e3b": 1796810024.3630507,
-"5db4418cc20ac578": 1796810024.3631337,
-"218badab9a9fb874": 1796810024.3631747,
 "62eca6628f3f6f8c": 1796810651.1597908,
 "986342f151b7c9ff": 1796810651.1598027,
 "90da7347c5037dda": 1796810651.1598043,
@@ -5686,7 +5680,8 @@
 "a07b699995869bb1": 1797414210.3812044,
 "bc462561560da0a4": 1797414211.6916525,
 "6daa2f7ada45853f": 1797414211.691655,
-"78c7709bb957cd2a": 1797414211.6916559
+"78c7709bb957cd2a": 1797414211.6916559,
+"649516115ed3a459": 1797414846.7099316
 },
 "sent": [
 {
@@ -5988,11 +5983,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 39,
+"summaries": 40,
 "triages": 20,
 "last_triage": 1797414210.3809004,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"תודה על קבלת הפנים החמה\": העקיצה של אדיימי",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | \"קאנסלו אמר לי שהוא מצטער, אצטרך לדבר איתו\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו באירוע אחרי הופעת הענק: קאנסלו יורחק משני משחק",
@@ -6021,6 +6015,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית בספרד הצהירו: אוריין גורן י",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו "
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו ",
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש"
 ]
 }
