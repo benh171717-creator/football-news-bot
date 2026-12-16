@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"557ad19e111cbc7a": 1796801290.6432333,
-"9288bc2128ae6a75": 1796801290.6432626,
 "954ebccb3f00ad19": 1796801900.675529,
 "7f2f3e38ba289112": 1796801900.9213204,
 "1239f0ddcf1482e3": 1796801900.9213238,
@@ -5700,18 +5698,12 @@
 "b8296762c36715a7": 1797405281.0928466,
 "aea7ec344e8860d4": 1797405302.648964,
 "3db8ca76896c5526": 1797405933.164533,
-"cf0015602de10a34": 1797405934.8579984
+"cf0015602de10a34": 1797405934.8579984,
+"0e3b097d0ca79bf1": 1797406566.6202807,
+"a76cc0b0c986745a": 1797406587.5434055,
+"b80a9e1c8812ff46": 1797406608.4469695
 },
 "sent": [
-{
-"ts": 1797233450.450139,
-"title": "הפועל תל אביב מתכוננים לניצחון בטדי",
-"orig": "בהפועל יודעים: בשביל אליפות חייבים לנצח בטדי",
-"team": "hapoel_tel_aviv",
-"url": "https://www.one.co.il/Article/541642.html",
-"summary": "הפועל תל אביב מתכוננים למשחק הקרוב מול בית\"ר ירושלים בטדי, במטרה לחזור עם שלוש נקודות ולצמצם את הפער מול מכבי תל אביב. המאמנים מבינים שהמשחק הוא משימה קשה, אך הם מאמינים שהניצחון יאפשר להם להמשיך במאבק האליפות. ליידנר לא יהיה זמין עקב פציעה, בעוד טוריאל ואלקוקין צפויים להוביל את ההתקפה. המאמנים מציינים כי אם יפתחו חזק ויקבלו יתרון מוקדם, הדרך תהיה נוחה יותר. הפועל מתמקדים ביכולת הטדי והחשיבות של ניצחון זה למצב המורל. המטרה ברורה – לנצח בטדי ולשפר את המצב במאבק הצמרת.\n",
-"message": "🟡 בינוני · ⚽ חדשות · הפועל תל אביב · 🗞 דיווח\n\n<b>הפועל תל אביב מתכוננים לניצחון בטדי</b>\n\nהפועל תל אביב מתכוננים למשחק הקרוב מול בית&quot;ר ירושלים בטדי, במטרה לחזור עם שלוש נקודות ולצמצם את הפער מול מכבי תל אביב. המאמנים מבינים שהמשחק הוא משימה קשה, אך הם מאמינים שהניצחון יאפשר להם להמשיך במאבק האליפות. ליידנר לא יהיה זמין עקב פציעה, בעוד טוריאל ואלקוקין צפויים להוביל את ההתקפה. המאמנים מציינים כי אם יפתחו חזק ויקבלו יתרון מוקדם, הדרך תהיה נוחה יותר. הפועל מתמקדים ביכולת הטדי והחשיבות של ניצחון זה למצב המורל. המטרה ברורה – לנצח בטדי ולשפר את המצב במאבק הצמרת.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/541642.html\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797234731.5908062,
 "title": "לירן חזן: עתידו במכבי פתח תקווה עדיין לא על הפרק",
@@ -6035,15 +6027,22 @@
 "url": "https://sport1.maariv.co.il/israeli-soccer/article/2024029/",
 "summary": "הפועל באר שבע התאוששה בגדול מהחמישייה מול יובנטוס והביאה 1:3 מרשים על הפועל חיפה. בתוכנית הספורט של 103FM, דובב גבאי, שחקן העבר של הקבוצה, אמר כי הוא רוצה לעזוב בסוף העונה ולשחק בחו\"ל. הוא ציין כי יש לו יכולת פנטסטית אך צריך להשתפר בקבלת ההחלטות בשליש האחרון. טוכמן, סקרן הקבוצה, משוכנע שהטיפול בפרשת הקזינו היה מוצלח והקבוצה מוכן למפגש הגדול מול מכבי תל אביב. בנוסף, נזכרו שחקנים נוספים כמו לוקאס ונטורה שמחזירים את הקבוצה לכיוון חדש. המהלך של גבאי נחשב למידע reported, שכן הוא מבוסס על הצהרתו של השחקן עצמו. אין פרטים נוספים על תהליך העברה או על מועדון יעד.",
 "message": "🟡 בינוני · 🚨 העברה · הפועל באר שבע · 🗞 דיווח\n\n<b>דובב גבאי מדווח על רצון לעזוב את הפועל באר שבע</b>\n\nהפועל באר שבע התאוששה בגדול מהחמישייה מול יובנטוס והביאה 1:3 מרשים על הפועל חיפה. בתוכנית הספורט של 103FM, דובב גבאי, שחקן העבר של הקבוצה, אמר כי הוא רוצה לעזוב בסוף העונה ולשחק בחו&quot;ל. הוא ציין כי יש לו יכולת פנטסטית אך צריך להשתפר בקבלת ההחלטות בשליש האחרון. טוכמן, סקרן הקבוצה, משוכנע שהטיפול בפרשת הקזינו היה מוצלח והקבוצה מוכן למפגש הגדול מול מכבי תל אביב. בנוסף, נזכרו שחקנים נוספים כמו לוקאס ונטורה שמחזירים את הקבוצה לכיוון חדש. המהלך של גבאי נחשב למידע reported, שכן הוא מבוסס על הצהרתו של השחקן עצמו. אין פרטים נוספים על תהליך העברה או על מועדון יעד.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/article/2024029/\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797406609.2394865,
+"title": "פיקל מגיב לשאלת גבריאל ג'וזה",
+"orig": "“Gabriel Jesus lleva nueve goles, ¿te gustaría darle más minutos?“: la contestación de Flick va a salir en todos los informativos",
+"team": "barcelona",
+"url": "https://as.com/futbol/videos/gabriel-jesus-lleva-nueve-goles-te-gustaria-darle-mas-minutos-la-contestacion-de-flick-va-a-salir-en-todos-los-informativos-f202612-v/",
+"summary": "המאמן הגרמני של ברצלונה, פיקל, נתן תגובה קצרה לשאלת עיתונאי על גבריאל ג'וזה, אך לאחר מכן הדגיש את דבריו ונתן תשובה מעמיקה יותר. אין מידע נוסף על תוצאות משחק או שינויים במועדון.",
+"message": "🟡 בינוני · 💬 ציטוט · ברצלונה · 🗞 דיווח\n\n<b>פיקל מגיב לשאלת גבריאל ג&#x27;וזה</b>\n\nהמאמן הגרמני של ברצלונה, פיקל, נתן תגובה קצרה לשאלת עיתונאי על גבריאל ג&#x27;וזה, אך לאחר מכן הדגיש את דבריו ונתן תשובה מעמיקה יותר. אין מידע נוסף על תוצאות משחק או שינויים במועדון.\n\n📰 לפי AS · <a href=\"https://as.com/futbol/videos/gabriel-jesus-lleva-nueve-goles-te-gustaria-darle-mas-minutos-la-contestacion-de-flick-va-a-salir-en-todos-los-informativos-f202612-v/\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-16",
-"summaries": 30,
-"triages": 13,
-"last_triage": 1797405280.0125802,
+"summaries": 32,
+"triages": 14,
+"last_triage": 1797406565.6021883,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | אחרי הבכורה של גורן, הנשיא החמיא לאקדמיה: \"יש שם ש",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | היהלום של ברצלונה התרגש לאחר הבכורה: \"מאושר מאוד. ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר הצעיר ערך את הבכורה הרשמית בבארסה וזכה למחמאו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בכורה לאוריין גורן, 0:3 לברצלונה בדרך לשמינית הגמר",
@@ -6071,6 +6070,8 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Barça: Joao Cancelo exclu pour avoir mimé des lune",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | התפתחות משמעותית לגבי עתידו של עומר אצילי: \"הוא סי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Is Liverpool v Bournemouth on TV? Channel, kick-of"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Is Liverpool v Bournemouth on TV? Channel, kick-of",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אוריין גורן? אנחנו לא מבינים איזה אוצר יש לנו!\" ה",
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | “Gabriel Jesus lleva nueve goles, ¿te gustaría dar"
 ]
 }
