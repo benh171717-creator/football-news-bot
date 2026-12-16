@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3888df0b33ae8134": 1796795022.5131788,
-"0c1fa3f4f28d665e": 1796795022.5131881,
-"8db30a65fce8492e": 1796795022.5782769,
 "f0b07e68f4d769c5": 1796795632.3853576,
 "13a9d914bac19741": 1796795632.3854027,
 "fb2733811be3e83d": 1796795632.3854034,
@@ -5728,7 +5725,10 @@
 "a213055f15068f58": 1797399470.909974,
 "270d43088ffa978c": 1797399470.9099746,
 "a0fd7e8ddd950f20": 1797399492.5966501,
-"ef52e1743a738b86": 1797399513.5783336
+"ef52e1743a738b86": 1797399513.5783336,
+"db25926617874d65": 1797400142.550548,
+"44610057b1f9b67b": 1797400142.55055,
+"a3eb211314544f27": 1797400143.5860732
 },
 "sent": [
 {
@@ -6093,11 +6093,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 22,
+"summaries": 23,
 "triages": 10,
 "last_triage": 1797399470.1186528,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | המשטרה אוסרת על ארגון אוהדי מכבי חיפה להכניס ציוד ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בשערים ליגה אנגלית שרקי חזר עם שלושה בישולים ו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אתלטיקו תשתכנע למכור? \"אלברס עדיין עובר מסכת ייסור",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה ספרדית אוריין גורן עשה היסטוריה, ב",
@@ -6126,6 +6125,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El ex del Barça que acusó al Madrid de 'piscinero'",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מכוכב לדמות שולית: בושנאק בדרך החוצה מסכנין",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית אחרי הופעת הבכורה שלו במדי ",
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | El Madrid va vaciando la enfermería"
+"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | El Madrid va vaciando la enfermería",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City: la déclaration d'amour et le rapp"
 ]
 }
