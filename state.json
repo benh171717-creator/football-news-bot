@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e67c86f4b6050f22": 1796818794.2363064,
-"486ec1245d0c45db": 1796818794.2363083,
-"6c7aaceceac3d2eb": 1796818794.236314,
-"1136136ee670c9ae": 1796818794.3939333,
-"8937ae61726c8782": 1796818794.3939373,
-"1a271a9340e5f9b9": 1796818794.3939397,
 "afb67a3c7c851f2e": 1796819409.0033524,
 "703d4a64206f5e6c": 1796819409.0033562,
 "7b6f1b103e182b61": 1796819416.3045096,
@@ -5637,7 +5631,10 @@
 "aa1de6426202fc30": 1797422543.6645398,
 "17ff812e2906fb25": 1797423161.5694165,
 "d4b4322a9e37c403": 1797423161.5694191,
-"7af4508217eb22b3": 1797423184.0088878
+"7af4508217eb22b3": 1797423184.0088878,
+"1b2d4e9e8dbc2f08": 1797423818.1338694,
+"6debaf81746099b6": 1797423818.3174913,
+"7bbeb1ee68610ac2": 1797423822.520854
 },
 "sent": [
 {
@@ -5966,11 +5963,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 48,
+"summaries": 49,
 "triages": 27,
 "last_triage": 1797423158.5392666,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El ex del Barça que acusó al Madrid de 'piscinero'",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מכוכב לדמות שולית: בושנאק בדרך החוצה מסכנין",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית אחרי הופעת הבכורה שלו במדי ",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | El Madrid va vaciando la enfermería",
@@ -5999,6 +5995,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל בדרך לטרייד ענק עם הפועל באר שבע? בית\"ר ה",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | עירוני טבריה זקוקה ל-10 מיליון שקל וחוששת מנטישת ש",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים בדרך לרכוש כוכב מיליון ש\"ח: \"חריג לכ",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ווטארה כשיר לבית\"ר, בנתניה הזהירו את בעלי המנויים "
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ווטארה כשיר לבית\"ר, בנתניה הזהירו את בעלי המנויים ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ברצלונה מגנה על גורן מפני ה\"שנאה\": הפוסט שהצית אש "
 ]
 }
