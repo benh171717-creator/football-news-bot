@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"eb7346650673af4c": 1796813786.6472147,
-"2042b19c550bd75f": 1796813786.6472912,
-"6a4a7b9de5b10b67": 1796813786.6473083,
-"eae356d58eb93143": 1796813786.6473486,
 "d6fc8f2278a449bb": 1796814396.6418712,
 "778a4e6558900fbe": 1796814396.6419287,
 "1e9a20dfed90ddc6": 1796814396.6419497,
@@ -5657,7 +5653,10 @@
 "a6bdd3d3a85727cb": 1797417431.2833781,
 "0ea302e3a7576b3c": 1797418065.5209374,
 "fe51edcaeefa2d56": 1797418067.9042366,
-"d4267bcc18cbb087": 1797418067.9042392
+"d4267bcc18cbb087": 1797418067.9042392,
+"cc4867b111a3dd08": 1797418701.6381345,
+"a858432214c110e4": 1797418701.7909126,
+"f03f8f7401a599a1": 1797418705.3674002
 },
 "sent": [
 {
@@ -5968,11 +5967,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 43,
+"summaries": 44,
 "triages": 23,
 "last_triage": 1797418065.3712885,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Actitud y mayor calidad",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | PSG - Sundowns : sur quelle chaîne TV et à quelle ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"קשר עם כישרון מטורף\": בספרד מפרגנים לאוריין גורן ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"רמת השנאה כלפי אוריין גו",
@@ -6001,6 +5999,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל שחקן ערבי לבית\"ר ירושלים? \"אני מביא אותו ",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | בית\"ר ירושלים לא תסכים להסדר שיכלול הפחתת נקודה הד"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | בית\"ר ירושלים לא תסכים להסדר שיכלול הפחתת נקודה הד",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי מכבי ת\"א החתימה חלוץ שאמור היה לחזור"
 ]
 }
