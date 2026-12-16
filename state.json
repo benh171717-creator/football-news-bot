@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a44926227e4ad561": 1796792490.071727,
-"2c43854f9af9242b": 1796792490.0717459,
-"8dd4e547d4506764": 1796792495.8368094,
 "4c929d892deb51fa": 1796793128.3786466,
 "285c1e0c11a5c8a4": 1796793128.378821,
 "0b4e32dbfaa485b0": 1796793133.359914,
@@ -5716,7 +5713,11 @@
 "6e9bdc31b1b127a3": 1797396814.8487313,
 "1a9ca05c7e91db43": 1797396835.0746577,
 "2c7cf7eb2d423304": 1797396857.0428913,
-"f5673896e0b3bcc3": 1797396878.6995118
+"f5673896e0b3bcc3": 1797396878.6995118,
+"537220328c4b2e2a": 1797397488.9813645,
+"dc342728945d56eb": 1797397510.3106525,
+"b13234a5d7017904": 1797397531.0040498,
+"814e693ff98b8441": 1797397553.0375023
 },
 "sent": [
 {
@@ -6072,14 +6073,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 12,
+"summaries": 16,
 "triages": 8,
 "last_triage": 1797396749.4841974,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בעקבות סערת אמבפה: ריאל מדריד יצאה למ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל שחקני הפועל ר\"ג ביקרו בשניידר: \"שווה יותר",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגת העל טבריה הודיעה שלא תלך לפירוק, שינו זוארץ ה",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי",
@@ -6105,6 +6102,10 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים אוריין גורן לאחר הבכורה: \"מדה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"תודה על קבלת הפנים החמה\": העקיצה של אדיימי",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | \"קאנסלו אמר לי שהוא מצטער, אצטרך לדבר איתו\"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו באירוע אחרי הופעת הענק: קאנסלו יורחק משני משחק",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Actitud y mayor calidad",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | PSG - Sundowns : sur quelle chaîne TV et à quelle ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"קשר עם כישרון מטורף\": בספרד מפרגנים לאוריין גורן "
 ]
 }
