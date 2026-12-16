@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4a657ea19bb52598": 1796779727.9846637,
-"a8eea2b0ed597c56": 1796779729.3702497,
-"a0a4478dec4d865c": 1796779730.285356,
-"03dcb3036145ef0b": 1796779731.07999,
 "efc4c748bae66381": 1796780346.4660745,
 "dc2cc749b8d67f26": 1796780371.92962,
 "ab0340cc26359831": 1796780392.7875066,
@@ -5683,7 +5679,16 @@
 "d43a9197e5a80ed5": 1797384025.1651433,
 "176961977bce0e4a": 1797384045.3354664,
 "666afa7addb7e939": 1797384065.559141,
-"8fafebdee548165a": 1797384085.7236307
+"8fafebdee548165a": 1797384085.7236307,
+"411265c03675ae1c": 1797384695.4222739,
+"9a3ad082d5a480d8": 1797384699.2012122,
+"2803b66f2e934594": 1797384719.41465,
+"d97bbfbc1da143c7": 1797384739.7467663,
+"c82bc3f20bcbea3e": 1797384759.8488135,
+"1d2fbeddfdacfa5a": 1797384780.1973658,
+"d0e651c8f3db647b": 1797384800.4340997,
+"60e9545488039373": 1797384820.769799,
+"e4d51dfe1475be7f": 1797384841.1598783
 },
 "sent": [
 {
@@ -6039,11 +6044,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 0,
+"summaries": 1,
 "triages": 4,
 "last_triage": 1797383920.1298473,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי חיפה tier=1 dup=None partial=False | ליגת העל המשטרה אוסרת על אוהדי מכבי חיפה להכניס צי",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | בהפועל ירושלים מזהירים: למרות המאזן, המשחק נגד בור",
 "verdict: relevant=True sport=football team=None tier=3 dup=None partial=False | ליגת העל \"אם ההגנה של מכבי ת\"א הייתה במכבי חיפה הי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי 60 מיליון יורו על הפרק: מנצ'סטר יוניי",
@@ -6072,6 +6076,7 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | מכבי תל אביב נקנסה ב-60 אלף שקל בעקבות חגיגות ה-12",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG, Kurzawa : « j’ai joué derrière Ney à son prim",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | טבריה הודיעה: \"לא נעבור תהליך פירוק\". אלה הצעדים ש",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האוטובוס של שחקני ברצלונה הותקף בסראגוסה, חלונות נ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האוטובוס של שחקני ברצלונה הותקף בסראגוסה, חלונות נ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי"
 ]
 }
