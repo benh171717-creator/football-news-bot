@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"782861d5402796a3": 1796791861.7970695,
-"9136efcc495e15b3": 1796791861.7970722,
 "a44926227e4ad561": 1796792490.071727,
 "2c43854f9af9242b": 1796792490.0717459,
 "8dd4e547d4506764": 1796792495.8368094,
@@ -5710,18 +5708,17 @@
 "0bea20373a023e5d": 1797395487.6682742,
 "921594b2c8eb6baf": 1797395507.9491286,
 "3842224978680ca7": 1797395528.1855438,
-"25edcd9ab240334b": 1797396139.6952333
+"25edcd9ab240334b": 1797396139.6952333,
+"e68939ef1e7c19be": 1797396749.4844794,
+"b21b83ff3c2de8da": 1797396750.4864943,
+"4f0e2a893108069b": 1797396772.504485,
+"ea8e1f1322bdb2a3": 1797396792.852153,
+"6e9bdc31b1b127a3": 1797396814.8487313,
+"1a9ca05c7e91db43": 1797396835.0746577,
+"2c7cf7eb2d423304": 1797396857.0428913,
+"f5673896e0b3bcc3": 1797396878.6995118
 },
 "sent": [
-{
-"ts": 1797223502.4817047,
-"title": "ויניסיוס ג'וניור כבש שער מרהיב בניצחון 0:5 של ריאל על אוסאסונה",
-"orig": "השער שהזכיר לאוהדי ריאל מי זה ויניסיוס: \"תניחו לו לנפשו\" | צפו בתקציר",
-"team": "real_madrid",
-"url": "https://www.ynet.co.il/sport/worldsoccer/article/hjqpgphgqg",
-"summary": "ויניסיוס ג'וניור חזר להרכב של ריאל מדריד והבקיע שער מרהיב בניצחון 0:5 על אוסאסונה בליגה הספרדית. המאמן זינלון מוריניו ציין במלוא תמיכתו, וקרא לשחקן \"להניח לו לנפשו\" ולהתמקד בכדורגל שלו. לפני המשחק ויניסיוס איבד את מקומו הקבוע לטובת יאן דיומנדה ולא זכה לדקות משחק במפגש של ריאל עם ארסנל בליגת האלופות. השער ה-77 הגיע בעיטה מסובבת מרחוק אל הפינה העליונה, והחליף קרלוס אספי השלימו את החגיגה. מוריניו ציין שהשחקן הפגין מקצוענות ויציבות נפשית, למרות שרעש ביקורת מהקהל הלך והתגבר בחודשים האחרונים. בנוסף, שחקני הקבוצה, כולל קיליאן אמבאפה וג'וד בלינגהאם, חיבקו את ויניסיוס בחדר ההלבשה לאחר השער הרביעי.",
-"message": "🔴 חשוב · ⚽ תוצאה · ריאל מדריד · ✅ רשמי\n\n<b>ויניסיוס ג&#x27;וניור כבש שער מרהיב בניצחון 0:5 של ריאל על אוסאסונה</b>\n\nויניסיוס ג&#x27;וניור חזר להרכב של ריאל מדריד והבקיע שער מרהיב בניצחון 0:5 על אוסאסונה בליגה הספרדית. המאמן זינלון מוריניו ציין במלוא תמיכתו, וקרא לשחקן &quot;להניח לו לנפשו&quot; ולהתמקד בכדורגל שלו. לפני המשחק ויניסיוס איבד את מקומו הקבוע לטובת יאן דיומנדה ולא זכה לדקות משחק במפגש של ריאל עם ארסנל בליגת האלופות. השער ה-77 הגיע בעיטה מסובבת מרחוק אל הפינה העליונה, והחליף קרלוס אספי השלימו את החגיגה. מוריניו ציין שהשחקן הפגין מקצוענות ויציבות נפשית, למרות שרעש ביקורת מהקהל הלך והתגבר בחודשים האחרונים. בנוסף, שחקני הקבוצה, כולל קיליאן אמבאפה וג&#x27;וד בלינגהאם, חיבקו את ויניסיוס בחדר ההלבשה לאחר השער הרביעי.\n\n📰 לפי ynet ספורט · <a href=\"https://www.ynet.co.il/sport/worldsoccer/article/hjqpgphgqg\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797226717.555324,
 "title": "בעלים של מכבי ת״א מציין צורך לשפר אחרי משחק חלש מול הפועל ירושלים",
@@ -6075,14 +6072,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 8,
-"triages": 7,
-"last_triage": 1797395446.4562407,
+"summaries": 12,
+"triages": 8,
+"last_triage": 1797396749.4841974,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה גברה על ריאל מדריד בהכנסות: הפ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי ברצלונה ספגה \"עוינות קי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי היקר בהיסטוריה, בגיל 19 בלבד: שווי הש",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | פאפוס רוצה את בלם בית\"ר ירושלים, שלא מתכוונת לשחרר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בעקבות סערת אמבפה: ריאל מדריד יצאה למ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל שחקני הפועל ר\"ג ביקרו בשניידר: \"שווה יותר",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | כדורגל ישראלי בגין 40 זיקוקים, 11 רימוני עשן ואיחו",
@@ -6108,6 +6101,10 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בכורה לאוריין גורן, 0:3 לברצלונה בדרך לשמינית הגמר",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Daños colaterales",
 "verdict: relevant=False sport=basketball team=None tier=3 dup=None partial=False | Xavier Bosch: me ha gustado y no me ha gustado",
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | צפו בתקציר בספרד הצהירו: אוריין גורן יכול לשבור את"
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | צפו בתקציר בספרד הצהירו: אוריין גורן יכול לשבור את",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים אוריין גורן לאחר הבכורה: \"מדה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"תודה על קבלת הפנים החמה\": העקיצה של אדיימי",
+"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | \"קאנסלו אמר לי שהוא מצטער, אצטרך לדבר איתו\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין"
 ]
 }
