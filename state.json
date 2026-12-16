@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5616898719360077": 1796852641.080266,
-"f924f84ae16d71cf": 1796852641.2770634,
-"00cd06ca47e3a598": 1796852641.2770658,
-"d50d6d055f1a1a1e": 1796852641.2770665,
-"9fe0c54d93d32201": 1796852641.277069,
 "24fac301aeb11b60": 1796853250.440886,
 "ace1ff5fbc2bd8cf": 1796853250.44089,
 "c266c01755546a62": 1796853250.4408925,
@@ -5675,7 +5670,11 @@
 "48f2c5efb6f99cf2": 1797457320.652099,
 "7688d2c3498b835a": 1797457320.6521027,
 "68c6c8ba27724545": 1797457320.6521034,
-"1b4956a23dea54bc": 1797457320.6521041
+"1b4956a23dea54bc": 1797457320.6521041,
+"a7eb2b8d03ff2210": 1797457929.7730033,
+"feba370c3f328929": 1797457929.7731547,
+"ec13fdd5761eecc0": 1797457933.7585497,
+"02b2a9d73ef14cec": 1797457955.4746537
 },
 "sent": [
 {
@@ -6049,11 +6048,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 83,
-"triages": 51,
-"last_triage": 1797456663.7379382,
+"summaries": 84,
+"triages": 52,
+"last_triage": 1797457929.772739,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי צ'ק פתוח ויורש מפתיע לד",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי המרד נגד מנצ'סטר סיטי: הצעד החריג שדו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה בליברפול: המועדון פרסם אזהרה חרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי אמו של שחקן שלחה הודעה קשה לאופיר חי",
@@ -6082,6 +6080,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים למה אוסקר גלוך כבר לא משחק בקישור? ההסבר",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אלמוג כהן לא קיבל קרדיט? אקס בית\"ר הפתיע:",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | סתיו למקין חשף: ניסיתי להביא את שחקן הפועל באר שבע",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני גילה: \"אני אומר מידיעה, מכבי תל "
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני גילה: \"אני אומר מידיעה, מכבי תל ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב"
 ]
 }
