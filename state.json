@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3412c27cc61d4e91": 1796811285.356493,
-"682b0083ae986285": 1796811285.3565705,
-"92932877d35a6a6a": 1796811285.356572,
-"52aba582795ed5b7": 1796811285.3566074,
-"1b6d4ace5feed5bb": 1796811285.356608,
-"bf5ea13f7740cd14": 1796811285.3566947,
-"fccea781692e654c": 1796811285.5188496,
-"fe4497ec4653009a": 1796811285.5188532,
-"e69607f52e3f0abe": 1796811285.5188549,
 "ade298da52d569a7": 1796811898.328699,
 "9380fadd3db9f1f7": 1796811898.3287299,
 "a0bf76340b72872e": 1796811898.328731,
@@ -5669,7 +5660,10 @@
 "bbfc2351a39c5497": 1797415497.2499936,
 "1fe931848d7a72ed": 1797415497.2499952,
 "fa138fc34c7831a5": 1797415497.249996,
-"c372791c4b7497c5": 1797415497.249997
+"c372791c4b7497c5": 1797415497.249997,
+"5d1add2c73aac375": 1797416132.1648726,
+"6e6b3495d23a3b3b": 1797416132.1648765,
+"d5eab4a9c5469ad5": 1797416134.9982653
 },
 "sent": [
 {
@@ -5968,14 +5962,22 @@
 "url": "https://as.com/futbol/videos/gabriel-jesus-lleva-nueve-goles-te-gustaria-darle-mas-minutos-la-contestacion-de-flick-va-a-salir-en-todos-los-informativos-f202612-v/",
 "summary": "המאמן הגרמני של ברצלונה, פיקל, נתן תגובה קצרה לשאלת עיתונאי על גבריאל ג'וזה, אך לאחר מכן הדגיש את דבריו ונתן תשובה מעמיקה יותר. אין מידע נוסף על תוצאות משחק או שינויים במועדון.",
 "message": "🟡 בינוני · 💬 ציטוט · ברצלונה · 🗞 דיווח\n\n<b>פיקל מגיב לשאלת גבריאל ג&#x27;וזה</b>\n\nהמאמן הגרמני של ברצלונה, פיקל, נתן תגובה קצרה לשאלת עיתונאי על גבריאל ג&#x27;וזה, אך לאחר מכן הדגיש את דבריו ונתן תשובה מעמיקה יותר. אין מידע נוסף על תוצאות משחק או שינויים במועדון.\n\n📰 לפי AS · <a href=\"https://as.com/futbol/videos/gabriel-jesus-lleva-nueve-goles-te-gustaria-darle-mas-minutos-la-contestacion-de-flick-va-a-salir-en-todos-los-informativos-f202612-v/\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797416135.8223045,
+"title": "מכבי נתניה: כרטיסים לבית\"ר ירושלים ויחזורו של ווטארה",
+"orig": "ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירושלים, בהנהלה הזהירו 16.12.26",
+"team": "maccabi_netanya",
+"url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2024139/",
+"summary": "במכבי נתניה מצפים לאצטדיון מלא לקראת המשחק מול בית\"ר ירושלים, אך המועדון הקצה כ-6,500 כרטיסים לאוהדי היריבה, בעוד שהמנכ\"ל היוצא, גיל לב, מאשימים את ההחלטה. האוהדים של היהלומים מתווכחים על ההקצאה ומזכירים לא למכור או להעביר מנויים. מצד שני, הקשר עזיז ווטארה החלים מפציעה וחזר לאימונים מלאים, צפוי לפתוח בהרכב. גם המגן גרגורי מורוזוב יחזור לסגל לאחר עונש הרחקה במשחק נגד בני סכנין.",
+"message": "🟡 בינוני · 🏥 פציעה · מכבי נתניה · 🗞 דיווח\n\n<b>מכבי נתניה: כרטיסים לבית&quot;ר ירושלים ויחזורו של ווטארה</b>\n\nבמכבי נתניה מצפים לאצטדיון מלא לקראת המשחק מול בית&quot;ר ירושלים, אך המועדון הקצה כ-6,500 כרטיסים לאוהדי היריבה, בעוד שהמנכ&quot;ל היוצא, גיל לב, מאשימים את ההחלטה. האוהדים של היהלומים מתווכחים על ההקצאה ומזכירים לא למכור או להעביר מנויים. מצד שני, הקשר עזיז ווטארה החלים מפציעה וחזר לאימונים מלאים, צפוי לפתוח בהרכב. גם המגן גרגורי מורוזוב יחזור לסגל לאחר עונש הרחקה במשחק נגד בני סכנין.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2024139/\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-16",
-"summaries": 40,
+"summaries": 41,
 "triages": 21,
 "last_triage": 1797415497.121033,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | \"קאנסלו אמר לי שהוא מצטער, אצטרך לדבר איתו\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו באירוע אחרי הופעת הענק: קאנסלו יורחק משני משחק",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Actitud y mayor calidad",
@@ -6004,6 +6006,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו ",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש",
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו"
 ]
 }
