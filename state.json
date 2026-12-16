@@ -1,21 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"44081e3b1636d567": 1796839430.5119572,
-"e42f542608399a77": 1796839430.5119588,
-"e4ee20d7aca216c1": 1796839430.51196,
-"1c829734f19a47fb": 1796839430.5121126,
-"e9f44c01f07c905d": 1796839430.7244267,
-"ba00047a3fb264b9": 1796839430.7244296,
-"fc475c908935955c": 1796839430.7244318,
-"7b539ee271f6471d": 1796839430.724434,
-"af5384b74a7729ad": 1796839430.7244341,
-"632ab9789f6f4cf3": 1796839431.224773,
-"bb98f579a9d9d98c": 1796839438.2239616,
-"0ed80fc2745eb734": 1796839438.2239637,
-"e11fe5a58bbbb8e4": 1796839438.2239668,
-"82df6d0274c8da76": 1796839438.2239676,
-"b2ce3e561a5f1893": 1796839438.22397,
 "52322603a3f85332": 1796840068.484662,
 "934d4d73fa772577": 1796840068.6920147,
 "859134775885ebfb": 1796840068.6920183,
@@ -5645,7 +5630,12 @@
 "f9146e2ce02fc5cd": 1797443138.3884754,
 "43cacdec53e0efd8": 1797443758.4474742,
 "f87b578e4993cee5": 1797443758.4474819,
-"e68bd72421284444": 1797443786.0750008
+"e68bd72421284444": 1797443786.0750008,
+"5f19e226cab28c0f": 1797444421.904892,
+"361f972d6fee2552": 1797444421.9048936,
+"25e3a97ee6216e56": 1797444421.9048953,
+"c88b3ba485a55db3": 1797444422.1864388,
+"8cc74081f68b3260": 1797444429.5719104
 },
 "sent": [
 {
@@ -5983,11 +5973,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 70,
+"summaries": 71,
 "triages": 42,
 "last_triage": 1797443758.1763315,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל שחקן ערבי לבית\"ר ירושלים? \"אני מביא אותו ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | בית\"ר ירושלים לא תסכים להסדר שיכלול הפחתת נקודה הד",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי מכבי ת\"א החתימה חלוץ שאמור היה לחזור",
@@ -6016,6 +6005,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל \"חשבתי ברצינות שאלמוג כהן הובהל לבית חולי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות רעות למוריניו: שחקן ריאל מדריד",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' התפוצץ: \"כפוי טובה, בלעדיי "
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' התפוצץ: \"כפוי טובה, בלעדיי ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הוקמה אחרי משחק של הפועל ב\"ש: פפ הצטל"
 ]
 }
