@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8d232a8e5f03d436": 1796815650.4804077,
-"fb3eb8ca53178a7e": 1796815650.480412,
-"c382ee578baa2530": 1796815658.7503061,
-"1edc6b4c45e7f19d": 1796815658.7503097,
-"77fad6a15c39dbbd": 1796815658.750314,
-"21445b4ac47d5b1c": 1796815658.7503154,
-"9690497f1e836b43": 1796815658.7503192,
 "5f274ccb7edfb4c7": 1796816291.6564293,
 "3c53a4f0ada99c4b": 1796816291.6564803,
 "b12a80276f375ba0": 1796816291.6564813,
@@ -5649,7 +5642,15 @@
 "d275758c9872b8fb": 1797419974.59624,
 "c557f289c354c4e8": 1797419974.596241,
 "9f69a01167bf9505": 1797419974.596243,
-"ba1df569c8d031bc": 1797419974.5962446
+"ba1df569c8d031bc": 1797419974.5962446,
+"af3fadfaf4176871": 1797420589.9795907,
+"4082cb27b3f955a4": 1797420592.6216843,
+"0a8bed044432bb7c": 1797420592.6216862,
+"8e6fa3675fde2451": 1797420592.621688,
+"d609d1fc320afcba": 1797420592.621689,
+"55d9ffd8da3f4c11": 1797420592.621691,
+"1cebaa082094fad7": 1797420592.621692,
+"96f059e3c4a05d1a": 1797420614.5038855
 },
 "sent": [
 {
@@ -5960,11 +5961,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 44,
-"triages": 24,
-"last_triage": 1797419336.6707692,
+"summaries": 45,
+"triages": 25,
+"last_triage": 1797420589.816407,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | PSG - Sundowns : sur quelle chaîne TV et à quelle ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"קשר עם כישרון מטורף\": בספרד מפרגנים לאוריין גורן ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"רמת השנאה כלפי אוריין גו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | גורן אחרי הבכורה: \"מדהים שמשווים אותי לשמות האלה\" ",
@@ -5993,6 +5993,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | ליגת העל שחקן ערבי לבית\"ר ירושלים? \"אני מביא אותו ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | בית\"ר ירושלים לא תסכים להסדר שיכלול הפחתת נקודה הד",
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי מכבי ת\"א החתימה חלוץ שאמור היה לחזור"
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל ישראלי מכבי ת\"א החתימה חלוץ שאמור היה לחזור",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל בדרך לטרייד ענק עם הפועל באר שבע? בית\"ר ה"
 ]
 }
