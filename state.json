@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"75c6abf698cfd21c": 1796843203.2751858,
-"1eb9f79b09c0e413": 1796843203.2754047,
-"72f427556d1b8ad2": 1796843203.4940608,
-"57ebefe98f929f74": 1796843203.4940658,
-"bd5a79f3e4df98d1": 1796843203.4940677,
-"0012917ce9886ed0": 1796843203.4940681,
-"4e3e44cd2eacd705": 1796843203.4940698,
-"95be7ab1987d4708": 1796843203.4940708,
-"193da67639775366": 1796843203.494072,
-"65565d43784e9fc6": 1796843203.916766,
 "5f601bf1ae8a3aec": 1796843839.4609463,
 "3b1e16b15600501e": 1796843839.4609797,
 "2ec92b09eac7b2db": 1796843839.677563,
@@ -5660,7 +5650,12 @@
 "e2f15a69f9a24151": 1797447660.6727543,
 "d47023c3abb1c68d": 1797447660.6727552,
 "05f9c070a7430ac4": 1797447660.6727564,
-"c6ab459db826e788": 1797447660.6727612
+"c6ab459db826e788": 1797447660.6727612,
+"82d11dfaac9ace14": 1797448296.432184,
+"62123122f0c80247": 1797448296.715198,
+"12302373d0773fec": 1797448296.7152035,
+"04f3fd1d210d634e": 1797448297.2107596,
+"6f73c574548c973e": 1797448303.080541
 },
 "sent": [
 {
@@ -6016,11 +6011,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 74,
+"summaries": 75,
 "triages": 44,
 "last_triage": 1797447653.3294265,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל בדרך לטרייד ענק עם הפועל באר שבע? בית\"ר ה",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=2 dup=None partial=False | עירוני טבריה זקוקה ל-10 מיליון שקל וחוששת מנטישת ש",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים בדרך לרכוש כוכב מיליון ש\"ח: \"חריג לכ",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ווטארה כשיר לבית\"ר, בנתניה הזהירו את בעלי המנויים ",
@@ -6049,6 +6043,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הוקמה אחרי משחק של הפועל ב\"ש: פפ הצטל",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים אוריין גורן נכנס להיסטוריה של ברצלונה וס",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | מכבי חיפה: \"החלטת המשטרה פוגעת בקבוצה ובכל אוהדיה\"",
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי יעזוב לפני סיום חוזהו? לאמין ימאל הצי"
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי יעזוב לפני סיום חוזהו? לאמין ימאל הצי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב ברצלונה הצהיר: \"אנחנו לא צריכים "
 ]
 }
