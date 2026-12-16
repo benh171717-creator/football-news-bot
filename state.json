@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"76842a0e5b6d791f": 1796855744.930994,
-"b3a0847a2e806fbf": 1796855744.9309967,
-"f19ae62cb943d46a": 1796855744.9309978,
-"f9547f9382c8c5af": 1796855744.9309998,
-"e486fc0a080fe051": 1796855744.931002,
-"d80dbcc74c0ae6d8": 1796855752.2329774,
-"a8d1e97bc5a0eef7": 1796855752.2329807,
-"0f29c33ccced28ee": 1796855752.2329814,
-"cab9f1b6142b5d3c": 1796855752.2329829,
-"fb917ef08296d0f5": 1796855752.2329843,
 "a2835a1da4a8eda2": 1796856380.0687602,
 "681c0c2d77b707ba": 1796856380.068764,
 "5e1b33c7788cc650": 1796856380.0687673,
@@ -5661,7 +5651,14 @@
 "4ffb7039d9389740": 1797460505.199701,
 "944f63b1c7f5639f": 1797460508.7912364,
 "13fa0cc473b5ab44": 1797460508.7912385,
-"0ac10e9f87b43381": 1797460508.7912395
+"0ac10e9f87b43381": 1797460508.7912395,
+"3ba306802d7e5466": 1797461135.1185486,
+"b35f319a90249623": 1797461135.118552,
+"8875f147d4571255": 1797461135.118555,
+"ed1c1c3ed930b7a8": 1797461135.118556,
+"92da290c972f6a1e": 1797461135.1185563,
+"9b9bd1d49fca1365": 1797461135.1185567,
+"dbc689a069b88d92": 1797461138.7218947
 },
 "sent": [
 {
@@ -6035,11 +6032,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 87,
+"summaries": 88,
 "triages": 54,
 "last_triage": 1797460505.0239527,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ליגת העל \"הייתי חלוץ אדיר. אמרו לי שאסור ללכת להפו",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל עולמי חתם לשלוש שנים, שיחק רק פעם אחת: העונ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל קפטן בית\"ר ירושלים לשעבר חרץ את גורל הקבו",
@@ -6068,6 +6064,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלו"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג? עודכ"
 ]
 }
