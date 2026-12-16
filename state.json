@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b596850f6d9b7072": 1796798130.592179,
-"f98e1d9fb8d158cf": 1796798130.592226,
-"caa52fa589079344": 1796798130.5923536,
-"9938e9124f9ac076": 1796798130.8407335,
-"9021fee39b69a90e": 1796798135.3317423,
-"080c36ca53e2d14f": 1796798135.331744,
-"214ee6ecbdd91903": 1796798135.331749,
-"7525048e631a63f7": 1796798135.33175,
 "35fbc216fef09a1d": 1796798767.2878325,
 "ded789855d7f4e94": 1796798767.2878673,
 "223c85bb3cabd1e5": 1796798767.534364,
@@ -5717,7 +5709,11 @@
 "78ea754cff293481": 1797402078.0194864,
 "bb2eb1ead51723df": 1797402078.019489,
 "c9432951b4499a2c": 1797402079.7477343,
-"66de7bb55f485a2b": 1797402708.8246267
+"66de7bb55f485a2b": 1797402708.8246267,
+"21db6a295a961ceb": 1797403338.3221524,
+"3801fafdd5042a9d": 1797403340.136621,
+"3c1475cbb10f72b1": 1797403362.5505698,
+"66386e7f7d86b0a3": 1797403383.343162
 },
 "sent": [
 {
@@ -6082,12 +6078,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 26,
+"summaries": 28,
 "triages": 12,
 "last_triage": 1797402708.7758722,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | מכבי תל אביב נקנסה ב-60 אלף שקל בעקבות חגיגות ה-12",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG, Kurzawa : « j’ai joué derrière Ney à son prim",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | טבריה הודיעה: \"לא נעבור תהליך פירוק\". אלה הצעדים ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האוטובוס של שחקני ברצלונה הותקף בסראגוסה, חלונות נ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי",
@@ -6115,6 +6109,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Manchester City: la déclaration d'amour et le rapp",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | בתקשורת המקומית התלהבו מיכולת מפתיעה של הישראלי: \"",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל מדריד תחת חשד: קיבלה סיוע בלתי חוקי מהמדינה ב",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי מעבר מפתיע על הפרק: שחקן הפועל באר ש"
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי מעבר מפתיע על הפרק: שחקן הפועל באר ש",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Barça: Joao Cancelo exclu pour avoir mimé des lune"
 ]
 }
