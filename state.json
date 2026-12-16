@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"bece649b7e85cdee": 1796856992.8481145,
-"8f6ba6b4cc58c38d": 1796856993.0538793,
-"1abf889efdc7c3d0": 1796856993.0538821,
-"5727e4b88404264c": 1796857624.703071,
-"c35dfd046b498a5d": 1796857624.7034876,
-"c391aaa7cca82595": 1796857624.9162157,
-"45cf48fecba318ce": 1796857624.9162197,
-"248f1cedd2b354a2": 1796857624.9162214,
-"0aa1a59216ddae5e": 1796857624.9162233,
 "c96a427f784954ac": 1796858234.1158283,
 "f6baa2504ffb35e8": 1796858234.3322256,
 "6af0ed1b069f6ab9": 1796858234.3322282,
@@ -5657,7 +5648,11 @@
 "9b9bd1d49fca1365": 1797461135.1185567,
 "dbc689a069b88d92": 1797461138.7218947,
 "cce6d9e8b534d230": 1797461766.391315,
-"5215e0dd271fd66e": 1797461766.3913188
+"5215e0dd271fd66e": 1797461766.3913188,
+"04a8055ff306cada": 1797462401.3135965,
+"99c8be0516ab3af1": 1797462401.313602,
+"72d5939024b3ff19": 1797462401.3136036,
+"30a0b5c8bcd525e4": 1797462406.4333732
 },
 "sent": [
 {
@@ -6031,11 +6026,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 88,
+"summaries": 89,
 "triages": 55,
 "last_triage": 1797461766.218306,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל עולמי חתם לשלוש שנים, שיחק רק פעם אחת: העונ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל קפטן בית\"ר ירושלים לשעבר חרץ את גורל הקבו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"מנהיג טבעי\": כוכב ארסנל האריך חוזה ע",
@@ -6064,6 +6058,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג? עודכ"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג? עודכ",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | \"אני אומר את זה מידיעה - מכבי תל אביב תתחזק משמעות"
 ]
 }
