@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3aecbef5dfc321e3": 1796828777.2918465,
-"34c188f688bdf059": 1796828777.4706235,
-"d7b105c23116cd0b": 1796828777.4706283,
-"6b00b0dd196bf7c2": 1796828782.88222,
 "5ec4c2036d4b7821": 1796829390.4925756,
 "1e8185ef5d5a2c15": 1796829390.49258,
 "0a0e9a8a7ce36af8": 1796829390.4925814,
@@ -5646,7 +5642,12 @@
 "a82557ea8bb5c5ef": 1797433410.9644032,
 "29f4e2ce2cc5f7a9": 1797433410.964404,
 "db6ea412e46aee37": 1797433410.964405,
-"e1c0663fc072f45a": 1797433433.7828207
+"e1c0663fc072f45a": 1797433433.7828207,
+"4cffe0f053b7bc14": 1797434066.9072382,
+"9658341cb0d3f79a": 1797434067.1548834,
+"e1dbb8606b4e1684": 1797434067.1548858,
+"a2e06cd86bb7103b": 1797434067.1548867,
+"1378af0cf4264c28": 1797434072.8427312
 },
 "sent": [
 {
@@ -5984,11 +5985,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 58,
+"summaries": 59,
 "triages": 35,
 "last_triage": 1797433406.5637162,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | התפתחות משמעותית לגבי עתידו של עומר אצילי: \"הוא סי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Is Liverpool v Bournemouth on TV? Channel, kick-of",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"אוריין גורן? אנחנו לא מבינים איזה אוצר יש לנו!\" ה",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | “Gabriel Jesus lleva nueve goles, ¿te gustaría dar",
@@ -6017,6 +6017,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי המרד נגד מנצ'סטר סיטי: הצעד החריג שדו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה בליברפול: המועדון פרסם אזהרה חרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי אמו של שחקן שלחה הודעה קשה לאופיר חי",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ליגת העל \"הייתי חלוץ אדיר. אמרו לי שאסור ללכת להפו"
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ליגת העל \"הייתי חלוץ אדיר. אמרו לי שאסור ללכת להפו",
+"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | 02:57 צפו עכשיו ליגת העל מכבי חיפה זועמת: \"החלטה ש"
 ]
 }
