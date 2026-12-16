@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d4fdb4508e3af562": 1796836313.0431979,
-"07252629f19e2f85": 1796836313.0432034,
-"c1723d3e1db437ee": 1796836313.0432062,
 "96da3c4486707f7c": 1796836928.031014,
 "62b587605413880b": 1796836928.2424228,
 "623925eaca953065": 1796836928.2424269,
@@ -5636,7 +5633,9 @@
 "d8f17bc1c4bc5997": 1797440558.155368,
 "f959403796a7d9f3": 1797440558.4188554,
 "38ea9eb4bd629b41": 1797440558.4188578,
-"a34dbabc25cf26ff": 1797440564.396073
+"a34dbabc25cf26ff": 1797440564.396073,
+"91265e5e8ab0fd28": 1797441198.2247086,
+"13326609acdc17fd": 1797441224.8667161
 },
 "sent": [
 {
@@ -5965,11 +5964,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 67,
-"triages": 39,
-"last_triage": 1797439876.070823,
+"summaries": 68,
+"triages": 40,
+"last_triage": 1797441197.9583864,
 "debug": [
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל \"כמו עם סר אלכס פרגוסון\": הרעיון המפתיע ש",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירו",
@@ -5998,6 +5996,7 @@
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים אירחה את ילדי מרכז החי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל \"חשבתי ברצינות שאלמוג כהן הובהל לבית חולי"
 ]
 }
