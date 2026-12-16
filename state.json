@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"426a04dddfd4217b": 1796860116.1065032,
-"692c4858b74b0eff": 1796860116.1065066,
-"46ee1b721e9eb144": 1796860122.8478947,
 "ef632d70e34bf6df": 1796860730.563341,
 "7a1e3c870c0457f8": 1796860730.7846596,
 "6ff94e333fb2c43f": 1796860730.784664,
@@ -5650,7 +5647,12 @@
 "ed08e7b0e22f37cd": 1797463669.5508564,
 "047c6220ac357dc7": 1797464295.4085395,
 "f66574284e67bb4b": 1797464299.1471345,
-"27ccdf9c594066d1": 1797464299.1471367
+"27ccdf9c594066d1": 1797464299.1471367,
+"184b0cdfd4ad1d5e": 1797464927.9111073,
+"282ff5f0d54dbdc4": 1797464927.9111104,
+"34040665579e32bf": 1797464927.9111135,
+"f7b72d8c6d6c18a0": 1797464933.6637878,
+"194d6518d4f6f0de": 1797464955.3005846
 },
 "sent": [
 {
@@ -6033,12 +6035,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 90,
+"summaries": 92,
 "triages": 57,
 "last_triage": 1797464295.4081368,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל קפטן בית\"ר ירושלים לשעבר חרץ את גורל הקבו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"מנהיג טבעי\": כוכב ארסנל האריך חוזה ע",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בית\"ר ירושלים אירחה את ילדי מרכז החירום שוסטרמן עו",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים אירחה את ילדי מרכז החי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
@@ -6066,6 +6066,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג? עודכ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | \"אני אומר את זה מידיעה - מכבי תל אביב תתחזק משמעות",
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ילדים ייכנסו חינם: הפועל ירושלים רוצה לנצח לראשונה"
+"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ילדים ייכנסו חינם: הפועל ירושלים רוצה לנצח לראשונה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"הולאנד שחקן מהטופ, ושחקנים מהטופ צריכים לשחק בברצ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בפעם השנייה ברצף: פ.ס.ז׳ זכתה בגביע הבין יבשתי"
 ]
 }
