@@ -1,18 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0c823119f73dd3fd": 1796806282.0517428,
-"2d3b9ed024664177": 1796806282.0518286,
-"06a2563f6d6a7ffb": 1796806282.2977214,
-"e162f171e3d43e98": 1796806896.1660042,
-"85a53947c3836372": 1796806896.1660066,
-"c96b27fe40afc566": 1796806896.403601,
-"2fb7a4d24cb3da32": 1796806896.403605,
-"83917e284541b65a": 1796806902.5044267,
-"5acf2f4fb3bed9da": 1796806902.5044303,
-"7d6f9aaf5983850b": 1796806902.504431,
-"11f9c835ed30bd25": 1796806902.5044317,
-"b5c53c99152a961e": 1796806902.5044343,
 "7cabab72c5b66ba1": 1796807530.4904678,
 "ddae70cfdc719ddd": 1796807530.490475,
 "92c5d9cf9c3a8932": 1796807530.7295265,
@@ -5699,7 +5687,15 @@
 "0b2ebcba5b433e53": 1797410399.8529468,
 "96b2c088d683db25": 1797411028.947239,
 "45945e983168e0d9": 1797411029.0363183,
-"fef4646e3bf49418": 1797411029.0363207
+"fef4646e3bf49418": 1797411029.0363207,
+"f69f59295e17a684": 1797411638.066551,
+"6933f70f25d14247": 1797411638.1589298,
+"df675757f32db47e": 1797411639.2465549,
+"4ce99907f960d961": 1797411639.246557,
+"e6d855c997d7905d": 1797411639.2465582,
+"c6a11474ce53285e": 1797411639.2465599,
+"cba0f0c357add1cb": 1797411660.971359,
+"61f305afd927f4fb": 1797411683.0401862
 },
 "sent": [
 {
@@ -6001,12 +5997,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 35,
-"triages": 17,
-"last_triage": 1797410398.6778703,
+"summaries": 37,
+"triages": 18,
+"last_triage": 1797411638.0662007,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Daños colaterales",
-"verdict: relevant=False sport=basketball team=None tier=3 dup=None partial=False | Xavier Bosch: me ha gustado y no me ha gustado",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | צפו בתקציר בספרד הצהירו: אוריין גורן יכול לשבור את",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים אוריין גורן לאחר הבכורה: \"מדה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"תודה על קבלת הפנים החמה\": העקיצה של אדיימי",
@@ -6034,6 +6028,8 @@
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | “Gabriel Jesus lleva nueve goles, ¿te gustaría dar",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בדרך לריאל מדריד? דיווח: באיירן מינכן",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל בית\"ר ירושלים בדרך לעסקה היקרה בתולדותיה?",
-"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל תאבד שחקנים? החשש הגדול בעירוני טבריה לקר"
+"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל תאבד שחקנים? החשש הגדול בעירוני טבריה לקר",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית בספרד הצהירו: אוריין גורן י",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא"
 ]
 }
