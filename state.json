@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c52c3513c0f4ae9b": 1796833160.867598,
-"6df1f215080cac3f": 1796833160.8676019,
-"2402a96ac713dfe1": 1796833160.8676035,
-"eeaee70d624eb542": 1796833160.867606,
-"de4dc423ae54cf55": 1796833160.8676069,
 "3ffabd89fc5197a1": 1796833799.539525,
 "f5a0f86547bbd1c0": 1796833799.5395296,
 "d33fa61ca80aeae2": 1796833799.5395315,
@@ -5649,7 +5644,10 @@
 "703cf6aa8f8db571": 1797437324.5483465,
 "ad00fb8513f45497": 1797437324.5483472,
 "3582289233574d8b": 1797437324.5483484,
-"f8dee1fc83144163": 1797437324.5483491
+"f8dee1fc83144163": 1797437324.5483491,
+"41798038526dfcd6": 1797437958.3356776,
+"b3d0cdc352aa7024": 1797437964.3522148,
+"d42fde0a4e9f201f": 1797437985.9550247
 },
 "sent": [
 {
@@ -5978,12 +5976,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 63,
+"summaries": 65,
 "triages": 38,
 "last_triage": 1797437319.6433346,
 "debug": [
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל בית\"ר ירושלים בדרך לעסקה היקרה בתולדותיה?",
-"verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל תאבד שחקנים? החשש הגדול בעירוני טבריה לקר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית בספרד הצהירו: אוריין גורן י",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
@@ -6011,6 +6007,8 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | כדורגל עולמי חתם לשלוש שנים, שיחק רק פעם אחת: העונ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל קפטן בית\"ר ירושלים לשעבר חרץ את גורל הקבו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"מנהיג טבעי\": כוכב ארסנל האריך חוזה ע",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בית\"ר ירושלים אירחה את ילדי מרכז החירום שוסטרמן עו"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בית\"ר ירושלים אירחה את ילדי מרכז החירום שוסטרמן עו",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים אירחה את ילדי מרכז החי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה"
 ]
 }
