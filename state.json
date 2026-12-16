@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"287a68075af3f88a": 1796824401.7293687,
-"d7bb37f9316e47ba": 1796824401.7293704,
 "4d00c6cf3ecd44b8": 1796825030.675195,
 "0b199a56351e90a1": 1796825030.6752312,
 "cb68a3340ea84f60": 1796825030.8446689,
@@ -5633,7 +5631,12 @@
 "b212540bb989f404": 1797428940.126656,
 "65e55be1adbbf794": 1797428940.1266575,
 "ad5dbdf0eef31bcf": 1797428940.1266582,
-"740e49d7160ebd3e": 1797428940.1266615
+"740e49d7160ebd3e": 1797428940.1266615,
+"2762a7f6f0ab435a": 1797429557.0906892,
+"eeafca262c8e0275": 1797429557.0906928,
+"6001d1ba6bb38a8b": 1797429560.657298,
+"85abd37f718bebcd": 1797429560.6573002,
+"d209976ed1322cd8": 1797429582.5216544
 },
 "sent": [
 {
@@ -5962,11 +5965,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 53,
-"triages": 31,
-"last_triage": 1797428259.2327504,
+"summaries": 54,
+"triages": 32,
+"last_triage": 1797429556.8820405,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | בתקשורת המקומית התלהבו מיכולת מפתיעה של הישראלי: \"",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל מדריד תחת חשד: קיבלה סיוע בלתי חוקי מהמדינה ב",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | כדורגל ישראלי מעבר מפתיע על הפרק: שחקן הפועל באר ש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | צפו בתקציר \"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגי",
@@ -5995,6 +5997,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעללי מייסון גרינווד במארסיי נחשפים: \"אפס כבוד למו",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | המטרה המרכזית של בני סכנין: מעוניינת בחלוץ טבריה ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | זלאטן איברהימוביץ' חשף את הקעקוע הענק על ישבנו והו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מאמן הכוכב האדום הטיל וטו: אבו פאני לא יעזוב בינוא"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | מאמן הכוכב האדום הטיל וטו: אבו פאני לא יעזוב בינוא",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 22:00, ספורט4 כדורגל עולמי צ'ק פתוח ויורש מפתיע לד"
 ]
 }
