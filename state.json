@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2cc9df4919fc8cf2": 1796781668.8954382,
-"65dd406bb9864870": 1796781689.6882384,
-"d391bf386651c164": 1796782324.3178759,
 "9d9a5f3a2fa27f83": 1796782327.7152195,
 "0a6fc8f8621344ca": 1796782941.9419963,
 "85a5ad4f76d0bc07": 1796782966.9471047,
@@ -5697,7 +5694,18 @@
 "579f2cd6efb0181b": 1797386308.3208778,
 "753fed21b11a1657": 1797386328.5296478,
 "b72855d63a44fbfb": 1797386348.6898997,
-"597a9ab95f24f7f4": 1797386369.0680432
+"597a9ab95f24f7f4": 1797386369.0680432,
+"e3c87c12c68f248a": 1797386975.9434502,
+"b18cd6a360f1bb4b": 1797386975.943475,
+"74a9e44a974004a5": 1797386975.943476,
+"b1ddb7347f7ddb5f": 1797386977.8674917,
+"eb3ea5236db7011b": 1797386998.0875804,
+"1f4c597eb8400a04": 1797387018.3552396,
+"84bd9c8bb8e6df96": 1797387038.6821501,
+"e07cb3b20adf3986": 1797387058.9906783,
+"ac43998a859b1778": 1797387079.2342331,
+"90ba4e91f9a8bbe1": 1797387100.442077,
+"e5dea12cd626abab": 1797387125.9568238
 },
 "sent": [
 {
@@ -6062,11 +6070,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 3,
+"summaries": 4,
 "triages": 5,
 "last_triage": 1797385448.3865952,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי 60 מיליון יורו על הפרק: מנצ'סטר יוניי",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ארלינג הולאנד הבהיר לברצלונה שהוא רוצה להגיע, בארס",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רביעי, ספורט4 ליגה ספרדית יעזוב את אתלטיקו מדריד? ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח בספרד: אחד החלוצים הלוהטים באיר",
@@ -6095,6 +6102,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האוטובוס של שחקני ברצלונה הותקף בסראגוסה, חלונות נ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר בן ה-17 עלה לבכורה רשמית בברצלונה. ההסבר לבחי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | אחרי הבכורה של גורן, הנשיא החמיא לאקדמיה: \"יש שם ש",
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | היהלום של ברצלונה התרגש לאחר הבכורה: \"מאושר מאוד. "
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | היהלום של ברצלונה התרגש לאחר הבכורה: \"מאושר מאוד. ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הקשר הצעיר ערך את הבכורה הרשמית בבארסה וזכה למחמאו"
 ]
 }
