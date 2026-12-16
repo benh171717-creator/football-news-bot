@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ec9c1a81d32777a4": 1796808776.115033,
-"4cb2ffd67b3086c8": 1796808776.115071,
-"21a7705d2d4e5c40": 1796808776.115187,
 "98e4507bc803042d": 1796809389.094854,
 "d6cf8ced71b5ce0b": 1796809389.0948575,
 "4d35a09fddd56bb6": 1796809389.0948582,
@@ -5688,7 +5685,8 @@
 "4ecf5832b308bf81": 1797412314.4151483,
 "558f43f04e61914f": 1797412314.5126662,
 "8d017e03c014de2b": 1797412925.4883907,
-"18afa090e5e67bf7": 1797412947.0191004
+"18afa090e5e67bf7": 1797412947.0191004,
+"2d0b9fc0d0204d45": 1797413577.3597124
 },
 "sent": [
 {
@@ -5990,11 +5988,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 38,
+"summaries": 39,
 "triages": 19,
 "last_triage": 1797412924.0317616,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים אוריין גורן לאחר הבכורה: \"מדה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"תודה על קבלת הפנים החמה\": העקיצה של אדיימי",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | \"קאנסלו אמר לי שהוא מצטער, אצטרך לדבר איתו\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות סערת אמבפה: ריאל מדריד שלחה נציגים לסין",
@@ -6023,6 +6020,7 @@
 "verdict: relevant=True sport=football team=עירוני טבריה tier=2 dup=None partial=False | ליגת העל תאבד שחקנים? החשש הגדול בעירוני טבריה לקר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית בספרד הצהירו: אוריין גורן י",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו לשבוע הבא",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל בית\"ר נגד הסדר של הפחתת נקודה ודורשת להחמ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הדיונים של בית\"ר ירושלים והפועל ת\"א נדחו "
 ]
 }
