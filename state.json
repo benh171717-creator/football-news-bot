@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4c929d892deb51fa": 1796793128.3786466,
-"285c1e0c11a5c8a4": 1796793128.378821,
-"0b4e32dbfaa485b0": 1796793133.359914,
-"be21809ba1bb04fd": 1796793133.359922,
 "1de3302077f8582b": 1796793771.1857476,
 "d3402013016094bd": 1796793771.4195697,
 "32ebc105236cb017": 1796793771.458608,
@@ -5717,7 +5713,16 @@
 "537220328c4b2e2a": 1797397488.9813645,
 "dc342728945d56eb": 1797397510.3106525,
 "b13234a5d7017904": 1797397531.0040498,
-"814e693ff98b8441": 1797397553.0375023
+"814e693ff98b8441": 1797397553.0375023,
+"2c43854f9af9242b": 1797398166.6961617,
+"650475caf14b6edd": 1797398166.6963098,
+"33c6863b4a12e6e6": 1797398166.6963115,
+"c0fa0bb4690569bc": 1797398166.7372303,
+"ef54c5857e3143ff": 1797398166.7372322,
+"caaf6487645dc2aa": 1797398167.478489,
+"dacba8d9a56cf4db": 1797398189.185912,
+"2f266bbe501d1b56": 1797398210.9672577,
+"2bb6ffef55c787a5": 1797398231.706
 },
 "sent": [
 {
@@ -6073,13 +6078,10 @@
 }
 ],
 "day": "2026-12-16",
-"summaries": 16,
-"triages": 8,
-"last_triage": 1797396749.4841974,
+"summaries": 19,
+"triages": 9,
+"last_triage": 1797398166.6960433,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי חיפה tier=3 dup=None partial=False | ליגת העל אקס מכבי חיפה: \"נובאקוביץ' חלש. אני חד מש",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים יותר מענאן חלאילי: באנגליה בטוחים - השוו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים מהפך אדיר: בהולנד הודו - \"בקיץ חשבו שצרי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית כוכב העבר של מנצ'סטר יונייטד הדהים: \"א",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מכבי תל אביב ומטה אשר מוכנות לקלאסיקו",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי מאמן בליגת העל \"מתאבד\" על אליאל פרץ:",
@@ -6106,6 +6108,9 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו באירוע אחרי הופעת הענק: קאנסלו יורחק משני משחק",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Actitud y mayor calidad",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | PSG - Sundowns : sur quelle chaîne TV et à quelle ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"קשר עם כישרון מטורף\": בספרד מפרגנים לאוריין גורן "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"קשר עם כישרון מטורף\": בספרד מפרגנים לאוריין גורן ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"רמת השנאה כלפי אוריין גו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | גורן אחרי הבכורה: \"מדהים שמשווים אותי לשמות האלה\" ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El ex del Barça que acusó al Madrid de 'piscinero'"
 ]
 }
