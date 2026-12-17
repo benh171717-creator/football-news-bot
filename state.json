@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6757bf455e60bc55": 1796886949.7446668,
-"8f3396b5dfd9e1da": 1796886949.9594412,
-"20886b18ce9f3e56": 1796886949.9594436,
-"892f3147caf196c0": 1796886949.959444,
-"ca06b84a88a4e4fc": 1796886949.9594462,
-"481101d6e4230483": 1796886949.9594467,
 "f76613889174820c": 1796887560.7870598,
 "941a9e51659a5da0": 1796887560.787146,
 "4c94edfb1e65e10f": 1796887560.9972935,
@@ -5738,18 +5732,14 @@
 "d800ba304ecc39a6": 1797491540.835573,
 "5da078fc687b07c2": 1797491542.693228,
 "1da298e92672d771": 1797491564.6276991,
-"583ff0081cf59d10": 1797491585.5262582
+"583ff0081cf59d10": 1797491585.5262582,
+"aaf8a5aa374a3f9f": 1797492193.4471562,
+"88b79722e8409318": 1797492193.4471657,
+"637741fa4a685f4c": 1797492193.4916081,
+"90eb0d964ef35e4b": 1797492216.1380138,
+"d2c2d6d044614d8e": 1797492237.0987382
 },
 "sent": [
-{
-"ts": 1797319062.951095,
-"title": "גדי ברומר מדבר על טקס שחקני העבר והעתיד של מכבי תל אביב",
-"orig": "ליגת העל בכיר במכבי תל אביב על היהלום הצעיר: \"צריך להיות מאוד מוכשר כדי לבוגרת\" 15.12.26",
-"team": "maccabi_tel_aviv",
-"url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2023094/",
-"summary": "גדי ברומר, שחקן העבר של מכבי תל אביב וכיום המנהל המקצועי של אקדמיית הנוער, הופיע בתוכנית הספורט של 103FM והביע את התרגשותו מהטקס שנערך לכבוד שחקני העבר של המועדון לפני המשחק מול הפועל ירושלים. הוא ציין את ההתרגשות שהייתה לו כזמן שהמועדון חוגג את 120 שנות היותו. ברומר הדגיש את חשיבות השילוב של שחקנים צעירים בקבוצה הבוגרת והאמונה ביכולת של קבוצת הנוער להתמודד עם ברצלונה בליגת האלופות. הוא ציין כי התהליך הדרגתי של העלאת שחקנים מהנוער לקבוצה הראשונה מתבצע במקצועיות, ושיש כבר שחקנים שמגיעים למועדון הבוגרים. בנוסף, הוא התייחס למעורבותו של קני מילר בקבוצת הנוער ולשינויים במערך המקצועי. המוקד של הראיון היה על ההצלחה של קבוצת הנוער וההזדמנויות שמציעה למועדון הבוגרים. אין דיווחים על תוצאות משחקים או שינויים רשמיים במועדון.",
-"message": "⚪ שולי · 💬 ציטוט · מכבי תל אביב · 🗞 דיווח\n\n<b>גדי ברומר מדבר על טקס שחקני העבר והעתיד של מכבי תל אביב</b>\n\nגדי ברומר, שחקן העבר של מכבי תל אביב וכיום המנהל המקצועי של אקדמיית הנוער, הופיע בתוכנית הספורט של 103FM והביע את התרגשותו מהטקס שנערך לכבוד שחקני העבר של המועדון לפני המשחק מול הפועל ירושלים. הוא ציין את ההתרגשות שהייתה לו כזמן שהמועדון חוגג את 120 שנות היותו. ברומר הדגיש את חשיבות השילוב של שחקנים צעירים בקבוצה הבוגרת והאמונה ביכולת של קבוצת הנוער להתמודד עם ברצלונה בליגת האלופות. הוא ציין כי התהליך הדרגתי של העלאת שחקנים מהנוער לקבוצה הראשונה מתבצע במקצועיות, ושיש כבר שחקנים שמגיעים למועדון הבוגרים. בנוסף, הוא התייחס למעורבותו של קני מילר בקבוצת הנוער ולשינויים במערך המקצועי. המוקד של הראיון היה על ההצלחה של קבוצת הנוער וההזדמנויות שמציעה למועדון הבוגרים. אין דיווחים על תוצאות משחקים או שינויים רשמיים במועדון.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2023094/\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797332436.0955698,
 "title": "איתן אזולאי הופך לפנים של מכבי חיפה לאחר שער מרגש ברמת גן",
@@ -6103,12 +6093,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 30,
-"triages": 8,
-"last_triage": 1797490867.7820225,
+"summaries": 32,
+"triages": 9,
+"last_triage": 1797492193.4467728,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רביעייה באתלטיקו מדריד, דו-קרב פנדלים בגביע האיטלק",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Why Arsenal & Man City enter play-offs without fea",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד ניתחו: המעלה הגדולה ביותר של אוריין גורן בכת",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=1 dup=None partial=False | אלכסיס סרנה נותח, יחל בשיקום בעוד עשרה ימים הקשר ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Con Haaland, como con Rodri",
@@ -6136,6 +6124,8 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall olímpico, Maragall culé y Verano del 92",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 07:05 צפו עכשיו ליגת העל איציק זוהר חשף לאן הוא נע",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | \"תתרחק!\": פרשת מין חמורה מטלטלת את קבוצתו של מנור ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Luis Enrique refuse de se comparer à Ancelot"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Luis Enrique refuse de se comparer à Ancelot",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | עירוני טבריה העבירה כספים לשחקנים ואנשי הצוות",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Can Palmer salvage his season with Chelsea?"
 ]
 }
