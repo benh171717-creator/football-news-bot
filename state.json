@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a227b4c1ace9c273": 1796882582.4647646,
-"50ea8ac6d8d56514": 1796882582.4648433,
-"773bb4472803f591": 1796882582.6644852,
-"6933255a9e6d4496": 1796882588.3467064,
 "736067d3a8c1e893": 1796883215.6995142,
 "1511ac6d6cd37945": 1796883828.2659192,
 "4c4317390ee98e22": 1796883828.2660136,
@@ -5731,18 +5727,14 @@
 "9baa87251f3a9f02": 1797486965.4628978,
 "63b781f17338ccb6": 1797486966.1819527,
 "8b4b9ee8e1054cb9": 1797486966.1819553,
-"be315d866ce56f28": 1797486988.1254
+"be315d866ce56f28": 1797486988.1254,
+"11d381683867459e": 1797487596.7132175,
+"0b092ff36f3e6dda": 1797487618.3182456,
+"4daf93ca7afab297": 1797487639.507318,
+"94ab6334e77736fa": 1797487660.5312483,
+"5773ae90c62f8f34": 1797487682.7376223
 },
 "sent": [
-{
-"ts": 1797314602.1793098,
-"title": "הפועל תל אביב כועסת אחרי הפסד 1:0 לבית\"ר",
-"orig": "צפו בתקציר ליגת העל \"על סף אסון\": בהפועל ת\"א זועמים אחרי האירועים בטדי ומשגרים אזהרה חריפה 15.12.26",
-"team": "hapoel_tel_aviv",
-"url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2023144/",
-"summary": "הפועל תל אביב סיימה את משחקה מול בית\"ר ירושלים באובדן 1:0, תוך כדי אירועים חריגים ביציעים ובדשא. שופטי המסך הוציאו לצ'יקו כרטיס אדום, והמשחק נמשך באווירה מתוחה. המנהיגים של הפועל התייחסו לאירועים, תוך דגש על האחריות של המועדון והצורך להבטיח ביטחון. למרות ההפסד, שחקני הפועל ציינו כי האווירה בטדי דחפה את בית\"ר והם צריכים לשחק חכם יותר. אליניב ברדה הביע כעס על חוסר התאמה בתכנית המשחק והציין כי חוסר החיסרון המספרי לאחר ההרחקה השפיע על ההגנה. האירוע ימשיך להיות נושא לדיון במועדון והמשטרה תמשיך לבדוק את האירועים.",
-"message": "🟡 בינוני · ⚽ תוצאה · הפועל תל אביב · 🗞 דיווח\n\n<b>הפועל תל אביב כועסת אחרי הפסד 1:0 לבית&quot;ר</b>\n\nהפועל תל אביב סיימה את משחקה מול בית&quot;ר ירושלים באובדן 1:0, תוך כדי אירועים חריגים ביציעים ובדשא. שופטי המסך הוציאו לצ&#x27;יקו כרטיס אדום, והמשחק נמשך באווירה מתוחה. המנהיגים של הפועל התייחסו לאירועים, תוך דגש על האחריות של המועדון והצורך להבטיח ביטחון. למרות ההפסד, שחקני הפועל ציינו כי האווירה בטדי דחפה את בית&quot;ר והם צריכים לשחק חכם יותר. אליניב ברדה הביע כעס על חוסר התאמה בתכנית המשחק והציין כי חוסר החיסרון המספרי לאחר ההרחקה השפיע על ההגנה. האירוע ימשיך להיות נושא לדיון במועדון והמשטרה תמשיך לבדוק את האירועים.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2023144/\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797319062.951095,
 "title": "גדי ברומר מדבר על טקס שחקני העבר והעתיד של מכבי תל אביב",
@@ -6066,18 +6058,22 @@
 "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573663",
 "summary": "הפועל חיפה סופרת שני הפסדים רצופים – דרבי מול מכבי חיפה והפועל באר שבע בטרנר – ומצפה לשינוי במגרש החוץ. הקשר עומר שרעבי ייעדר את המשחק מול הפועל תל אביב, שכן הוא סובל מקרע בשריר הירך האחורי, הפציעה השלישית שלו העונה. בנוסף, לירן רוטמן ושיקאנה דיאקיטה גם הם פצועים. דור מלול ואיבן קריצ'אק צפויים לחזור לסגל. במועדון הביעו מאוכזבים מהתצוגה מול הפועל באר שבע, והדגישו את הצורך בגישה יותר מחויבת. הפועל חיפה מתכננת להתארגן מחדש לפני המשחק הבא.\n",
 "message": "🟡 בינוני · 🏥 פציעה · הפועל חיפה · 🗞 דיווח\n\n<b>הפועל חיפה ייעדר ווהיב חביבאללה מול הפועל תל אביב</b>\n\nהפועל חיפה סופרת שני הפסדים רצופים – דרבי מול מכבי חיפה והפועל באר שבע בטרנר – ומצפה לשינוי במגרש החוץ. הקשר עומר שרעבי ייעדר את המשחק מול הפועל תל אביב, שכן הוא סובל מקרע בשריר הירך האחורי, הפציעה השלישית שלו העונה. בנוסף, לירן רוטמן ושיקאנה דיאקיטה גם הם פצועים. דור מלול ואיבן קריצ&#x27;אק צפויים לחזור לסגל. במועדון הביעו מאוכזבים מהתצוגה מול הפועל באר שבע, והדגישו את הצורך בגישה יותר מחויבת. הפועל חיפה מתכננת להתארגן מחדש לפני המשחק הבא.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=573663\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797487661.483018,
+"title": "בארסה: פגיעה באוטובוס בזארagoza",
+"orig": "Demasiadas piedras en los buses y el agravio de las gafas",
+"team": "barcelona",
+"url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263891/demasiadas-piedras-buses-agravio-gafas.html",
+"summary": "בזארagoza, אוטובוס של קבוצת ברצלונה הגיע למגרש האיברקאהה ונתקל ברצף של פגיעות – קופסאות, אבנים ופריטים אחרים שפרצו את החלון הקדמי. התמונות התפשטו ברשתות החברתיות והתקבלו תגובות שליליות מהעיתונות המקומית והבינלאומית. המנהיגים של ברצלונה הביעו התנגדות חדה למקרה, והדגישו את הצורך במניעת התנהגות כזו. דומה למקרה שהתרחש באוטובוס של אטלטיקו מדריד, כאשר גם הוא נתקף באבנים במהלך טיול ל-Camp Nou. בנוסף, במהלך המשחק האחרון בין ברצלונה למדריד, שופט קוינטרו גונזález פסק כרטיס אדום ל-Cancelo בעקבות גישה לא תקינה. המקרה עורר דיון על מידת הענישה והצורך בשקיפות. ברצלונה מבקשת להבטיח שהאירוע לא יחזור על עצמו.\n",
+"message": "⚪ שולי · ⚽ חדשות · ברצלונה · 🗞 דיווח\n\n<b>בארסה: פגיעה באוטובוס בזארagoza</b>\n\nבזארagoza, אוטובוס של קבוצת ברצלונה הגיע למגרש האיברקאהה ונתקל ברצף של פגיעות – קופסאות, אבנים ופריטים אחרים שפרצו את החלון הקדמי. התמונות התפשטו ברשתות החברתיות והתקבלו תגובות שליליות מהעיתונות המקומית והבינלאומית. המנהיגים של ברצלונה הביעו התנגדות חדה למקרה, והדגישו את הצורך במניעת התנהגות כזו. דומה למקרה שהתרחש באוטובוס של אטלטיקו מדריד, כאשר גם הוא נתקף באבנים במהלך טיול ל-Camp Nou. בנוסף, במהלך המשחק האחרון בין ברצלונה למדריד, שופט קוינטרו גונזález פסק כרטיס אדום ל-Cancelo בעקבות גישה לא תקינה. המקרה עורר דיון על מידת הענישה והצורך בשקיפות. ברצלונה מבקשת להבטיח שהאירוע לא יחזור על עצמו.\n\n📰 לפי Mundo Deportivo · <a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263891/demasiadas-piedras-buses-agravio-gafas.html\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-17",
-"summaries": 15,
+"summaries": 20,
 "triages": 5,
 "last_triage": 1797486965.4207182,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים פעיל קטלאני הפתיע והגן על אוריין גורן: \"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מעבר ענק על הפרק? אוסקר גלוך סומן כ\"התאמה מושלמת\" ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים למה אוסקר גלוך כבר לא משחק בקישור? ההסבר",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אלמוג כהן לא קיבל קרדיט? אקס בית\"ר הפתיע:",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | סתיו למקין חשף: ניסיתי להביא את שחקן הפועל באר שבע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני גילה: \"אני אומר מידיעה, מכבי תל ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
@@ -6102,6 +6098,11 @@
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפציעות לא מרפות מבית\"ר ירושלים: מתי יחזר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Siempre que hemos pedido ayuda al Real Madrid, no",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"On a l'impression que ce n'est plus un joueur du ",
-"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | קשר הפועל חיפה ייעדר גם מול הפועל ת\"א. וגם: השחקני"
+"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | קשר הפועל חיפה ייעדר גם מול הפועל ת\"א. וגם: השחקני",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Sexta derrota europea seguida con un Sekulic muy p",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Adeyemi toma el testigo del lesionado Lamine",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Gabriel Jesus del Barça mejora al de City y Ars",
+"verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | Demasiadas piedras en los buses y el agravio de la",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord"
 ]
 }
