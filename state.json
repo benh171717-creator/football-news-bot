@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3f16b7a748959932": 1796937230.3745494,
-"838bb40d3be9c6a6": 1796937230.374562,
-"54f2c0ea77a16ab2": 1796937230.5125391,
-"aff1558cc328a14e": 1796937230.512542,
-"4156c8a8e7efd23b": 1796937230.5125434,
 "67b041b444e193aa": 1796937845.6685677,
 "6f7dbddc6c387a72": 1796937845.668569,
 "fecc1d0354f2594e": 1796937845.8052092,
@@ -5565,7 +5560,20 @@
 "2de4464bba8f04a2": 1797541415.3418503,
 "7937abbc3f107d10": 1797541415.5962322,
 "cdeecdfdfda14b90": 1797541415.5962362,
-"fc9cafd101461682": 1797541415.5962384
+"fc9cafd101461682": 1797541415.5962384,
+"6db3f5f4325baa9b": 1797542033.909903,
+"a76660bce4c2853d": 1797542033.9100246,
+"a4d48d9e0ed09123": 1797542033.9100451,
+"7ecd87f52aa0d879": 1797542033.9100459,
+"8a505e550c395796": 1797542034.1615014,
+"db338960756598a7": 1797542034.1615074,
+"6de83006563115d5": 1797542034.1615086,
+"9286cd14f78ef581": 1797542039.4854774,
+"bfa12cf8ae0e97e1": 1797542039.4854794,
+"14b60692159cca3e": 1797542039.485481,
+"c8a876ce2c9f6322": 1797542039.485482,
+"9e9224297b74d9c2": 1797542039.485483,
+"c90a24a9c5613d9b": 1797542061.6432436
 },
 "sent": [
 {
@@ -5903,11 +5911,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 75,
-"triages": 47,
-"last_triage": 1797540775.9613678,
+"summaries": 76,
+"triages": 48,
+"last_triage": 1797542033.9097178,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: הכוכב הדועך של מנצ'סטר יונייטד",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' קורא להוריד להפועל תל אביב ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דרמטי: בעלי מנצ'סטר סיטי עשוי להידרש ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט4 ליגת העל הפועל תל אביב",
@@ -5936,6 +5943,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | הולאנד התחפש לסנטה קלאוס והותיר אוהד יונייטד בהלם ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית מכה ובשורה: העונש שספגה מארסיי וההחלטה",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל רוני לוי התייחס לתדמית של מכב",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה בדרך לזעזוע ענק? \"אם הוא מפסיד "
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה בדרך לזעזוע ענק? \"אם הוא מפסיד ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי שחקן ריאל מדריד למנצ'סטר יונייטד בינו"
 ]
 }
