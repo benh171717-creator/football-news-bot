@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"431087a6d151a04f": 1796876913.7815907,
 "80d25c4b29c8d172": 1796877543.3730042,
 "2641be94a19a1384": 1796877543.3730724,
 "6eec6dae81b60db5": 1796877543.3731215,
@@ -5733,7 +5732,9 @@
 "ad63ea660188a6b7": 1797476268.8404076,
 "07b5dd9c8815702b": 1797476268.9739745,
 "8edc21fb187eacef": 1797477504.781627,
-"7da2f62b1759ea0a": 1797479944.6883755
+"7da2f62b1759ea0a": 1797479944.6883755,
+"2669fcded06a6b25": 1797481775.8215435,
+"3548df1da4e100d8": 1797481797.344528
 },
 "sent": [
 {
@@ -6108,8 +6109,8 @@
 ],
 "day": "2026-12-17",
 "summaries": 2,
-"triages": 0,
-"last_triage": 1797465584.079708,
+"triages": 1,
+"last_triage": 1797481775.7814722,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
