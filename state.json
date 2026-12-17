@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"289df6462304172d": 1796900154.8629081,
-"7727995cc0c4fe57": 1796900154.8630197,
-"1e8a53e16c81495f": 1796900154.863036,
-"7419487efaf71f22": 1796900154.863057,
-"2209d498016b050e": 1796900154.863079,
-"9670b5e5565edef1": 1796900155.1149597,
-"24aa938cd7b3a06e": 1796900161.6947334,
-"43f7881f6eaca84f": 1796900161.6947386,
 "eb9c5331d517b237": 1796900796.8194342,
 "90772c0c0f691411": 1796900796.8195245,
 "ff24e864c4c156c4": 1796900796.8195257,
@@ -5647,7 +5639,17 @@
 "965961fc17099bd8": 1797504446.0035834,
 "68b14d4a0218dbbb": 1797504446.0035841,
 "62fc6f5518e1d55f": 1797504446.1229167,
-"44e47aa6a5d63c77": 1797504446.1822155
+"44e47aa6a5d63c77": 1797504446.1822155,
+"7da11af81ec9d58d": 1797505060.686539,
+"91e2034669d84a7a": 1797505060.6865444,
+"c3eccde61ed66289": 1797505060.6865458,
+"ee2a87aa0d0f91d3": 1797505062.5041485,
+"c2f6754fe168fc19": 1797505062.5041506,
+"0c234a47b5ba4082": 1797505062.5041513,
+"427ff43905dd085a": 1797505062.5041528,
+"dce2f29c89ba7e9c": 1797505062.5041533,
+"6d37b178467c805c": 1797505062.5041542,
+"e6721bd8f5a5e75c": 1797505084.3747768
 },
 "sent": [
 {
@@ -6039,11 +6041,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 46,
-"triages": 18,
-"last_triage": 1797503789.500052,
+"summaries": 47,
+"triages": 19,
+"last_triage": 1797505060.5596762,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Adeyemi toma el testigo del lesionado Lamine",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Gabriel Jesus del Barça mejora al de City y Ars",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | Demasiadas piedras en los buses y el agravio de la",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord",
@@ -6072,6 +6073,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי תאי עבד: \"כולם ראו שאחי הולך להוריד ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל ''זה עוד אחד מהגמרים שלנו'': בעירוני טברי",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל ההתלבטויות של קני מילר לקראת מכבי חיפה, ו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: הכוכב הדועך של מנצ'סטר יונייטד"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: הכוכב הדועך של מנצ'סטר יונייטד",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' קורא להוריד להפועל תל אביב "
 ]
 }
