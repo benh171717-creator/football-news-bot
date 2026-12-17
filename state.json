@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5ba6c839239bb0ee": 1796911505.21994,
-"0df1ef8528c1a794": 1796911505.2199435,
-"804580b5d97c4389": 1796911512.8540058,
-"45a4d461763c63c2": 1796911512.854008,
-"673802948a1f3264": 1796911512.8540108,
-"b317cd98cebf1d1b": 1796911512.8540113,
-"1e2e1aa093989fbf": 1796911512.854012,
-"3ed666cba05080b8": 1796911512.8540149,
-"1cf1129c6a7c8853": 1796911512.8540182,
-"e6f2be27b63a9568": 1796911512.8540199,
 "1246f4755928b5e7": 1796912146.1445014,
 "d17a1cc47a039d18": 1796912146.1445258,
 "cc345e33f6003fd5": 1796912146.1445653,
@@ -5627,7 +5617,11 @@
 "850bfb346c711900": 1797515238.525411,
 "0d0b1248c46fddb2": 1797515260.2829697,
 "c2ba127a824f3845": 1797515893.7919223,
-"8a69271c8130371c": 1797515893.791926
+"8a69271c8130371c": 1797515893.791926,
+"d6e141bc1c959203": 1797516510.2185063,
+"a2ff3e93edf47b71": 1797516514.2052994,
+"6d5be7d80d31d82d": 1797516514.2053013,
+"07713cc79ad133a9": 1797516536.1910925
 },
 "sent": [
 {
@@ -6019,11 +6013,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 54,
-"triages": 27,
-"last_triage": 1797515234.9459395,
+"summaries": 55,
+"triages": 28,
+"last_triage": 1797516510.0185313,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 'We moved our Christmas do' - now Cod Army aim to ",
 "verdict: relevant=True sport=football team=psg tier=2 dup=None partial=False | \"Il ne fait pas partie des 10 meilleurs en Europe\"",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall olímpico, Maragall culé y Verano del 92",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 07:05 צפו עכשיו ליגת העל איציק זוהר חשף לאן הוא נע",
@@ -6052,6 +6045,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ביתו של שחקן ברצלונה נפרץ בפעם השלישי",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | שישי, ספורט1 ליגת העל הפועל ירושלים מחכה לשערים: \"",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש"
 ]
 }
