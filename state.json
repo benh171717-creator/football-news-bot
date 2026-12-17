@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9eef3f4b1a93c2dd": 1796922810.137096,
-"a6965f393b5e5803": 1796922810.339958,
-"65a6006f52920cb3": 1796922810.3399634,
-"610edd9e6794a614": 1796922810.3399644,
-"86aab879ac64c34f": 1796922816.912656,
 "6ae6bb4283a90d07": 1796923448.104073,
 "325f410e7efed6c9": 1796923448.3099449,
 "a37a328eb5c99cb7": 1796923448.3099473,
@@ -5601,7 +5596,16 @@
 "cbff26e0f3c04f37": 1797526669.5923288,
 "398ff4572ab0304e": 1797526691.3651161,
 "a681c1e692104387": 1797527322.0948038,
-"9dc9b52946783f5f": 1797527322.0948079
+"9dc9b52946783f5f": 1797527322.0948079,
+"cc86202729cdadc6": 1797527937.6520019,
+"360800a5c4a50a66": 1797527937.6520066,
+"e3924fcc8ce35abb": 1797527943.3255806,
+"c6ef3734b0e86211": 1797527943.3255863,
+"48e58e427d393b2d": 1797527943.3255875,
+"e06f0cbff38b6f84": 1797527943.325588,
+"0bfc578ad84a7bec": 1797527943.3255885,
+"0bdec3c2cef95594": 1797527943.325589,
+"a5eb7d9b47b47c6a": 1797527965.104324
 },
 "sent": [
 {
@@ -5939,11 +5943,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 62,
-"triages": 36,
-"last_triage": 1797526664.051451,
+"summaries": 63,
+"triages": 37,
+"last_triage": 1797527937.3796568,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | מאמן אקס מכבי חיפה: הסנסציות המוזרות בספרד",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El presidente del Real Ávila desvela cuánto dinero",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני הפציר: \"אתה חותם על החוזה הזה, א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הגשם שהוביל לעצירת אימון וההתלבטות בכנף. הירוקים נ",
@@ -5972,6 +5975,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית תשבור שוב את שיא ההעברות בפרמיירליג? \""
 ]
 }
