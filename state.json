@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"afebdf6d2690a680": 1796902057.29694,
-"a4ba731497c8c19e": 1796902057.296952,
-"4b47a0bb52034c96": 1796902057.2969906,
-"33a80f9059eafe56": 1796902057.2970948,
-"93ea88f7cc51c58d": 1796902057.2970955,
-"a19233e911aac75c": 1796902057.297114,
-"17fba411ece67fbc": 1796902057.2971346,
-"ecaf24f6bec11232": 1796902057.2971969,
-"5a7c1c34e0453eee": 1796902057.5370414,
-"819d75637fbf3839": 1796902057.5370445,
-"97baa261f55f1fe9": 1796902057.5926993,
 "6029b2f7758a3802": 1796902675.5054677,
 "fc7815377c448066": 1796902675.5055225,
 "9c60c4134b85aeb7": 1796902675.5055237,
@@ -5641,7 +5630,10 @@
 "61fc8c217090f87c": 1797506331.185661,
 "ead924a9e7e1f62e": 1797506331.3202481,
 "e06cf43740124b41": 1797506333.2251394,
-"f80fd649cec26a85": 1797506333.2251422
+"f80fd649cec26a85": 1797506333.2251422,
+"2c62501e77d32450": 1797506966.600201,
+"ff8b74e509cf0b16": 1797506966.600205,
+"6bb5c2415e09a517": 1797506970.205042
 },
 "sent": [
 {
@@ -6024,11 +6016,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 47,
+"summaries": 48,
 "triages": 20,
 "last_triage": 1797506331.1852038,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Gabriel Jesus del Barça mejora al de City y Ars",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | Demasiadas piedras en los buses y el agravio de la",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חלאילי ספג ביקורת באנגליה: \"היה צריך לעשות הרבה יו",
@@ -6057,6 +6048,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל ''זה עוד אחד מהגמרים שלנו'': בעירוני טברי",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל ההתלבטויות של קני מילר לקראת מכבי חיפה, ו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: הכוכב הדועך של מנצ'סטר יונייטד",
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' קורא להוריד להפועל תל אביב "
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' קורא להוריד להפועל תל אביב ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דרמטי: בעלי מנצ'סטר סיטי עשוי להידרש "
 ]
 }
