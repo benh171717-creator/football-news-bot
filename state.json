@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"1511ac6d6cd37945": 1796883828.2659192,
-"4c4317390ee98e22": 1796883828.2660136,
-"b3d3e8f7b13e3008": 1796883828.4701831,
-"30e67a4967a67aff": 1796883833.326573,
 "c159d986c3c74ab1": 1796884460.5341785,
 "169a5c707036de93": 1796884460.7493277,
 "6a04338ab87f8f75": 1796884460.7493317,
@@ -5734,7 +5730,10 @@
 "5773ae90c62f8f34": 1797487682.7376223,
 "4350052314630a7a": 1797488294.2567682,
 "ae7805e4c38254a2": 1797488294.9107552,
-"a7f0ae86674a7b00": 1797488294.9107573
+"a7f0ae86674a7b00": 1797488294.9107573,
+"1b40ca3cd54aac69": 1797488905.4209056,
+"6579888b5eac633f": 1797488905.4209082,
+"04838613a3324b43": 1797488907.4511518
 },
 "sent": [
 {
@@ -6072,11 +6071,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 20,
+"summaries": 21,
 "triages": 6,
 "last_triage": 1797488294.2563882,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני גילה: \"אני אומר מידיעה, מכבי תל ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר",
@@ -6105,6 +6103,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Adeyemi toma el testigo del lesionado Lamine",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Gabriel Jesus del Barça mejora al de City y Ars",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | Demasiadas piedras en los buses y el agravio de la",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חלאילי ספג ביקורת באנגליה: \"היה צריך לעשות הרבה יו"
 ]
 }
