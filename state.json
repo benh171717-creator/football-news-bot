@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ee8f1c66b1620152": 1796944113.3028526,
-"7b6b68935dc8c098": 1796944113.302862,
-"03faa86e5926d164": 1796944113.3029208,
-"b5866d5dcbb09709": 1796944113.4244416,
 "0ce1db96017e5824": 1796944750.1871498,
 "100c29eae129f778": 1796944750.18717,
 "2fd76c49e318e519": 1796944750.3111057,
@@ -5585,7 +5581,13 @@
 "44aea08c5ead7c30": 1797548432.3240106,
 "e6dde213102f23ca": 1797548432.3240151,
 "0cb07232b2de3eb0": 1797548432.3240166,
-"004c3ae2346681c8": 1797548437.8304248
+"004c3ae2346681c8": 1797548437.8304248,
+"69d0adddff86b3f6": 1797549071.2676146,
+"57c925346de20f0b": 1797549071.2676167,
+"4d78c3f33a9127fb": 1797549071.510019,
+"21db449781db4154": 1797549071.5100243,
+"41e1ad1b7fcdb66b": 1797549071.510025,
+"5bfa2f0e9305a233": 1797549077.3299477
 },
 "sent": [
 {
@@ -5932,11 +5934,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 80,
+"summaries": 81,
 "triages": 53,
 "last_triage": 1797548432.0780675,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ביתו של שחקן ברצלונה נפרץ בפעם השלישי",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | שישי, ספורט1 ליגת העל הפועל ירושלים מחכה לשערים: \"",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל",
@@ -5965,6 +5966,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי האנזי פליק יאשר? ההצעה המפתיעה שהוגשה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים נקודת המפנה של מנור סולומון? \"ככה ציפיתי",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי חיפה בדרך החוצה? \"קבוצת כד",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ"
 ]
 }
