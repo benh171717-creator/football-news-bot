@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f8c94766429b56b1": 1796862684.9005363,
-"98baf945301b650f": 1796862689.1017058,
-"6780bb91dbadb3da": 1796862690.340185,
 "844e3082350490d7": 1796863296.9355345,
 "cec891c115b87e6a": 1796863296.9357238,
 "026ee6122c3c7836": 1796863323.347425,
@@ -5670,7 +5667,17 @@
 "dd10fceeba40bb1d": 1797466975.810913,
 "d44017e65870651b": 1797466976.023689,
 "b9137c2f48b438d2": 1797466976.24875,
-"51856f807c352521": 1797466976.4310462
+"51856f807c352521": 1797466976.4310462,
+"af2c34f56bb14f66": 1797467583.448075,
+"304c9ce52ecae505": 1797467583.4482872,
+"747ea212009463ac": 1797467587.242092,
+"26ff91d08ecae54d": 1797467607.9723809,
+"a84068439c0bba03": 1797467629.198562,
+"7af6ece89020e8de": 1797467649.9038053,
+"a358590ac8197724": 1797467669.9420848,
+"267af67c6ee53fe5": 1797467690.0051394,
+"9e3ada7337a70df9": 1797467711.1902466,
+"4e7d059b568149a9": 1797467731.3387191
 },
 "sent": [
 {
@@ -6053,12 +6060,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 0,
+"summaries": 2,
 "triages": 0,
 "last_triage": 1797465584.079708,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בית\"ר ירושלים אירחה את ילדי מרכז החירום שוסטרמן עו",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים אירחה את ילדי מרכז החי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ",
@@ -6086,6 +6091,8 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | \"אני אומר את זה מידיעה - מכבי תל אביב תתחזק משמעות",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ילדים ייכנסו חינם: הפועל ירושלים רוצה לנצח לראשונה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"הולאנד שחקן מהטופ, ושחקנים מהטופ צריכים לשחק בברצ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בפעם השנייה ברצף: פ.ס.ז׳ זכתה בגביע הבין יבשתי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בפעם השנייה ברצף: פ.ס.ז׳ זכתה בגביע הבין יבשתי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רביעייה באתלטיקו מדריד, דו-קרב פנדלים בגביע האיטלק",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Why Arsenal & Man City enter play-offs without fea"
 ]
 }
