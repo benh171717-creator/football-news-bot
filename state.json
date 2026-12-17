@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d8f3f1ac34b3a0fc": 1796939739.7331746,
-"2a59e62e8568a52d": 1796939739.8535163,
-"7e1739ad818a600a": 1796939739.8535192,
-"1b1b5042e89aafff": 1796939739.8535194,
-"4018a0659d88d1e6": 1796939744.934127,
 "68f649fc66fa89a9": 1796940358.5345767,
 "a5bd774a01f77f7c": 1796940358.6741703,
 "db189934d246ddac": 1796940358.674173,
@@ -5574,7 +5569,19 @@
 "b5a6f830aece39ff": 1797543973.580647,
 "e8093be67762eade": 1797543973.580649,
 "c82d5963413b9915": 1797543973.58065,
-"c543571bc67800d0": 1797543973.580653
+"c543571bc67800d0": 1797543973.580653,
+"b070837a4f4341db": 1797544590.1601198,
+"e4d17ace64b44d45": 1797544590.1601274,
+"f0f285b9f571ac49": 1797544590.1602073,
+"369b2ea4d6b30bb7": 1797544590.1602752,
+"9b79ec5d3d3cb5fb": 1797544590.160276,
+"2537a39b13507c25": 1797544590.4061518,
+"705941ebf6d39ff8": 1797544590.4061544,
+"a17365bff25de014": 1797544590.4061565,
+"b702c23f4ed269b5": 1797544590.4061577,
+"fccf50d6947a8620": 1797544590.6857367,
+"46315d23fcd1f835": 1797544595.8265955,
+"bf8889d8b5b03ac5": 1797544617.6709259
 },
 "sent": [
 {
@@ -5912,11 +5919,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 77,
-"triages": 49,
-"last_triage": 1797543313.2000387,
+"summaries": 78,
+"triages": 50,
+"last_triage": 1797544590.1599844,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דרמטי: בעלי מנצ'סטר סיטי עשוי להידרש ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט4 ליגת העל הפועל תל אביב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית 80 מיליון יורו ורכישה חוזרת: ריאל מדרי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ביתו של שחקן ברצלונה נפרץ בפעם השלישי",
@@ -5945,6 +5951,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל רוני לוי התייחס לתדמית של מכב",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה בדרך לזעזוע ענק? \"אם הוא מפסיד ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי שחקן ריאל מדריד למנצ'סטר יונייטד בינו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי האנזי פליק יאשר? ההצעה המפתיעה שהוגשה"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי האנזי פליק יאשר? ההצעה המפתיעה שהוגשה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים נקודת המפנה של מנור סולומון? \"ככה ציפיתי"
 ]
 }
