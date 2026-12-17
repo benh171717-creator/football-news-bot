@@ -1,20 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"970de32c5e501575": 1796921557.4691026,
-"28c08452a8c10977": 1796921557.6791377,
-"40dd102304d6ca90": 1796921557.6791396,
-"23a31459a0ceeb9e": 1796921557.679142,
-"9215307f78f5992a": 1796921557.6791427,
-"f4db17a21f3a2896": 1796921557.6791432,
-"9ad7dfb3f608f22a": 1796921557.679145,
-"18b6531f16519c66": 1796921565.7062743,
-"eedf80993d6ccf75": 1796921565.7062771,
-"5e6209138039bf6c": 1796921565.7062776,
-"9bb4f1e335654f9e": 1796921565.7062783,
-"3219d2357996d55c": 1796921565.7062798,
-"d43716ae17844905": 1796921565.706282,
-"fa8f2efd2cf16996": 1796921565.7062829,
 "ad6df3805cfa28dc": 1796922198.1332607,
 "5ede47ccd00136a7": 1796922198.3392427,
 "8f098bf52df2f62f": 1796922198.3392465,
@@ -5607,7 +5593,17 @@
 "5be4e0f736b2888d": 1797525423.4044619,
 "d0740c2ada30fa9a": 1797526051.625809,
 "ebc152a61fc51d74": 1797526051.881304,
-"1dff88065fe955cb": 1797526051.88131
+"1dff88065fe955cb": 1797526051.88131,
+"4a3a6d2c9da84d26": 1797526664.3194954,
+"b6d9d29501364422": 1797526664.3195004,
+"d790270ee305ddf3": 1797526664.319504,
+"292597de5d6cbab7": 1797526664.3195057,
+"06ad69fa22f840b3": 1797526664.3195062,
+"bfa3a412b12e1133": 1797526664.319507,
+"1f3ea374bdcb77de": 1797526669.592323,
+"1223e9e907454b6b": 1797526669.5923274,
+"cbff26e0f3c04f37": 1797526669.5923288,
+"398ff4572ab0304e": 1797526691.3651161
 },
 "sent": [
 {
@@ -5945,11 +5941,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 61,
-"triages": 35,
-"last_triage": 1797525396.8682806,
+"summaries": 62,
+"triages": 36,
+"last_triage": 1797526664.051451,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Can Palmer salvage his season with Chelsea?",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | מאמן אקס מכבי חיפה: הסנסציות המוזרות בספרד",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El presidente del Real Ávila desvela cuánto dinero",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני הפציר: \"אתה חותם על החוזה הזה, א",
@@ -5978,6 +5973,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב"
 ]
 }
