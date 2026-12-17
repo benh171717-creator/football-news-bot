@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"80d25c4b29c8d172": 1796877543.3730042,
-"2641be94a19a1384": 1796877543.3730724,
-"6eec6dae81b60db5": 1796877543.3731215,
-"5b0ce24c6e16c1c4": 1796877567.5030103,
-"8f43efedd5fedf5a": 1796877587.9502738,
-"b43eb6d3621915b6": 1796877608.1089525,
 "e856f1d4a01412aa": 1796878239.5462193,
 "f2e01c0a0d711d29": 1796878239.5462348,
 "5dd6e10ed058ffb1": 1796878848.3210645,
@@ -5734,18 +5728,13 @@
 "8edc21fb187eacef": 1797477504.781627,
 "7da2f62b1759ea0a": 1797479944.6883755,
 "2669fcded06a6b25": 1797481775.8215435,
-"3548df1da4e100d8": 1797481797.344528
+"3548df1da4e100d8": 1797481797.344528,
+"7263c52d50a88e2f": 1797482407.0615802,
+"dec28e469bb0113f": 1797482407.0615828,
+"4a35ad10f5e53416": 1797482409.5295064,
+"14535fbfa0145fca": 1797482429.618764
 },
 "sent": [
-{
-"ts": 1797309008.5157213,
-"title": "הפועל באר שבע נצחה את הפועל חיפה אחרי תבוסה באירופה",
-"orig": "שוער האדומים דיבר בהרחבה על התבוסה באירופה והמשחק מול הפועל חיפה",
-"team": "hapoel_haifa",
-"url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573400",
-"summary": "הפועל באר שבע חזרה לנצח את הפועל חיפה ביום ראשון, לאחר תבוסה קודמת מול יובנטוס. במפגש זה הציג הב\"ש תצוגה מרשימה, אם כי תוצאה מדויקת לא צוינה בכתבה. מרקו וולף, שוער האדומים, דיבר על ההכנות לקראת המשחק והדגיש את החשיבות של אסיפות רבות ואימונים תחת עומס נמוך. הוא ציין שהקבוצה נתנה 100% והאינטנסיביות הייתה גבוהה, למרות הקושי. וולף הוסיף שהצוות ביקש מהקבוצה להיראות טוב יותר וליהנות מהמשחק. הוא סיכם: \"אנחנו מתכוננים לכל משחק באותה דרך\".",
-"message": "🟡 בינוני · ⚽ תוצאה · הפועל חיפה · 🗞 דיווח\n\n<b>הפועל באר שבע נצחה את הפועל חיפה אחרי תבוסה באירופה</b>\n\nהפועל באר שבע חזרה לנצח את הפועל חיפה ביום ראשון, לאחר תבוסה קודמת מול יובנטוס. במפגש זה הציג הב&quot;ש תצוגה מרשימה, אם כי תוצאה מדויקת לא צוינה בכתבה. מרקו וולף, שוער האדומים, דיבר על ההכנות לקראת המשחק והדגיש את החשיבות של אסיפות רבות ואימונים תחת עומס נמוך. הוא ציין שהקבוצה נתנה 100% והאינטנסיביות הייתה גבוהה, למרות הקושי. וולף הוסיף שהצוות ביקש מהקבוצה להיראות טוב יותר וליהנות מהמשחק. הוא סיכם: &quot;אנחנו מתכוננים לכל משחק באותה דרך&quot;.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=573400\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797309661.9711552,
 "title": "נדב נידם מדווח על כישלון במעבר לבית\"ר ירושלים",
@@ -6108,11 +6097,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 2,
+"summaries": 3,
 "triages": 1,
 "last_triage": 1797481775.7814722,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הבכורה של אוריין גורן סידרה לפליק שיא חדש בברצלונה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל \"חשבתי ברצינות שאלמוג כהן הובהל לבית חולי",
@@ -6141,6 +6129,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"הולאנד שחקן מהטופ, ושחקנים מהטופ צריכים לשחק בברצ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בפעם השנייה ברצף: פ.ס.ז׳ זכתה בגביע הבין יבשתי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רביעייה באתלטיקו מדריד, דו-קרב פנדלים בגביע האיטלק",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Why Arsenal & Man City enter play-offs without fea"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Why Arsenal & Man City enter play-offs without fea",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד ניתחו: המעלה הגדולה ביותר של אוריין גורן בכת"
 ]
 }
