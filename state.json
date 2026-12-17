@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c078922426ee1b52": 1796891948.618036,
-"835e8741ccf528a4": 1796891948.6181052,
-"7857d50350c9cd58": 1796891948.8371143,
-"89965abff77771da": 1796891948.837118,
-"59a26088cbda872d": 1796891955.47846,
 "d2014fc0c5b464b6": 1796892561.5527613,
 "460e1085c84dd303": 1796892561.552841,
 "cc782a57cd44fb49": 1796892561.5528424,
@@ -5679,7 +5674,36 @@
 "6f2e36b145ccb4f2": 1797496115.5373664,
 "9df269921d70d463": 1797496115.5373673,
 "8f78548b9ea9d7ca": 1797496115.5373678,
-"c8a135b9683cbdc3": 1797496116.4681058
+"c8a135b9683cbdc3": 1797496116.4681058,
+"4f969531297a85d8": 1797496744.905091,
+"1ef017a08273118d": 1797496744.9050937,
+"d0ef59dd98b117bc": 1797496744.9050953,
+"62157957c25bda68": 1797496744.9050968,
+"f0819d8f1fd1a064": 1797496744.905098,
+"a8e77dbd524682a9": 1797496744.9050987,
+"674973517e598632": 1797496744.9050992,
+"c1b7712bc39cc784": 1797496744.9050999,
+"59737ee762b8930a": 1797496744.9051008,
+"a79c02eb3e00e69c": 1797496744.9051018,
+"d387eec9bcc46e10": 1797496744.9051027,
+"dbb046a9c3c6db01": 1797496744.9051037,
+"00d0806dc2dd7856": 1797496744.9051049,
+"062be4a924f04c93": 1797496744.9051068,
+"e0d124b6556e0a3e": 1797496744.9051077,
+"0e1c23e57e966c8f": 1797496744.905108,
+"dfe053414dafa4eb": 1797496744.9051085,
+"a47e17edfdb3c2e5": 1797496744.905109,
+"7eabbc2f0b121502": 1797496744.9051096,
+"3b0772dbedc02848": 1797496744.9051104,
+"21d0881b8e218fac": 1797496744.9051106,
+"03d4f7e78664736e": 1797496744.905111,
+"cb628ed042e0b0c0": 1797496744.9051301,
+"42f663d1754c073c": 1797496744.9051437,
+"9fa30afd11987024": 1797496744.9051673,
+"ac03235c204d1318": 1797496744.9710312,
+"3c1d54182c7d204c": 1797496744.9710348,
+"abdbaf3bff2a5bc1": 1797496744.9710357,
+"84cbf5d492cd503a": 1797496747.356625
 },
 "sent": [
 {
@@ -6062,11 +6086,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 37,
+"summaries": 38,
 "triages": 12,
 "last_triage": 1797496115.4716122,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 01:45 צפו עכשיו צפו בתקציר ליגיונרים באתר הרשמי של",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים הגישה בקשה לזירוז ההחלטה בעניין אנסה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | אבי נמני הדהים: \"יש לו פוטנציאל יותר גבוה מאוסקר ג",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ספרד מתפעלת מאוריין גורן, ומסמנת גם את נקודת החולש",
@@ -6095,6 +6118,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El presidente del Real Ávila desvela cuánto dinero",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני הפציר: \"אתה חותם על החוזה הזה, א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הגשם שהוביל לעצירת אימון וההתלבטות בכנף. הירוקים נ",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף"
 ]
 }
