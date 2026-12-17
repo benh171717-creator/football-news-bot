@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fb39f9986f4dc4c2": 1796930959.6675289,
-"58c86a1278b5f562": 1796930959.667759,
-"8afc63607335ff2c": 1796930959.667803,
-"440548ee1b39e65b": 1796930959.852175,
-"a61de08b721455eb": 1796930959.8521767,
-"05990d2fb894d298": 1796930959.852179,
-"ebd2705671298435": 1796930959.9135633,
 "d7af7a1f7fd485a1": 1796931574.1237369,
 "152533413a90d51c": 1796932212.6083806,
 "cb2b03fb759029af": 1796932212.6085172,
@@ -5570,7 +5563,11 @@
 "a31fd9d7f847110b": 1797535608.1195004,
 "5be3e81455dc753b": 1797535609.1453161,
 "992f4111dcad4ee7": 1797535615.1155882,
-"a25a20cb22b9c253": 1797535636.9872336
+"a25a20cb22b9c253": 1797535636.9872336,
+"ed44737ad774cacc": 1797536269.9311295,
+"4ed81eee12577f2f": 1797536269.9311337,
+"5faa0b7c139abac7": 1797536276.5906124,
+"a9189f088e8d8653": 1797536298.50893
 },
 "sent": [
 {
@@ -5899,12 +5896,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 70,
+"summaries": 72,
 "triages": 43,
 "last_triage": 1797535607.8307114,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | דובר פאפוס התייחס לדיווח על בריאן קרבאלי: \"צריך קצ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי תאי עבד: \"כולם ראו שאחי הולך להוריד ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל ''זה עוד אחד מהגמרים שלנו'': בעירוני טברי",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל ההתלבטויות של קני מילר לקראת מכבי חיפה, ו",
@@ -5932,6 +5927,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי המאמן הריח את האלכוהול: הכוכב שהגיע ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הקדימה את פ.ס.ז': ארסנל סיכמה עם אחד ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל פדרו ברזאו נותח בהצלחה, כמה זמן מכבי חיפה",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים החתימה שחקן מהפועל ת\"א"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים החתימה שחקן מהפועל ת\"א",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים באנגליה התמקדו בטעות השיפוט הנוגעת לענאן",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | הולאנד התחפש לסנטה קלאוס והותיר אוהד יונייטד בהלם "
 ]
 }
