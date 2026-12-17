@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c159d986c3c74ab1": 1796884460.5341785,
-"169a5c707036de93": 1796884460.7493277,
-"6a04338ab87f8f75": 1796884460.7493317,
-"0ae9e7c51a32a467": 1796884460.749334,
-"4659b67073a15208": 1796884460.7493348,
-"af829649f022ba46": 1796884465.7892976,
 "545d07e7b14b125b": 1796885071.5746965,
 "b61f8543a7297ae9": 1796885071.7877595,
 "793cfb2dc25dc3bb": 1796885071.7877653,
@@ -5733,7 +5727,19 @@
 "a7f0ae86674a7b00": 1797488294.9107573,
 "1b40ca3cd54aac69": 1797488905.4209056,
 "6579888b5eac633f": 1797488905.4209082,
-"04838613a3324b43": 1797488907.4511518
+"04838613a3324b43": 1797488907.4511518,
+"fc3f2c8f4ae8a178": 1797489518.9680142,
+"9389f4dc570504e3": 1797489519.01713,
+"1f4f3e1235f0993a": 1797489519.017133,
+"0a7c62c57006ca55": 1797489519.0171342,
+"0c9f1b06bdc8ca3e": 1797489519.017135,
+"deded5dd9fd3611a": 1797489520.0177844,
+"6beacf44a29a0558": 1797489541.6761026,
+"9e5bcc3a5cea019c": 1797489563.2627497,
+"cd6fd1f3b879c3d5": 1797489584.1615655,
+"eab461eb4aa5361e": 1797489604.7595432,
+"3a17aea8dbf21d87": 1797489625.602558,
+"9b5e90312e29701f": 1797489646.5204544
 },
 "sent": [
 {
@@ -6068,17 +6074,22 @@
 "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263891/demasiadas-piedras-buses-agravio-gafas.html",
 "summary": "בזארagoza, אוטובוס של קבוצת ברצלונה הגיע למגרש האיברקאהה ונתקל ברצף של פגיעות – קופסאות, אבנים ופריטים אחרים שפרצו את החלון הקדמי. התמונות התפשטו ברשתות החברתיות והתקבלו תגובות שליליות מהעיתונות המקומית והבינלאומית. המנהיגים של ברצלונה הביעו התנגדות חדה למקרה, והדגישו את הצורך במניעת התנהגות כזו. דומה למקרה שהתרחש באוטובוס של אטלטיקו מדריד, כאשר גם הוא נתקף באבנים במהלך טיול ל-Camp Nou. בנוסף, במהלך המשחק האחרון בין ברצלונה למדריד, שופט קוינטרו גונזález פסק כרטיס אדום ל-Cancelo בעקבות גישה לא תקינה. המקרה עורר דיון על מידת הענישה והצורך בשקיפות. ברצלונה מבקשת להבטיח שהאירוע לא יחזור על עצמו.\n",
 "message": "⚪ שולי · ⚽ חדשות · ברצלונה · 🗞 דיווח\n\n<b>בארסה: פגיעה באוטובוס בזארagoza</b>\n\nבזארagoza, אוטובוס של קבוצת ברצלונה הגיע למגרש האיברקאהה ונתקל ברצף של פגיעות – קופסאות, אבנים ופריטים אחרים שפרצו את החלון הקדמי. התמונות התפשטו ברשתות החברתיות והתקבלו תגובות שליליות מהעיתונות המקומית והבינלאומית. המנהיגים של ברצלונה הביעו התנגדות חדה למקרה, והדגישו את הצורך במניעת התנהגות כזו. דומה למקרה שהתרחש באוטובוס של אטלטיקו מדריד, כאשר גם הוא נתקף באבנים במהלך טיול ל-Camp Nou. בנוסף, במהלך המשחק האחרון בין ברצלונה למדריד, שופט קוינטרו גונזález פסק כרטיס אדום ל-Cancelo בעקבות גישה לא תקינה. המקרה עורר דיון על מידת הענישה והצורך בשקיפות. ברצלונה מבקשת להבטיח שהאירוע לא יחזור על עצמו.\n\n📰 לפי Mundo Deportivo · <a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263891/demasiadas-piedras-buses-agravio-gafas.html\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797489542.596847,
+"title": "חביבאללה ייעדר, ניסיון להכשיר את קריצ'אק ומלול",
+"orig": "חביבאללה ייעדר, ניסיון להכשיר את קריצ'אק ומלול",
+"team": "hapoel_haifa",
+"url": "https://www.one.co.il/Article/541943.html",
+"summary": "החלוץ חביבאללה, שחקן הפועל חיפה, נפצע שוב במהלך המשחק האחרון מול הפועל באר שבע וייעדר לתקופה הקרובה. בעקבות הפציעה, הוא לא יהיה זמין למאמ\"ן חיים סילבס לקראת המשחק מול הפועל תל אביב בשבת בבלומפילד. במקביל, המועדון מנסה להכשיר את שני שחקנים שנעדרו בשבוע שעבר – הבלם איבן קריצ'אק והמגן דור מלול – במטרה לשפר את ההגנה. הפועל חיפה מתמודדת גם עם החלטת בית הדין לבוררות בספורט (CAS) בנוגע לאיסור העברות, אשר עשוי להשפיע על חלון ההעברות של ינואר. המאמ\"ן מדגיש את הצורך להפסיק את הקלות בהן הקבוצה ספגה שערים, ומדגיש את המטרה לאסוף נקודות כדי להימנע מהידרדרות למטה בטבלה.",
+"message": "🟡 בינוני · 🏥 פציעה · הפועל חיפה · 🗞 דיווח\n\n<b>חביבאללה ייעדר, ניסיון להכשיר את קריצ&#x27;אק ומלול</b>\n\nהחלוץ חביבאללה, שחקן הפועל חיפה, נפצע שוב במהלך המשחק האחרון מול הפועל באר שבע וייעדר לתקופה הקרובה. בעקבות הפציעה, הוא לא יהיה זמין למאמ&quot;ן חיים סילבס לקראת המשחק מול הפועל תל אביב בשבת בבלומפילד. במקביל, המועדון מנסה להכשיר את שני שחקנים שנעדרו בשבוע שעבר – הבלם איבן קריצ&#x27;אק והמגן דור מלול – במטרה לשפר את ההגנה. הפועל חיפה מתמודדת גם עם החלטת בית הדין לבוררות בספורט (CAS) בנוגע לאיסור העברות, אשר עשוי להשפיע על חלון ההעברות של ינואר. המאמ&quot;ן מדגיש את הצורך להפסיק את הקלות בהן הקבוצה ספגה שערים, ומדגיש את המטרה לאסוף נקודות כדי להימנע מהידרדרות למטה בטבלה.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/541943.html\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-17",
-"summaries": 21,
-"triages": 6,
-"last_triage": 1797488294.2563882,
+"summaries": 25,
+"triages": 7,
+"last_triage": 1797489518.9675305,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כבר יש תאריך: דיווח - אוריין גורן יאריך את חוזהו ב",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית חלאילי החמיץ וחגג עלייה לחצ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שנה שנייה ברציפות: הגביע הבין-יבשתי של פריז סן ז'ר",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | התאריך כבר סומן: אוריין גורן בדרך לחוזה חדש בברצלו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג? עודכ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | \"אני אומר את זה מידיעה - מכבי תל אביב תתחזק משמעות",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ילדים ייכנסו חינם: הפועל ירושלים רוצה לנצח לראשונה",
@@ -6104,6 +6115,10 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Gabriel Jesus del Barça mejora al de City y Ars",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | Demasiadas piedras en los buses y el agravio de la",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חלאילי ספג ביקורת באנגליה: \"היה צריך לעשות הרבה יו"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חלאילי ספג ביקורת באנגליה: \"היה צריך לעשות הרבה יו",
+"verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | חביבאללה ייעדר, ניסיון להכשיר את קריצ'אק ומלול",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Jérôme Rothen tire le signal d’alarme",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | La Copa: ilusión, engorro, escapatoria...",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 'We moved our Christmas do' - now Cod Army aim to "
 ]
 }
