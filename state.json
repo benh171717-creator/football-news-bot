@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5dd6e10ed058ffb1": 1796878848.3210645,
-"eb4cc2dab3ae9c9f": 1796878848.3210914,
-"966fc5b5c5d15d52": 1796878848.321137,
-"8a1992d465a88208": 1796878848.5136733,
-"9a3146e53eb29a35": 1796878848.5136757,
-"fe2e108413b864ad": 1796878848.513677,
-"6bb0883ae6362436": 1796878853.4289553,
-"0ccfbe5293bf072f": 1796878853.428962,
-"a87729e0d3510af3": 1796878853.4289625,
 "49f52ba4c868758f": 1796879480.538339,
 "1509553de8cef4a3": 1796879480.53839,
 "5020d2ee94c03d63": 1796879480.538561,
@@ -5733,7 +5724,11 @@
 "14535fbfa0145fca": 1797482429.618764,
 "88f94c82745e46a3": 1797483040.747925,
 "535854b86459b431": 1797483040.7479286,
-"c19da5068804b228": 1797483062.0877678
+"c19da5068804b228": 1797483062.0877678,
+"ba164aabe48e0e71": 1797483672.176778,
+"0a2fdd8cf89d594d": 1797483672.2197866,
+"d4fd99107e0d59cf": 1797483674.7996464,
+"247681d6a7a7a938": 1797483696.7099988
 },
 "sent": [
 {
@@ -6089,12 +6084,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 3,
+"summaries": 5,
 "triages": 2,
 "last_triage": 1797483039.6151693,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני: \"פוטנציאל יותר גבוה מאוסקר גלוך",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי תג מחיר של 60 מיליון ליש\"ט: המועמד המ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל \"חשבתי ברצינות שאלמוג כהן הובהל לבית חולי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות רעות למוריניו: שחקן ריאל מדריד",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' התפוצץ: \"כפוי טובה, בלעדיי ",
@@ -6122,6 +6115,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בפעם השנייה ברצף: פ.ס.ז׳ זכתה בגביע הבין יבשתי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רביעייה באתלטיקו מדריד, דו-קרב פנדלים בגביע האיטלק",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Why Arsenal & Man City enter play-offs without fea",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד ניתחו: המעלה הגדולה ביותר של אוריין גורן בכת"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד ניתחו: המעלה הגדולה ביותר של אוריין גורן בכת",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=1 dup=None partial=False | אלכסיס סרנה נותח, יחל בשיקום בעוד עשרה ימים הקשר ה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Con Haaland, como con Rodri"
 ]
 }
