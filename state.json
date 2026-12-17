@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d0740c2ada30fa9a": 1796920303.7081428,
-"3b22f4826369a466": 1796920303.9064693,
-"175aabd01ddf2cfc": 1796920303.9064717,
-"16c12800653f7be8": 1796920303.906472,
-"b74bea562e2dbbd1": 1796920310.4927583,
 "a7553edd24812d10": 1796920942.7089882,
 "973edd2efadeee9d": 1796920942.7089987,
 "b3e7811e0d772e18": 1796920942.7089996,
@@ -5608,7 +5603,14 @@
 "361267331344e42b": 1797524154.0452185,
 "37d98abd674b0449": 1797524154.0452192,
 "ff3eb4bfd5b65748": 1797524154.04522,
-"536cd7412be3f430": 1797524782.1159225
+"536cd7412be3f430": 1797524782.1159225,
+"b13941eb34b472e3": 1797525396.8686337,
+"a8d11ac38558188c": 1797525397.1256201,
+"26afa9bd691b8f2a": 1797525397.1256235,
+"dc010ba476e6fb09": 1797525397.1256256,
+"719ede853c9be03c": 1797525397.1256282,
+"29f798a068ef4d3e": 1797525397.9651074,
+"5be4e0f736b2888d": 1797525423.4044619
 },
 "sent": [
 {
@@ -5955,11 +5957,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 60,
-"triages": 34,
-"last_triage": 1797524148.7234383,
+"summaries": 61,
+"triages": 35,
+"last_triage": 1797525396.8682806,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | עירוני טבריה העבירה כספים לשחקנים ואנשי הצוות",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Can Palmer salvage his season with Chelsea?",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | מאמן אקס מכבי חיפה: הסנסציות המוזרות בספרד",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El presidente del Real Ávila desvela cuánto dinero",
@@ -5988,6 +5989,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות"
 ]
 }
