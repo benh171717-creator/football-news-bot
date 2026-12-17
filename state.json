@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0fdeca57ad742b30": 1796942862.5262396,
-"3533e869fae014ec": 1796942862.5262454,
-"b0099b28cecaa7c5": 1796942862.5262494,
-"23641da3701caf58": 1796942862.526321,
-"c508123de2cc4a07": 1796942862.651738,
-"d44314a75f32fa31": 1796942862.6517398,
-"15e0f201d7e744f8": 1796942862.6517413,
-"b48870cf04dd8eef": 1796942867.8075511,
-"642e855b79ab10ea": 1796942867.807553,
 "5c2280d58f186c9e": 1796943500.8730192,
 "ee8f1c66b1620152": 1796944113.3028526,
 "7b6b68935dc8c098": 1796944113.302862,
@@ -5577,7 +5568,15 @@
 "2e78ddf927aebdcb": 1797547155.100308,
 "5153664d8c50c012": 1797547155.3559203,
 "b0adf2511a09f4ff": 1797547155.3559248,
-"1bbf6fdfdc451401": 1797547155.355927
+"1bbf6fdfdc451401": 1797547155.355927,
+"2d32006e8bb0308f": 1797547794.086568,
+"e4f17313e4e83357": 1797547794.086574,
+"c36b6af850dad4fe": 1797547794.086575,
+"326ccc8d06f751d0": 1797547794.0865772,
+"0a90f6f207a4757f": 1797547794.0865786,
+"5798df28f515e8c0": 1797547794.086579,
+"6a96dd8d9edede90": 1797547794.0865798,
+"89dac9729ad0bb66": 1797547800.618698
 },
 "sent": [
 {
@@ -5924,11 +5923,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 79,
+"summaries": 80,
 "triages": 52,
 "last_triage": 1797547155.0999963,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית 80 מיליון יורו ורכישה חוזרת: ריאל מדרי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ביתו של שחקן ברצלונה נפרץ בפעם השלישי",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | שישי, ספורט1 ליגת העל הפועל ירושלים מחכה לשערים: \"",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה",
@@ -5957,6 +5955,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי שחקן ריאל מדריד למנצ'סטר יונייטד בינו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי האנזי פליק יאשר? ההצעה המפתיעה שהוגשה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים נקודת המפנה של מנור סולומון? \"ככה ציפיתי",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי חיפה בדרך החוצה? \"קבוצת כד"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי חיפה בדרך החוצה? \"קבוצת כד",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש"
 ]
 }
