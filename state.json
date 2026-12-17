@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6238c0572c4cdf50": 1796946657.0026662,
-"88fe1fb2b5259520": 1796946657.1197255,
 "c7a73426d445d091": 1796947293.9485302,
 "ff4f7c0ae128723a": 1796947294.0637336,
 "6649f76ba14e7a04": 1796947295.9664586,
@@ -5587,7 +5585,10 @@
 "0e4d8b03cebd42a9": 1797550356.4659405,
 "d271d224dd8c3f2a": 1797550989.5418034,
 "5e30a2d7e33a201f": 1797550989.7892716,
-"6b72e750604506eb": 1797550989.7892756
+"6b72e750604506eb": 1797550989.7892756,
+"e06d24e83bc9d648": 1797551627.9144473,
+"856f8156b47ff3dc": 1797551627.9146318,
+"f7d524447c433d56": 1797551634.2329698
 },
 "sent": [
 {
@@ -5934,11 +5935,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 82,
+"summaries": 83,
 "triages": 55,
 "last_triage": 1797550989.541627,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
@@ -5967,6 +5967,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי חיפה בדרך החוצה? \"קבוצת כד",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול"
 ]
 }
