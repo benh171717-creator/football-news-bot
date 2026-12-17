@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"427a9f4cbef5f94b": 1796918436.5807247,
-"7fb04f1b60803e68": 1796918436.778857,
-"8661c4a294bbde78": 1796918436.7788587,
-"d8abf5546f66f98f": 1796918436.7788603,
-"89f18f4fd8428681": 1796918436.7788615,
-"29ab07f8d63bb2bb": 1796918436.7788625,
-"f737d1311fca7430": 1796918436.7788632,
 "089e523a863416a2": 1796919051.347236,
 "bb10eeccc41df985": 1796919059.508232,
 "5cb67a1fdf327362": 1796919059.5082343,
@@ -5613,7 +5606,10 @@
 "8805da3710b7de07": 1797522875.3952076,
 "81a0395e499d645c": 1797522875.3952115,
 "214c6df551a64036": 1797522879.9300346,
-"ea7fe84618852287": 1797522879.9300373
+"ea7fe84618852287": 1797522879.9300373,
+"3b17e56e5fb59bba": 1797523511.590174,
+"29174f43c51db7fb": 1797523511.5901775,
+"21ccba2f64118ae4": 1797523517.5045521
 },
 "sent": [
 {
@@ -5978,11 +5974,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 59,
+"summaries": 60,
 "triages": 33,
 "last_triage": 1797522875.1527896,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Luis Enrique refuse de se comparer à Ancelot",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | עירוני טבריה העבירה כספים לשחקנים ואנשי הצוות",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Can Palmer salvage his season with Chelsea?",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | מאמן אקס מכבי חיפה: הסנסציות המוזרות בספרד",
@@ -6011,6 +6006,7 @@
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי"
 ]
 }
