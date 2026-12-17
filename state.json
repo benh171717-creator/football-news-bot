@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b515ccbf51e9438e": 1796924698.1430407,
-"ecb6e0702099b429": 1796924698.143042,
-"ce9358ea003287d8": 1796924698.1431062,
-"0d7bc3463a01e626": 1796924698.1431289,
-"9939ae0c96fc2238": 1796924698.1431508,
-"0c557438274caa90": 1796924698.341025,
-"e86f4c6169ef0c9d": 1796924698.3410285,
-"bc14e9e0b4d94ea5": 1796924698.3410292,
 "5d932315417e6e9e": 1796925310.1457407,
 "95dcdbb30db49170": 1796925310.145744,
 "0e9abb4ee9f44fdd": 1796925317.7700775,
@@ -5604,7 +5596,9 @@
 "b35dcc860bf90122": 1797529211.196155,
 "190493d2fe5e4b9f": 1797529211.1961591,
 "dc62a65efc1fdffa": 1797529217.0016325,
-"42d054b07542bbf9": 1797529239.5935874
+"42d054b07542bbf9": 1797529239.5935874,
+"d651bd487d0ef3a2": 1797529871.459523,
+"9dab2faeacea3c5c": 1797529877.372203
 },
 "sent": [
 {
@@ -5933,11 +5927,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 64,
+"summaries": 65,
 "triages": 38,
 "last_triage": 1797529210.9119608,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני הפציר: \"אתה חותם על החוזה הזה, א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הגשם שהוביל לעצירת אימון וההתלבטות בכנף. הירוקים נ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
@@ -5966,6 +5959,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית תשבור שוב את שיא ההעברות בפרמיירליג? \"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית חוסר מזל: שחקן ריאל מדריד חזר להתאמן -"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית חוסר מזל: שחקן ריאל מדריד חזר להתאמן -",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שישי, ספורט1 ליגה גרמנית לא רק חדשות רעות: אחד הפצ"
 ]
 }
