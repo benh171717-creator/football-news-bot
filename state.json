@@ -1,26 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4676a325fbb925a9": 1796896376.150785,
-"80698f94674cc43d": 1796896376.1508348,
-"22e1543c98eb6e1c": 1796896376.4380317,
-"649442bd64fd9dc9": 1796896386.2360108,
-"4f7d9056932101d5": 1796896386.2360125,
-"ef4e5b2a7a488d0f": 1796896386.2360132,
-"3ba14043ba4f65d9": 1796896386.2360137,
-"2f231748badf3ac9": 1796896386.2360168,
-"7ddc6a3589860992": 1796896386.2360172,
-"6152c0990cc7104d": 1796896386.2360177,
-"f1ecb564e298f33a": 1796896386.2360184,
-"4b7940662e84d89c": 1796896386.2360194,
-"f1b1d252597d0604": 1796896386.2360198,
-"2d03e0b8741aca07": 1796896386.2360206,
-"69402af1dba75298": 1796896386.2360237,
-"33f0f34e375d6447": 1796896386.2360241,
-"bea129a0958dbb29": 1796896386.2360256,
-"681823ba7b662764": 1796896386.2360272,
-"df61490efcca6d22": 1796896386.2360282,
-"2a0c6507c0e42245": 1796896386.2360291,
 "148416384a32615c": 1796897022.144964,
 "b997561bfac75ebf": 1796897022.1449664,
 "957ca5dce3706486": 1796897022.1449826,
@@ -5700,7 +5680,14 @@
 "ad11fa1743b57275": 1797500591.8910613,
 "c47a4ba71e3a46df": 1797500591.9749663,
 "505bfc1e4e232f3b": 1797500592.2118306,
-"2d3e816e9b615641": 1797500594.6187942
+"2d3e816e9b615641": 1797500594.6187942,
+"da490f992de62370": 1797501228.743943,
+"ac0a54aa7ba135e5": 1797501228.841425,
+"65cd42dd7340e333": 1797501228.841429,
+"c2fbaec4ead81deb": 1797501228.8414297,
+"44c1daa0b0c3e40c": 1797501228.8414314,
+"484410a3cb7e8ea5": 1797501228.841432,
+"425afea2743dda16": 1797501252.2876961
 },
 "sent": [
 {
@@ -6083,11 +6070,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 42,
-"triages": 15,
-"last_triage": 1797499936.8773227,
+"summaries": 43,
+"triages": 16,
+"last_triage": 1797501228.7435079,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Siempre que hemos pedido ayuda al Real Madrid, no",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"On a l'impression que ce n'est plus un joueur du ",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | קשר הפועל חיפה ייעדר גם מול הפועל ת\"א. וגם: השחקני",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Sexta derrota europea seguida con un Sekulic muy p",
@@ -6116,6 +6102,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | דובר פאפוס התייחס לדיווח על בריאן קרבאלי: \"צריך קצ"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | דובר פאפוס התייחס לדיווח על בריאן קרבאלי: \"צריך קצ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי תאי עבד: \"כולם ראו שאחי הולך להוריד "
 ]
 }
