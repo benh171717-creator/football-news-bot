@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fd92cc8fd78cae97": 1796895113.2962797,
-"ad11fa1743b57275": 1796895113.5908911,
-"56eda638211804cb": 1796895113.5908937,
-"e77541008e3c1dc8": 1796895113.5908947,
-"06f1b0bb404ef54c": 1796895113.590896,
-"5a851acfb033d214": 1796895113.5908988,
-"00234c887e3836b2": 1796895113.5909007,
-"679f38ddb7aa49f5": 1796895113.5909011,
-"9b685dc8cd7f6bbf": 1796895113.590902,
-"4de806aa60d54a97": 1796895122.0310364,
-"31b9a63b48be5f72": 1796895122.0310392,
 "0b3877681f1ee805": 1796895752.461302,
 "4676a325fbb925a9": 1796896376.150785,
 "80698f94674cc43d": 1796896376.1508348,
@@ -5699,7 +5688,16 @@
 "7b15c0a24d7fd067": 1797499323.2178183,
 "e1d61ef540bc8850": 1797499323.2178206,
 "b388fc7c2f80ca50": 1797499323.2178223,
-"d42fe0151d9cc8e9": 1797499323.2178228
+"d42fe0151d9cc8e9": 1797499323.2178228,
+"ee597298aa61ab24": 1797499936.9600608,
+"a89fde2a419f00d4": 1797499938.3571591,
+"c8f8d7e9f47046cf": 1797499938.3571613,
+"19b65c4adc68fca2": 1797499938.3571622,
+"ada6e5932296b6bc": 1797499938.3571632,
+"1a9c588d4cceb27e": 1797499938.3571637,
+"f22dd0eeb52f53ed": 1797499938.3571644,
+"fedbfd108002269c": 1797499938.357165,
+"edf972d813daae0c": 1797499960.0259585
 },
 "sent": [
 {
@@ -6082,11 +6080,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 40,
-"triages": 14,
-"last_triage": 1797498665.204865,
+"summaries": 41,
+"triages": 15,
+"last_triage": 1797499936.8773227,
 "debug": [
-"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ספרד מתפעלת מאוריין גורן, ומסמנת גם את נקודת החולש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפציעות לא מרפות מבית\"ר ירושלים: מתי יחזר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Siempre que hemos pedido ayuda al Real Madrid, no",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"On a l'impression que ce n'est plus un joueur du ",
@@ -6115,6 +6112,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ"
 ]
 }
