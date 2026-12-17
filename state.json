@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2a72c911ab80abc7": 1796917182.9546971,
-"f3be78916d0c9bd8": 1796917182.9546998,
-"48327827bf6eeda9": 1796917182.9547002,
-"4ad7904825b387ce": 1796917183.1517243,
-"7217e171fc57ee6a": 1796917183.151729,
-"f6325a957c29fb44": 1796917183.1517298,
-"15ef7b661a073014": 1796917183.1517324,
 "bc200be69517c738": 1796917794.483192,
 "3daf4e3b01dceda9": 1796917794.4833713,
 "159479bb58716ef7": 1796917794.4833736,
@@ -5618,7 +5611,12 @@
 "4d6392c633a1d631": 1797520996.3282225,
 "aeeb6de1e59ca558": 1797520996.3282235,
 "55c64f1983e6ce52": 1797521607.0762312,
-"3151f965b68138b2": 1797521611.8994124
+"3151f965b68138b2": 1797521611.8994124,
+"694051bea25b49f3": 1797522240.7720387,
+"7de1483170fe0ac5": 1797522240.7720428,
+"1ec1af04373432ba": 1797522240.772044,
+"018300eb6832a896": 1797522240.7720456,
+"6c0b31b2ddd9b460": 1797522246.8493621
 },
 "sent": [
 {
@@ -5992,11 +5990,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 58,
+"summaries": 59,
 "triages": 32,
 "last_triage": 1797521607.0757954,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | \"תתרחק!\": פרשת מין חמורה מטלטלת את קבוצתו של מנור ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Luis Enrique refuse de se comparer à Ancelot",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | עירוני טבריה העבירה כספים לשחקנים ואנשי הצוות",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Can Palmer salvage his season with Chelsea?",
@@ -6025,6 +6022,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי"
 ]
 }
