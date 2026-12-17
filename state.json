@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b397a5511ff5aaf0": 1796914049.269941,
-"a65d6556a2ed5c8a": 1796914049.2699428,
-"0647b7ffe35fcd39": 1796914056.107147,
 "5fc7f1765ebdcd46": 1796914684.466407,
 "1241fd3061902065": 1796915294.8355217,
 "39328f8c9ee7d2de": 1796915295.0331218,
@@ -5622,7 +5619,19 @@
 "bbd2b999eaea6ad9": 1797518441.9685094,
 "5d89185a3587d687": 1797518441.968514,
 "06e3551ae0a61435": 1797518441.9685152,
-"74b7d09a8e688b8e": 1797518441.9685159
+"74b7d09a8e688b8e": 1797518441.9685159,
+"c896b154bae369bb": 1797519068.8812966,
+"082da99165a5506b": 1797519068.8813002,
+"f63047414d256129": 1797519068.881301,
+"420ca43a8d0d7a84": 1797519068.8813016,
+"98f391edd0ee78b7": 1797519068.8813026,
+"c1f757106834df38": 1797519068.881303,
+"f9087bd57ae7dc1c": 1797519068.881304,
+"d7de741d601e0dbf": 1797519068.881305,
+"7df40e4fdeb78921": 1797519068.8813086,
+"fed638bf260d9036": 1797519072.914624,
+"db8f0a433430ce28": 1797519072.9146256,
+"eb3e658b826f9071": 1797519094.7374394
 },
 "sent": [
 {
@@ -6005,11 +6014,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 56,
-"triages": 29,
-"last_triage": 1797517784.4074416,
+"summaries": 57,
+"triages": 30,
+"last_triage": 1797519068.6596358,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall olímpico, Maragall culé y Verano del 92",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 07:05 צפו עכשיו ליגת העל איציק זוהר חשף לאן הוא נע",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | \"תתרחק!\": פרשת מין חמורה מטלטלת את קבוצתו של מנור ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Luis Enrique refuse de se comparer à Ancelot",
@@ -6038,6 +6046,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי"
 ]
 }
