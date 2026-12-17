@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d2014fc0c5b464b6": 1796892561.5527613,
-"460e1085c84dd303": 1796892561.552841,
-"cc782a57cd44fb49": 1796892561.5528424,
-"95300a7045be338e": 1796892561.5528817,
 "a17581570072c968": 1796893213.1780508,
 "733dd4c5528d6378": 1796893213.1780965,
 "7d5fac1b7706d989": 1796893213.17816,
@@ -5703,7 +5699,10 @@
 "ac03235c204d1318": 1797496744.9710312,
 "3c1d54182c7d204c": 1797496744.9710348,
 "abdbaf3bff2a5bc1": 1797496744.9710357,
-"84cbf5d492cd503a": 1797496747.356625
+"84cbf5d492cd503a": 1797496747.356625,
+"d9d5c7b7a20ee5ea": 1797497376.4872444,
+"542b0824f20d0efc": 1797497377.7610457,
+"4a25905fdfdc5ffd": 1797497398.7023227
 },
 "sent": [
 {
@@ -6086,11 +6085,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 38,
-"triages": 12,
-"last_triage": 1797496115.4716122,
+"summaries": 39,
+"triages": 13,
+"last_triage": 1797497376.4202144,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בית\"ר ירושלים הגישה בקשה לזירוז ההחלטה בעניין אנסה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | אבי נמני הדהים: \"יש לו פוטנציאל יותר גבוה מאוסקר ג",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ספרד מתפעלת מאוריין גורן, ומסמנת גם את נקודת החולש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפציעות לא מרפות מבית\"ר ירושלים: מתי יחזר",
@@ -6119,6 +6117,7 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל אבי נמני הפציר: \"אתה חותם על החוזה הזה, א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הגשם שהוביל לעצירת אימון וההתלבטות בכנף. הירוקים נ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים "
 ]
 }
