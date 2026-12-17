@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0b3877681f1ee805": 1796895752.461302,
 "4676a325fbb925a9": 1796896376.150785,
 "80698f94674cc43d": 1796896376.1508348,
 "22e1543c98eb6e1c": 1796896376.4380317,
@@ -5697,7 +5696,11 @@
 "1a9c588d4cceb27e": 1797499938.3571637,
 "f22dd0eeb52f53ed": 1797499938.3571644,
 "fedbfd108002269c": 1797499938.357165,
-"edf972d813daae0c": 1797499960.0259585
+"edf972d813daae0c": 1797499960.0259585,
+"ad11fa1743b57275": 1797500591.8910613,
+"c47a4ba71e3a46df": 1797500591.9749663,
+"505bfc1e4e232f3b": 1797500592.2118306,
+"2d3e816e9b615641": 1797500594.6187942
 },
 "sent": [
 {
@@ -6080,11 +6083,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 41,
+"summaries": 42,
 "triages": 15,
 "last_triage": 1797499936.8773227,
 "debug": [
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפציעות לא מרפות מבית\"ר ירושלים: מתי יחזר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Siempre que hemos pedido ayuda al Real Madrid, no",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"On a l'impression que ce n'est plus un joueur du ",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | קשר הפועל חיפה ייעדר גם מול הפועל ת\"א. וגם: השחקני",
@@ -6113,6 +6115,7 @@
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | דובר פאפוס התייחס לדיווח על בריאן קרבאלי: \"צריך קצ"
 ]
 }
