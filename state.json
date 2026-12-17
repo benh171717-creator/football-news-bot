@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"972f7550cd02f217": 1796893854.5988283,
-"47027cd2f5f1e6c2": 1796893854.5988355,
 "3d3f937ab4a65b49": 1796894492.8502705,
 "2ab5869da77e6234": 1796894492.8503182,
 "d6846a52b4dab1fa": 1796894493.1285653,
@@ -5694,7 +5692,13 @@
 "4a25905fdfdc5ffd": 1797497398.7023227,
 "656d0a2909760603": 1797498050.085692,
 "86c6b1c3d7f16fca": 1797498050.0856946,
-"6cbd4a9bf45c4d39": 1797498051.3492267
+"6cbd4a9bf45c4d39": 1797498051.3492267,
+"d3c484142872ea86": 1797498665.2810216,
+"5fcb3e3c81909d05": 1797498666.8833725,
+"79143d404cade07c": 1797498666.883375,
+"82c48fcd2f416d59": 1797498666.8833761,
+"a1a40e1db2d834dc": 1797498666.8833768,
+"2466ac8eb440a5f8": 1797498688.6847682
 },
 "sent": [
 {
@@ -6077,11 +6081,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 39,
-"triages": 13,
-"last_triage": 1797497376.4202144,
+"summaries": 40,
+"triages": 14,
+"last_triage": 1797498665.204865,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | אבי נמני הדהים: \"יש לו פוטנציאל יותר גבוה מאוסקר ג",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | ספרד מתפעלת מאוריין גורן, ומסמנת גם את נקודת החולש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל הפציעות לא מרפות מבית\"ר ירושלים: מתי יחזר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | \"Siempre que hemos pedido ayuda al Real Madrid, no",
@@ -6110,6 +6113,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | הגשם שהוביל לעצירת אימון וההתלבטות בכנף. הירוקים נ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים "
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב"
 ]
 }
