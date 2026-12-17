@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9dfbf3729edafeca": 1796927810.1950245,
-"1706b6bf0b83367d": 1796927810.195028,
-"d525d093b18abcfe": 1796927810.195029,
-"f7568c5f457d66a5": 1796927819.0444443,
-"ca9286a9aa0573e0": 1796927819.0444467,
-"264055ab53b01e82": 1796927819.0444481,
-"9ab5e5e5bfdced3e": 1796927819.0444489,
-"22cb2e13199ed2a1": 1796927819.0444493,
-"2aeb293af20fd03f": 1796927819.0444508,
 "86ee7fbd362439fa": 1796928449.9296176,
 "566b4d4ab81b2eb8": 1796928450.125776,
 "8a96c7400da6a1ee": 1796928450.1257818,
@@ -5595,7 +5586,10 @@
 "0e3f1b6693b7a5f9": 1797532439.1580431,
 "e6beca261b689a0d": 1797532439.1580462,
 "5feb0c8566a897ed": 1797532439.158048,
-"529db6ea9fe80df2": 1797532439.1580489
+"529db6ea9fe80df2": 1797532439.1580489,
+"fe1753185d796d16": 1797533062.1400452,
+"a3581e70a9f41666": 1797533062.1400502,
+"d9a408996601b24f": 1797533084.0246992
 },
 "sent": [
 {
@@ -5924,11 +5918,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 67,
-"triages": 40,
-"last_triage": 1797531781.040041,
+"summaries": 68,
+"triages": 41,
+"last_triage": 1797533055.4663472,
 "debug": [
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ",
@@ -5957,6 +5950,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית חוסר מזל: שחקן ריאל מדריד חזר להתאמן -",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שישי, ספורט1 ליגה גרמנית לא רק חדשות רעות: אחד הפצ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי שיחת הטלפון הסודית שהביאה את הרכש לבר",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי המאמן הריח את האלכוהול: הכוכב שהגיע ש"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי המאמן הריח את האלכוהול: הכוכב שהגיע ש",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הקדימה את פ.ס.ז': ארסנל סיכמה עם אחד "
 ]
 }
