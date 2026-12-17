@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"306c17eee86b6bc3": 1796926562.252256,
-"480cb85248e859e2": 1796926562.2522597,
-"fae129cfe3d5b788": 1796926562.2522607,
-"961822e4767c23d5": 1796926562.2522643,
-"2251bbc17b6828cc": 1796926562.2522652,
-"d9c428b9390e2a87": 1796926569.7573593,
 "b6572471088d1e6d": 1796927198.6253715,
 "9b15d71180235a70": 1796927198.6256647,
 "d326ace555662f86": 1796927198.824405,
@@ -5595,7 +5589,11 @@
 "2572184526220575": 1797531145.8675756,
 "4c8613b673b71d45": 1797531145.86758,
 "50ccedab2ff6d1b6": 1797531146.649552,
-"1b7876bef6539364": 1797531152.508802
+"1b7876bef6539364": 1797531152.508802,
+"3913b78b5f3982c0": 1797531781.0403798,
+"22ea31087e7ad324": 1797531781.3202643,
+"1131594f039db8d0": 1797531787.8886704,
+"b8f95ba43f1ea0df": 1797531809.5730858
 },
 "sent": [
 {
@@ -5924,11 +5922,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 66,
-"triages": 39,
-"last_triage": 1797530509.3888407,
+"summaries": 67,
+"triages": 40,
+"last_triage": 1797531781.040041,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | לאחר הניצחון על הפועל ת\"א, בית\"ר ירושלים נערכת למש",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט2 ליגת העל אלמוג כהן תקף",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי לצד פלקאו וגריזמן: השיאים ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב",
@@ -5957,6 +5954,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית תשבור שוב את שיא ההעברות בפרמיירליג? \"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית חוסר מזל: שחקן ריאל מדריד חזר להתאמן -",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שישי, ספורט1 ליגה גרמנית לא רק חדשות רעות: אחד הפצ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי שיחת הטלפון הסודית שהביאה את הרכש לבר"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי שיחת הטלפון הסודית שהביאה את הרכש לבר",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי המאמן הריח את האלכוהול: הכוכב שהגיע ש"
 ]
 }
