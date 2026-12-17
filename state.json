@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"25bbfd552c2e91b1": 1796945383.2556207,
 "fd047cbfaa60931e": 1796946019.6167805,
 "c0eb07faa1246a17": 1796946019.6168268,
 "decf9775d69ce4c6": 1796946019.6168957,
@@ -5588,7 +5587,12 @@
 "c56d97439543133a": 1797549710.8583257,
 "4518ae2680dc6fc1": 1797549710.8583293,
 "ca57461bedec0abb": 1797549710.8583298,
-"91a95779742e9cb0": 1797549716.6053033
+"91a95779742e9cb0": 1797549716.6053033,
+"24080a3beecbc256": 1797550350.4773033,
+"0ce1db96017e5824": 1797550350.4774032,
+"1f7a8c6cfe04ba4b": 1797550350.7231333,
+"4d5e6bfd8ae98cf6": 1797550350.7231362,
+"0e4d8b03cebd42a9": 1797550356.4659405
 },
 "sent": [
 {
@@ -5935,11 +5939,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 81,
+"summaries": 82,
 "triages": 54,
 "last_triage": 1797549710.6087923,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | שישי, ספורט1 ליגת העל הפועל ירושלים מחכה לשערים: \"",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש",
@@ -5968,6 +5971,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים נקודת המפנה של מנור סולומון? \"ככה ציפיתי",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי חיפה בדרך החוצה? \"קבוצת כד",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר"
 ]
 }
