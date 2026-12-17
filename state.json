@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"80a1045d5258077b": 1796905194.735714,
-"5b3567e4e350600f": 1796905194.735758,
-"896ea930309149f0": 1796905194.7359562,
-"7e3e0b273f668497": 1796905194.9751496,
-"43172b18b7ed7e10": 1796905194.9751515,
-"be503708f137b258": 1796905194.975155,
-"223772087262be0c": 1796905201.1736526,
-"bd9eb633c4f497da": 1796905201.1736586,
-"4342299df8921c88": 1796905201.1736603,
 "f625d02ea46cafe4": 1796905842.7139728,
 "9b0cc39ac867463c": 1796905842.9577544,
 "1e824ed59dac2d93": 1796905842.95776,
@@ -5631,7 +5622,16 @@
 "ff92a2f58e6ca2dd": 1797508879.8226254,
 "2436826186f3b3a8": 1797508879.8226264,
 "54696c786591c2d8": 1797509516.9804928,
-"b86a8374939d6243": 1797509517.1247053
+"b86a8374939d6243": 1797509517.1247053,
+"2be6f53635933af3": 1797510131.8936443,
+"c614dff8def2bce7": 1797510132.0607383,
+"8b5e834566b66fbb": 1797510136.30602,
+"368593aae6a2ed68": 1797510136.3060217,
+"57816d11f261fb68": 1797510136.3060226,
+"63789b70ebc34f22": 1797510136.306025,
+"f77f41afcdc561ab": 1797510136.3060257,
+"89957f82f69d74d7": 1797510136.3060272,
+"58b5a1e7cc59d7fd": 1797510159.3954835
 },
 "sent": [
 {
@@ -6023,11 +6023,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 49,
-"triages": 22,
-"last_triage": 1797508876.0349908,
+"summaries": 50,
+"triages": 23,
+"last_triage": 1797510131.8935075,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick, a una victoria del récord",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חלאילי ספג ביקורת באנגליה: \"היה צריך לעשות הרבה יו",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | חביבאללה ייעדר, ניסיון להכשיר את קריצ'אק ומלול",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Jérôme Rothen tire le signal d’alarme",
@@ -6056,6 +6055,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: הכוכב הדועך של מנצ'סטר יונייטד",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל אייל ברקוביץ' קורא להוריד להפועל תל אביב ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דרמטי: בעלי מנצ'סטר סיטי עשוי להידרש ",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט4 ליגת העל הפועל תל אביב"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט4 ליגת העל הפועל תל אביב",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית 80 מיליון יורו ורכישה חוזרת: ריאל מדרי"
 ]
 }
