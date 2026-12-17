@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3fca8302eae1fb31": 1796908985.5256295,
-"4d77aa94117fa4ab": 1796908985.525635,
-"4302c213934ccb29": 1796908985.5256371,
-"30f3526cd4b105f5": 1796908985.5256376,
-"bdc9ac171a66a70b": 1796908985.5256379,
-"12c395f2948e0c98": 1796908993.9420419,
-"f3462105733683f9": 1796908993.9420443,
 "a2ef6ccd9c91a1f1": 1796909627.7960548,
 "45bfecd99d01bf75": 1796909627.79606,
 "75d0b699ae5c572d": 1796910245.3146608,
@@ -5634,7 +5627,13 @@
 "a9311c49d4c94560": 1797512683.830918,
 "4f79cc77234f0bae": 1797512687.6853557,
 "b0439e928f23b838": 1797512709.7557054,
-"1611a8676a242e36": 1797513343.2989957
+"1611a8676a242e36": 1797513343.2989957,
+"15dba7cf5af893a8": 1797513960.0942986,
+"81f02688da9e3462": 1797513960.0943034,
+"82ea83ac5da441ec": 1797513964.522315,
+"23655555c4776fc8": 1797513964.5223186,
+"f6ca0e926f373187": 1797513964.5223198,
+"ab44f656bdea2cee": 1797513986.2289238
 },
 "sent": [
 {
@@ -6026,11 +6025,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 52,
-"triages": 25,
-"last_triage": 1797512683.6434197,
+"summaries": 53,
+"triages": 26,
+"last_triage": 1797513959.9078093,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Jérôme Rothen tire le signal d’alarme",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | La Copa: ilusión, engorro, escapatoria...",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 'We moved our Christmas do' - now Cod Army aim to ",
 "verdict: relevant=True sport=football team=psg tier=2 dup=None partial=False | \"Il ne fait pas partie des 10 meilleurs en Europe\"",
@@ -6059,6 +6057,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | 03:51 צפו עכשיו שבת, ספורט4 ליגת העל הפועל תל אביב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית 80 מיליון יורו ורכישה חוזרת: ריאל מדרי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ביתו של שחקן ברצלונה נפרץ בפעם השלישי",
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | שישי, ספורט1 ליגת העל הפועל ירושלים מחכה לשערים: \""
+"verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | שישי, ספורט1 ליגת העל הפועל ירושלים מחכה לשערים: \"",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | ליגת העל \"13 פעמים אכלנו במסעדה של אבי נמני, ולא ה"
 ]
 }
