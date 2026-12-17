@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a241f33da790001a": 1796932825.4550354,
-"023f1bf470fa9b94": 1796932825.642334,
-"f16f2d1da79e4d11": 1796932825.6423354,
-"7b98e332e8eded9c": 1796932825.642336,
-"cec786e828a5f2f0": 1796932825.642337,
-"adac9b98de003e56": 1796932825.642339,
-"6dc5372e2fcb4272": 1796932825.6423407,
-"86d17a60cf6d3af9": 1796932825.6423411,
-"5361efe548f42348": 1796932825.6423416,
-"e1264bc612a6b2e8": 1796932825.7092433,
-"89ba25d278248bf3": 1796932832.8763287,
 "4dd3a07bbc992f2e": 1796933463.8056998,
 "b5ceba2e87650e07": 1796933463.99525,
 "29b6062a9c622af2": 1796933463.9952517,
@@ -5579,7 +5568,19 @@
 "58ce5a0dceb5eb5f": 1797537563.0021572,
 "dfec8110cc075539": 1797537563.0021584,
 "ed121da69e8f8c18": 1797537563.0021605,
-"c4149a25e9e55055": 1797537563.0021625
+"c4149a25e9e55055": 1797537563.0021625,
+"317e50c02950bc98": 1797538177.272537,
+"aa44840fa201116a": 1797538177.272546,
+"c265fe7168dab47f": 1797538177.2725484,
+"c87b89454e8f5185": 1797538183.2186525,
+"5e878105e36d23db": 1797538183.2186549,
+"dce6c1c17d896750": 1797538183.2186558,
+"5a7e758d8d8763ce": 1797538183.2186563,
+"3de9f7663f00032d": 1797538183.218657,
+"7c8a85706eba2cc2": 1797538183.2186575,
+"30309045b47b1e77": 1797538183.218658,
+"21f021c99d411a75": 1797538183.2186584,
+"4d63bfa77f9e8e48": 1797538204.7432106
 },
 "sent": [
 {
@@ -5908,11 +5909,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 72,
-"triages": 44,
-"last_triage": 1797536928.2482398,
+"summaries": 73,
+"triages": 45,
+"last_triage": 1797538176.987201,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי תאי עבד: \"כולם ראו שאחי הולך להוריד ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל ''זה עוד אחד מהגמרים שלנו'': בעירוני טברי",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל ההתלבטויות של קני מילר לקראת מכבי חיפה, ו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: הכוכב הדועך של מנצ'סטר יונייטד",
@@ -5941,6 +5941,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל פדרו ברזאו נותח בהצלחה, כמה זמן מכבי חיפה",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים החתימה שחקן מהפועל ת\"א",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים באנגליה התמקדו בטעות השיפוט הנוגעת לענאן",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | הולאנד התחפש לסנטה קלאוס והותיר אוהד יונייטד בהלם "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | הולאנד התחפש לסנטה קלאוס והותיר אוהד יונייטד בהלם ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית מכה ובשורה: העונש שספגה מארסיי וההחלטה"
 ]
 }
