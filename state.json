@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a6ede60a3b722357": 1796885703.8669996,
 "9d7f433859bf1eaf": 1796886316.6088517,
 "1e85c60f8eae50c0": 1796886316.6088533,
 "5abb8477bd26bc9b": 1796886316.6089365,
@@ -5735,7 +5734,16 @@
 "3a17aea8dbf21d87": 1797489625.602558,
 "9b5e90312e29701f": 1797489646.5204544,
 "fc2220d7664ebd7d": 1797490257.9878578,
-"61a042fbef7df938": 1797490258.2626257
+"61a042fbef7df938": 1797490258.2626257,
+"32a534656562b554": 1797490867.782434,
+"a865c6476c07d882": 1797490867.782443,
+"bd3c2528be3faf63": 1797490867.8279982,
+"dfe480124e2e0a25": 1797490867.8280003,
+"6f5a3f2ac372dc38": 1797490868.328707,
+"36839c97e7251600": 1797490868.3287091,
+"9f896a4be4d8e2a8": 1797490889.502258,
+"af6d3a4c132801c7": 1797490911.1326041,
+"60366349bbf7d73f": 1797490933.0989401
 },
 "sent": [
 {
@@ -6079,15 +6087,22 @@
 "url": "https://www.one.co.il/Article/541943.html",
 "summary": "החלוץ חביבאללה, שחקן הפועל חיפה, נפצע שוב במהלך המשחק האחרון מול הפועל באר שבע וייעדר לתקופה הקרובה. בעקבות הפציעה, הוא לא יהיה זמין למאמ\"ן חיים סילבס לקראת המשחק מול הפועל תל אביב בשבת בבלומפילד. במקביל, המועדון מנסה להכשיר את שני שחקנים שנעדרו בשבוע שעבר – הבלם איבן קריצ'אק והמגן דור מלול – במטרה לשפר את ההגנה. הפועל חיפה מתמודדת גם עם החלטת בית הדין לבוררות בספורט (CAS) בנוגע לאיסור העברות, אשר עשוי להשפיע על חלון ההעברות של ינואר. המאמ\"ן מדגיש את הצורך להפסיק את הקלות בהן הקבוצה ספגה שערים, ומדגיש את המטרה לאסוף נקודות כדי להימנע מהידרדרות למטה בטבלה.",
 "message": "🟡 בינוני · 🏥 פציעה · הפועל חיפה · 🗞 דיווח\n\n<b>חביבאללה ייעדר, ניסיון להכשיר את קריצ&#x27;אק ומלול</b>\n\nהחלוץ חביבאללה, שחקן הפועל חיפה, נפצע שוב במהלך המשחק האחרון מול הפועל באר שבע וייעדר לתקופה הקרובה. בעקבות הפציעה, הוא לא יהיה זמין למאמ&quot;ן חיים סילבס לקראת המשחק מול הפועל תל אביב בשבת בבלומפילד. במקביל, המועדון מנסה להכשיר את שני שחקנים שנעדרו בשבוע שעבר – הבלם איבן קריצ&#x27;אק והמגן דור מלול – במטרה לשפר את ההגנה. הפועל חיפה מתמודדת גם עם החלטת בית הדין לבוררות בספורט (CAS) בנוגע לאיסור העברות, אשר עשוי להשפיע על חלון ההעברות של ינואר. המאמ&quot;ן מדגיש את הצורך להפסיק את הקלות בהן הקבוצה ספגה שערים, ומדגיש את המטרה לאסוף נקודות כדי להימנע מהידרדרות למטה בטבלה.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/541943.html\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797490912.0434527,
+"title": "הומור של מומחה: סאפון אינו בין עשרת השוערים הטובים באירופה",
+"orig": "\"Il ne fait pas partie des 10 meilleurs en Europe\", l'avis tranché sur Matvey Safonov d'un spécialiste des gardiens",
+"team": "psg",
+"url": "https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/il-ne-fait-pas-partie-des-10-meilleurs-en-europe-l-avis-tranche-sur-matvey-safonov-d-un-specialiste-des-gardiens_AV-202612170170.html",
+"summary": "המאמן והאנליסט של השוערים תיירי ברנרט, שהופיע בתוכנית After Foot, הביע דעה חד משמעית על השוער של פריז סן ז'רמן, מתווי סאפון, וטען כי הוא אינו נמצא בין עשרת השוערים הטובים באירופה. ברנרט ציין כי סאפון, שמחזיק בתפקידו מאז ינואר 2026, מציג ביצועים יציבים אך נוטה להשאיר מרווחים במצבים שבהם שחקנים מתקרבים למרחק של שמונה עד תשע מטרים. הוא הוסיף כי השוער נוטה לסגור את השער רק ברגל אחת ובזרועות, מה שמאפשר מרחב פתוח למתנגדים. למרות זאת, סאפון סייע ל-PSG לזכות בליגת האלופות ובגביע האינטרקונטיננטלי, והקבוצה ממשיכה להצליח. ברנרט ציין גם כי בעייתו של סאפון היא קושי להתמודד עם בעיטות אל העמוד הראשון, תכונה שלפיה הוא נחשב חלש. הוא השווה זאת לשוער השני ברוסיה, אנטון מיטרישקין, שהצליח לסגור את העמוד הראשון באופן מושלם. לפי ברנרט, סאפון \"מתנהג כמו משוגע\" במצבים אלו, מה שמקשה על ביצועיו.",
+"message": "🟡 בינוני · 💬 ציטוט · פריז סן ז&#x27;רמן · 🗞 דיווח\n\n<b>הומור של מומחה: סאפון אינו בין עשרת השוערים הטובים באירופה</b>\n\nהמאמן והאנליסט של השוערים תיירי ברנרט, שהופיע בתוכנית After Foot, הביע דעה חד משמעית על השוער של פריז סן ז&#x27;רמן, מתווי סאפון, וטען כי הוא אינו נמצא בין עשרת השוערים הטובים באירופה. ברנרט ציין כי סאפון, שמחזיק בתפקידו מאז ינואר 2026, מציג ביצועים יציבים אך נוטה להשאיר מרווחים במצבים שבהם שחקנים מתקרבים למרחק של שמונה עד תשע מטרים. הוא הוסיף כי השוער נוטה לסגור את השער רק ברגל אחת ובזרועות, מה שמאפשר מרחב פתוח למתנגדים. למרות זאת, סאפון סייע ל-PSG לזכות בליגת האלופות ובגביע האינטרקונטיננטלי, והקבוצה ממשיכה להצליח. ברנרט ציין גם כי בעייתו של סאפון היא קושי להתמודד עם בעיטות אל העמוד הראשון, תכונה שלפיה הוא נחשב חלש. הוא השווה זאת לשוער השני ברוסיה, אנטון מיטרישקין, שהצליח לסגור את העמוד הראשון באופן מושלם. לפי ברנרט, סאפון &quot;מתנהג כמו משוגע&quot; במצבים אלו, מה שמקשה על ביצועיו.\n\n📰 לפי RMC Sport · <a href=\"https://rmcsport.bfmtv.com/football/clubs/paris-saint-germain/il-ne-fait-pas-partie-des-10-meilleurs-en-europe-l-avis-tranche-sur-matvey-safonov-d-un-specialiste-des-gardiens_AV-202612170170.html\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-17",
-"summaries": 25,
-"triages": 7,
-"last_triage": 1797489518.9675305,
+"summaries": 27,
+"triages": 8,
+"last_triage": 1797490867.7820225,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"ההתאמה המושלמת\": אוסקר גלוך בדרך לפרמיירליג? עודכ",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | \"אני אומר את זה מידיעה - מכבי תל אביב תתחזק משמעות",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ילדים ייכנסו חינם: הפועל ירושלים רוצה לנצח לראשונה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"הולאנד שחקן מהטופ, ושחקנים מהטופ צריכים לשחק בברצ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בפעם השנייה ברצף: פ.ס.ז׳ זכתה בגביע הבין יבשתי",
@@ -6115,6 +6130,8 @@
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | חביבאללה ייעדר, ניסיון להכשיר את קריצ'אק ומלול",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | PSG : Jérôme Rothen tire le signal d’alarme",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | La Copa: ilusión, engorro, escapatoria...",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 'We moved our Christmas do' - now Cod Army aim to "
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 'We moved our Christmas do' - now Cod Army aim to ",
+"verdict: relevant=True sport=football team=psg tier=2 dup=None partial=False | \"Il ne fait pas partie des 10 meilleurs en Europe\"",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Maragall olímpico, Maragall culé y Verano del 92"
 ]
 }
