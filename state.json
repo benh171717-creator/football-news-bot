@@ -1,20 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"148416384a32615c": 1796897022.144964,
-"b997561bfac75ebf": 1796897022.1449664,
-"957ca5dce3706486": 1796897022.1449826,
-"9fbf0dc55fe31b56": 1796897022.1449833,
-"b94bbc33075c5313": 1796897022.1449842,
-"1ebf271c12772738": 1796897022.1449924,
-"c5d53d5306ef0fd5": 1796897022.145136,
-"64768f059cc4fd7e": 1796897022.1451364,
-"fcb062452da3c8cf": 1796897022.1451972,
-"83e63091c362e8aa": 1796897022.1451979,
-"c9aa35ce6a7d1cad": 1796897022.1452248,
-"5ef1ae0c899d09bf": 1796897022.1452255,
-"0c6967885a013585": 1796897022.1452594,
-"fbe3348ec4b66858": 1796897022.4183614,
 "da9b5c21d0a7ce91": 1796897639.0925224,
 "2aa7cd330c6c8d02": 1796897639.0925617,
 "a8a66b6065e8116a": 1796897639.092618,
@@ -5687,7 +5673,10 @@
 "c2fbaec4ead81deb": 1797501228.8414297,
 "44c1daa0b0c3e40c": 1797501228.8414314,
 "484410a3cb7e8ea5": 1797501228.841432,
-"425afea2743dda16": 1797501252.2876961
+"425afea2743dda16": 1797501252.2876961,
+"c574d8e85b6c03ad": 1797501883.714632,
+"b420e7a333946ca8": 1797501883.7146347,
+"2ae4f59901008409": 1797501886.2577367
 },
 "sent": [
 {
@@ -6070,11 +6059,10 @@
 }
 ],
 "day": "2026-12-17",
-"summaries": 43,
+"summaries": 44,
 "triages": 16,
 "last_triage": 1797501228.7435079,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"On a l'impression que ce n'est plus un joueur du ",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | קשר הפועל חיפה ייעדר גם מול הפועל ת\"א. וגם: השחקני",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Sexta derrota europea seguida con un Sekulic muy p",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Adeyemi toma el testigo del lesionado Lamine",
@@ -6103,6 +6091,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל חלקן מנופחות: כשייכנסו כספים משמעותיים, ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"לא אוהב זרים וכהי עור\": אקס מכבי חיפ",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | דובר פאפוס התייחס לדיווח על בריאן קרבאלי: \"צריך קצ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי תאי עבד: \"כולם ראו שאחי הולך להוריד "
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי תאי עבד: \"כולם ראו שאחי הולך להוריד ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל ''זה עוד אחד מהגמרים שלנו'': בעירוני טברי"
 ]
 }
