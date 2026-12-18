@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"56b33c1ff648e0dc": 1796987983.0732586,
-"b85ef84939dd1d6d": 1796987983.2390306,
-"49b24f1965b81cdc": 1796987983.2390335,
-"358362ca00f34980": 1796987983.2390342,
-"156db02b12cd5ac4": 1796987988.2943408,
 "4c5129d123845a0c": 1796988616.114684,
 "652e49e993b34154": 1796989225.0611625,
 "42fc02e47b6ba40c": 1796989225.5261436,
@@ -5672,7 +5667,15 @@
 "66dce81630dac00e": 1797591863.1059415,
 "38d0622616ff2ab9": 1797591884.236892,
 "c9a59dfe32678570": 1797592516.7516258,
-"fc712cf548522a42": 1797592516.901904
+"fc712cf548522a42": 1797592516.901904,
+"a5888e8d7d621cf4": 1797593132.414746,
+"291a90b5165bbe6d": 1797593132.566322,
+"5222644c6de7202f": 1797593135.0916631,
+"d4e8977d2976b968": 1797593135.0916665,
+"61b95d64ce3072d7": 1797593135.0916672,
+"37f5b04b2138c8ea": 1797593135.091668,
+"b757c5bd04699ae9": 1797593135.0916688,
+"58dc73e2d1663285": 1797593157.0134683
 },
 "sent": [
 {
@@ -6028,11 +6031,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 36,
-"triages": 28,
-"last_triage": 1797591860.5308237,
+"summaries": 37,
+"triages": 29,
+"last_triage": 1797593132.4143898,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Flick tiene su ley",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי מוריניו נתן מחמאה מיוחדת ל",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית כוכב העבר של באיירן מינכן סימן את הבעי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי \"ננקוט צעדים משפטיים\": אל נאסר יוצאת ",
@@ -6061,6 +6063,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שני, ספורט1 ליגה אנגלית צ'אבי אלונסו אישר: כוכב צ'",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים רגע לפני הגמר ההיסטורי: ההתפתחות הדרמטית",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ליגת העל 14:00 בספורט1: ההרכבים של הפועל ירושלים ו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. PSG: suivez en live la conférence de press"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. PSG: suivez en live la conférence de press",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן סימנה מועמד לעמדת החלוץ, קארל י"
 ]
 }
