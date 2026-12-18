@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0922183711ba489f": 1796947909.8656247,
-"135e9990f582c52d": 1796947909.8657668,
-"20bc1a51ff11f4fe": 1796947909.9793108,
-"fe2b2bf3999e294d": 1796947909.9793117,
-"bdb2e784afd86158": 1796947935.3907557,
-"12191f6bd2c1a01f": 1796947956.1498084,
-"707e51061b6307f7": 1796947976.7899745,
-"2ae3a620bed82b8f": 1796947998.0621119,
 "c2d63a5f346f7bea": 1796948636.3213325,
 "021304c1de9fd01e": 1796948636.321478,
 "779b56bbe426a491": 1796948636.4181764,
@@ -5594,7 +5586,16 @@
 "2fc06afb094d289f": 1797552336.3272758,
 "5aadc0623841daa3": 1797552356.742209,
 "85f407a98f56babc": 1797552377.252936,
-"8036011cb387cbe0": 1797552397.556796
+"8036011cb387cbe0": 1797552397.556796,
+"c7a73426d445d091": 1797553035.3630285,
+"abb115087f1cbc57": 1797553039.9187195,
+"fc222c758cb0d025": 1797553040.6159017,
+"43b35f9ef8594cbd": 1797553041.9903197,
+"ff53b8cdf301cfcf": 1797553042.1767426,
+"7c0132cf475e4b41": 1797553042.4975703,
+"8c876fe18c61bdf3": 1797553042.7463088,
+"82ebc4c740d1300a": 1797553043.0573065,
+"d5768e819074b5b8": 1797553043.9838684
 },
 "sent": [
 {
@@ -5941,11 +5942,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 0,
+"summaries": 1,
 "triages": 1,
 "last_triage": 1797552267.0176902,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה אנגלית הבאים בתור? אחרי הזכייה של קיין: באנגל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי",
@@ -5974,6 +5974,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel"
 ]
 }
