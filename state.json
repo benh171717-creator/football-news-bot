@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6e7ad28640390b42": 1797003018.8052177,
-"708efb9547b568d8": 1797003018.8052204,
-"3d5f936dee977d65": 1797003018.8052216,
-"1badc0f83624fb66": 1797003018.8052225,
 "f852af49f9ec9d2d": 1797003647.3170447,
 "3968fc91a9a27d6a": 1797003647.3170483,
 "e9cae10599f14037": 1797004260.176732,
@@ -5684,7 +5680,12 @@
 "0a5fa879ba734757": 1797606559.9171257,
 "19ae924cfac745ba": 1797606559.9171302,
 "6e825d5fe8bccdbb": 1797607176.7597487,
-"1803549bf3773512": 1797607181.495905
+"1803549bf3773512": 1797607181.495905,
+"10cb8c7db1f0b9c3": 1797607812.4998121,
+"2eef146cee727045": 1797607812.4998155,
+"bb9a6b3bb596416c": 1797607812.4998171,
+"6e38a9a6827d1289": 1797607812.4998186,
+"cdcdd2053d1f1bb8": 1797607818.069662
 },
 "sent": [
 {
@@ -6022,11 +6023,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 46,
+"summaries": 47,
 "triages": 40,
 "last_triage": 1797607176.5310419,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי שחקן ריאל מדריד הטיל פצצה:",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | החשיפה המדהימה: סמפאולי ונשיא מארסיי עישנו ג'וינטי",
@@ -6055,6 +6055,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל זכרונות נעימים מבית\"ר: רוני ל",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות טובות לברצלונה: הכוכב שחוזר, ה"
 ]
 }
