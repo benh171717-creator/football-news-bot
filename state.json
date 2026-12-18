@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d991c5256025e9ec": 1797031808.285024,
-"c81b3da55dade09e": 1797031808.5401583,
-"b6b0097ed18f94f0": 1797031808.5401618,
 "5f1535b33fcf1776": 1797032448.2565122,
 "630e1d4ad713f057": 1797032448.256681,
 "291591dc58866ce9": 1797032448.5075748,
@@ -5657,7 +5654,13 @@
 "c517c80dafeda02f": 1797635882.0324724,
 "1ff6ed0525423c25": 1797636514.6127412,
 "7c56088fae8e7419": 1797636514.7364295,
-"cf172802e29d85c1": 1797636519.4564757
+"cf172802e29d85c1": 1797636519.4564757,
+"57d4949e67236eb8": 1797637151.2638457,
+"f658ef60fd93ee3b": 1797637151.2640107,
+"efad72c54d7ff1e6": 1797637151.264054,
+"a6e8c6937b49d050": 1797637151.387118,
+"f8deaf2453fba10b": 1797637151.3871205,
+"a3ae98156c5d70c3": 1797637155.8122268
 },
 "sent": [
 {
@@ -6004,11 +6007,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 69,
+"summaries": 70,
 "triages": 61,
 "last_triage": 1797633962.6339777,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל גיא חדידה לא ישחק יותר במכבי פתח תקוה: נח",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית אוריין גורן בדרך להופעה שנייה? נקבעה י",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | כדורגל ישראלי \"ברברים וקניבלים\": הביקורת החריפה על",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל זכרונות נעימים מבית\"ר: רוני ל",
@@ -6037,6 +6039,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת\"א בחצי הגמר ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לא רק כוכבי צ'לסי: גם רשפורד תועד במועדון לילה אחר",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | בגלל האבוקות נגד יובנטוס: אופ\"א הענישה את הפועל בא",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מד"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מד",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלם ליברפול חשף: \"אשתי החביאה ממני את כדורי השינה\""
 ]
 }
