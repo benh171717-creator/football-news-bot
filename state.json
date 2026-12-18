@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"aa3bebba7112b3c6": 1796976199.6302497,
-"d347de37e6c12107": 1796976199.6302533,
-"9623feb78c06c688": 1796976199.630254,
-"4b605a59807988c4": 1796976203.385586,
 "f34e47fdd3a460a7": 1796976813.723558,
 "19ecfca83eaf087b": 1796976813.7235663,
 "b6f97f5bc53d28a1": 1796976813.7235892,
@@ -5681,7 +5677,12 @@
 "f5856f3a1fa79468": 1797580399.6738682,
 "c7f37124c3b1af33": 1797580402.0460687,
 "7036570243dc14f9": 1797580402.0460708,
-"16af0d0aa727a449": 1797580402.0460715
+"16af0d0aa727a449": 1797580402.0460715,
+"801d5a204a9e5491": 1797581058.5751116,
+"a86e543c468b11a9": 1797581058.5751154,
+"cbaef9fd8e258ef1": 1797581058.5751169,
+"632ee6d87ff0dc2c": 1797581061.4444957,
+"d44a750c91c641d3": 1797581082.674204
 },
 "sent": [
 {
@@ -6028,11 +6029,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 26,
+"summaries": 27,
 "triages": 19,
 "last_triage": 1797580399.5884807,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול",
@@ -6061,6 +6061,7 @@
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | ראשון, ספורט2 ליגת העל חשש גדול בהפועל ב\"ש: כוכב ה",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק הטיל פצצה: \"אני רוצה לעזוב את ריאל מדריד\" 0",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל מכבי פתח תקוה סימנה כישרון מעבר לים: המהל",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל בית\"ר תמחק את הטראומה מהסיבוב"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל בית\"ר תמחק את הטראומה מהסיבוב",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר"
 ]
 }
