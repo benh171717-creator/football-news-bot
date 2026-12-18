@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fb36c80a51575906": 1796999271.0033958,
-"e4c8aa4fa3a1b69f": 1796999271.0034018,
-"f3d31a10ad5d7148": 1796999271.0034022,
-"2ae8d6d80e6ac9b2": 1796999271.0034032,
-"fea6cce9a37b9f9e": 1796999271.0034041,
 "e43abf70b9bb81a0": 1796999906.5970924,
 "6cd998de95aa10f3": 1796999906.7832592,
 "e92b101449e56e20": 1796999906.7832625,
@@ -5693,7 +5688,12 @@
 "f2ead95df7ed5de1": 1797604013.868093,
 "8473eadd7884a974": 1797604013.8680956,
 "645550b56d45f63d": 1797604013.8680968,
-"2a96acc995a98a9e": 1797604013.8680985
+"2a96acc995a98a9e": 1797604013.8680985,
+"76927787ff20656b": 1797604629.7851608,
+"1471105f1650663c": 1797604634.6201308,
+"8c57756458bcbb39": 1797604634.6201348,
+"68d8a6e7e8a78fb9": 1797604634.62014,
+"75c3e846d5f51be1": 1797604656.6238346
 },
 "sent": [
 {
@@ -6040,11 +6040,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 44,
-"triages": 37,
-"last_triage": 1797603356.1829894,
+"summaries": 45,
+"triages": 38,
+"last_triage": 1797604629.5667953,
 "debug": [
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל לא מתרגשת מאנדריק: \"טעות של שחקן צעיר\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כאוהד מנצ'סטר יונייטד, אני באמת מפחד מירידת ליגה |",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב",
@@ -6073,6 +6072,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית אוריין גורן בדרך להופעה שנייה? נקבעה י",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | כדורגל ישראלי \"ברברים וקניבלים\": הביקורת החריפה על",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל זכרונות נעימים מבית\"ר: רוני ל",
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת "
+"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו"
 ]
 }
