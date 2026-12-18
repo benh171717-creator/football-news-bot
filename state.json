@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b6180092cc4526b1": 1797016126.5723712,
-"4ec08222cbbe2349": 1797016126.5723755,
-"9dd04648af4c3e6c": 1797016126.5723765,
-"69d8e6f7404bdf02": 1797016126.5723784,
-"17600aee941a8387": 1797016126.5723815,
-"5b0d060184e20789": 1797016126.5723827,
 "cf23c2fafb3f6fa2": 1797016738.7166655,
 "8472842a37577d0c": 1797016738.7166965,
 "29535e194e1428bb": 1797016738.9244115,
@@ -5678,7 +5672,14 @@
 "3d5ed92d7e6477b4": 1797620561.0690103,
 "0d66d200887ea9e4": 1797620561.069015,
 "f460dcad955e20f9": 1797620561.0690172,
-"0a51dfab0b1521d1": 1797620561.0690188
+"0a51dfab0b1521d1": 1797620561.0690188,
+"5c1539cc3a6dfcc9": 1797621179.2346761,
+"5b4c1a63105152f5": 1797621179.2348096,
+"1c65b96f59b8e4fc": 1797621179.493625,
+"0f9f117cbfd1a15e": 1797621179.493632,
+"157f2e93054c5f08": 1797621179.4936326,
+"4de57272684bfdec": 1797621185.68582,
+"2d8c882684829e9e": 1797621207.485594
 },
 "sent": [
 {
@@ -5998,11 +5999,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 55,
-"triages": 50,
-"last_triage": 1797619903.974719,
+"summaries": 56,
+"triages": 51,
+"last_triage": 1797621179.2345316,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל בית\"ר תמחק את הטראומה מהסיבוב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית הכישרון של ריאל מדריד עשה ה",
@@ -6031,6 +6031,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | באיירן סימנה מועמד לעמדת החלוץ, קארל יפנה את המקום",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון כעס על דסה, והפסיק את אימון מכבי חיפה עוד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הזדמנות נוספת בדרך? ברצלונה הוגרלה מול ספורטינג חי",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בצל הבכורה של אוריין גורן: המחווה שעל"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בצל הבכורה של אוריין גורן: המחווה שעל",
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | ליגת העל אחרי התבוסה ליובנטוס: העונש שספגה הפועל ב"
 ]
 }
