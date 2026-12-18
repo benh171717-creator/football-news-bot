@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a496855a3e2b979c": 1796964973.0331087,
 "be9f670505158f1c": 1796965584.5960827,
 "a1b1c943a02f549f": 1796965584.5960877,
 "1d27c83a2195b48f": 1796965584.5960896,
@@ -5626,7 +5625,13 @@
 "93e4d7b616f58d6e": 1797568922.455748,
 "e87771187ddc1e9f": 1797569534.5087595,
 "88c84d56ddd6b2f7": 1797569534.5439703,
-"e82be8428bef5deb": 1797569536.5993743
+"e82be8428bef5deb": 1797569536.5993743,
+"bd1139e18de9c099": 1797570151.1946,
+"6cfbb5dda9fb0dc8": 1797570151.1946032,
+"ac0308a384c96274": 1797570151.8340483,
+"590c4139e8bb3788": 1797570173.3981516,
+"5c1a846c7ca60f54": 1797570194.816094,
+"5a62c8680d2d9a17": 1797570216.3851151
 },
 "sent": [
 {
@@ -5982,12 +5987,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 15,
-"triages": 10,
-"last_triage": 1797568773.7605047,
+"summaries": 17,
+"triages": 11,
+"last_triage": 1797570151.1942666,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל פדרו ברזאו נותח בהצלחה, כמה זמן מכבי חיפה",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כדורגל ישראלי בית\"ר ירושלים החתימה שחקן מהפועל ת\"א",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים באנגליה התמקדו בטעות השיפוט הנוגעת לענאן",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | הולאנד התחפש לסנטה קלאוס והותיר אוהד יונייטד בהלם ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית מכה ובשורה: העונש שספגה מארסיי וההחלטה",
@@ -6015,6 +6018,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הפצצה של אנדריק: \"רוצה לעזוב את ריאל מדריד כבר בינ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ¿Bellingham o Pedri? Y si Kroos tiene razón...",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Hoy, sorteo del resto de la Champions femenina par",
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל לא מתרגשת מאנדריק: \"טעות של שחקן צעיר\""
+"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל לא מתרגשת מאנדריק: \"טעות של שחקן צעיר\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כאוהד מנצ'סטר יונייטד, אני באמת מפחד מירידת ליגה |",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec"
 ]
 }
