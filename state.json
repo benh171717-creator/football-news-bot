@@ -5673,7 +5673,12 @@
 "b922492bfae554a0": 1797586767.0117936,
 "4f8b5d2d03641825": 1797586769.33398,
 "595995990026878c": 1797586769.333982,
-"be607ef0460f9ede": 1797586790.8717084
+"be607ef0460f9ede": 1797586790.8717084,
+"06bd4264b779f9dd": 1797587423.3386228,
+"4224901caa22025b": 1797587423.3386264,
+"ef03f2627e5402e7": 1797587423.338627,
+"9b33440ee50186d6": 1797587423.3386278,
+"65c35ffae3cc8654": 1797587426.2658844
 },
 "sent": [
 {
@@ -6029,11 +6034,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 31,
+"summaries": 32,
 "triages": 24,
 "last_triage": 1797586766.8870041,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carlos Espí marcó otro gol importante",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El mejor Barça de la era Flick ya tiene racha",
@@ -6062,6 +6066,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית הכישרון של ריאל מדריד עשה ה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי ת\"א צפויה לקבל חיזוק משמעותי לקראת ה",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגת העל \"אם נבקיע ננצח\": האופטימיות של טבריה לפני"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגת העל \"אם נבקיע ננצח\": האופטימיות של טבריה לפני",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | נבחרות ישראל בהתאחדות לכדורגל קיבלו החלטה: זה המאמ"
 ]
 }
