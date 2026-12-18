@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"1001f3870b117593": 1796981770.9644616,
-"2198f77b0afc5e0c": 1796981770.9644675,
-"a1aa26f2def6001f": 1796981775.710525,
 "d03fcd2d23f7d38d": 1796983012.7150338,
 "98eb4c3091650a80": 1796983017.892374,
 "f5ec785469005e1a": 1796983017.8923764,
@@ -5671,7 +5668,12 @@
 "7ef9d512ce57621c": 1797585499.9379504,
 "5b925682c9bb0aa7": 1797585499.937951,
 "80d046ed7910f756": 1797585521.5194361,
-"79d9702104af3104": 1797586156.34271
+"79d9702104af3104": 1797586156.34271,
+"08a8262e76c79253": 1797586766.887464,
+"b922492bfae554a0": 1797586767.0117936,
+"4f8b5d2d03641825": 1797586769.33398,
+"595995990026878c": 1797586769.333982,
+"be607ef0460f9ede": 1797586790.8717084
 },
 "sent": [
 {
@@ -6027,11 +6029,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 30,
-"triages": 23,
-"last_triage": 1797585497.2823205,
+"summaries": 31,
+"triages": 24,
+"last_triage": 1797586766.8870041,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carlos Espí marcó otro gol importante",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס",
@@ -6060,6 +6061,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית הכישרון של ריאל מדריד עשה ה",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי ת\"א צפויה לקבל חיזוק משמעותי לקראת ה"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי ת\"א צפויה לקבל חיזוק משמעותי לקראת ה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגת העל \"אם נבקיע ננצח\": האופטימיות של טבריה לפני"
 ]
 }
