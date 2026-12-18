@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ef7ad0ab38edd935": 1796967466.7213316,
 "0f90e4e7ab44856f": 1796968079.931751,
 "0954d460329641b1": 1796968079.9840388,
 "155cd264b2c345a6": 1796968079.9840405,
@@ -5633,18 +5632,17 @@
 "4c5e6cf7b06a6023": 1797572118.8276205,
 "3d5421e075882ec2": 1797572118.8276231,
 "ab82ca4f9dfc96a5": 1797572120.7592316,
-"4d5f59318ccbee93": 1797572143.6169374
+"4d5f59318ccbee93": 1797572143.6169374,
+"fcf88a912468b02a": 1797572776.209187,
+"7d443605ba0139f6": 1797572777.5595179,
+"e16aa500686128d3": 1797572777.559521,
+"3994c6d46e4abd96": 1797572777.5595217,
+"a214197f97c1f514": 1797572777.5595243,
+"7db67ede9a68e7fc": 1797572777.5595248,
+"d1f4ee2b2a34bf5b": 1797572777.5595257,
+"4ddbff76746eb74e": 1797572799.4646952
 },
 "sent": [
-{
-"ts": 1797399514.484613,
-"title": "מדריד מתמקם במניעת פציעות",
-"orig": "El Madrid va vaciando la enfermería",
-"team": "real_madrid",
-"url": "https://www.marca.com/futbol/real-madrid/opinion/2026/12/16/madrid-vaciando-enfermeria.html",
-"summary": "המאמן של ריאל מדריד מדווח על שיפור במצב הפציעות של הקבוצה, כאשר חזרה קצרה של מנדיי נגד אוסאנה סימלה את התקדמותה. בשתי העונות האחרות היו בעיות רציניות עם פציעות, כולל קרע ברצועה הצולבת ומחלות שריריות חוזרות. המקרה של מבאפיי, שבו נבדקה ברך טובה במקום ברך רעה, הוסיף למורכבות. המאמנים והצוות הרפואי עובדים על שיפור תהליכי הטיפול והבקרה. המטרה היא להבטיח שהקבוצה תישאר במצב פיזי מיטבי לקראת העונה הבאה.",
-"message": "🟡 בינוני · 🏥 פציעה · ריאל מדריד · 🗞 דיווח\n\n<b>מדריד מתמקם במניעת פציעות</b>\n\nהמאמן של ריאל מדריד מדווח על שיפור במצב הפציעות של הקבוצה, כאשר חזרה קצרה של מנדיי נגד אוסאנה סימלה את התקדמותה. בשתי העונות האחרות היו בעיות רציניות עם פציעות, כולל קרע ברצועה הצולבת ומחלות שריריות חוזרות. המקרה של מבאפיי, שבו נבדקה ברך טובה במקום ברך רעה, הוסיף למורכבות. המאמנים והצוות הרפואי עובדים על שיפור תהליכי הטיפול והבקרה. המטרה היא להבטיח שהקבוצה תישאר במצב פיזי מיטבי לקראת העונה הבאה.\n\n📰 לפי Marca · <a href=\"https://www.marca.com/futbol/real-madrid/opinion/2026/12/16/madrid-vaciando-enfermeria.html\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797401450.5023766,
 "title": "ריאל מדריד תחת חקירה של הנציבות האירופית על סיוע כלכלי",
@@ -5989,11 +5987,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 20,
-"triages": 12,
-"last_triage": 1797571440.144376,
+"summaries": 21,
+"triages": 13,
+"last_triage": 1797572776.16034,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל רוני לוי התייחס לתדמית של מכב",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה בדרך לזעזוע ענק? \"אם הוא מפסיד ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי שחקן ריאל מדריד למנצ'סטר יונייטד בינו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי האנזי פליק יאשר? ההצעה המפתיעה שהוגשה",
@@ -6022,6 +6019,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי שחקן ריאל מדריד הטיל פצצה:",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | החשיפה המדהימה: סמפאולי ונשיא מארסיי עישנו ג'וינטי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | החשיפה המדהימה: סמפאולי ונשיא מארסיי עישנו ג'וינטי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית אנדריק הטיל פצצה: \"אני רוצה לעזוב את ר"
 ]
 }
