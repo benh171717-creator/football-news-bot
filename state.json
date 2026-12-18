@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6ce70ee3eda9c788": 1797024929.611185,
-"d4319eeb5e4e447c": 1797024929.8837357,
-"0549e6539608f414": 1797024929.8837395,
-"0a3cc1eceb8db45c": 1797024929.8837419,
-"9b96b091332dd8ec": 1797024929.8837428,
-"40b1f8e0f793fdbe": 1797024929.8837433,
-"4b73959793f62b87": 1797024929.8837438,
 "8c7bc64f214bee92": 1797025544.7577968,
 "77c134305416daf5": 1797025544.7578084,
 "f9996da2cce97fd6": 1797025544.75781,
@@ -5676,7 +5669,11 @@
 "a4c2e98d0cab29e1": 1797629506.894245,
 "9502c6649cbc29d8": 1797629506.894249,
 "9b8545fc08c2df20": 1797629506.8942494,
-"6b1714902d8b64aa": 1797629506.8942502
+"6b1714902d8b64aa": 1797629506.8942502,
+"b2b9863cfd3dda65": 1797630119.3180325,
+"aa09b4c25f7ec191": 1797630119.3182015,
+"d108f9d7fb8bd05e": 1797630119.4639301,
+"d75c79951488e4bb": 1797630144.879491
 },
 "sent": [
 {
@@ -6005,11 +6002,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 61,
-"triages": 57,
-"last_triage": 1797628871.4794836,
+"summaries": 62,
+"triages": 58,
+"last_triage": 1797630119.3176577,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | נבחרות ישראל בהתאחדות לכדורגל קיבלו החלטה: זה המאמ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שני, ספורט1 ליגה אנגלית צ'אבי אלונסו אישר: כוכב צ'",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים רגע לפני הגמר ההיסטורי: ההתפתחות הדרמטית",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ליגת העל 14:00 בספורט1: ההרכבים של הפועל ירושלים ו",
@@ -6038,6 +6034,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי האנטישמיות ברשת והתקרית עם האירים: מ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | \"פה אני קובע מי משחק\": אלי דסה זומן לוועדת משמעת מ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | שלושה שינויים אצל זיו אריה, אבוקסיס חוזר לספסל בסכ",
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=1 dup=None partial=False | ציון 10: כץ הצטיין וסידר להפועל פ\"ת 0:1 על הפועל י"
+"verdict: relevant=True sport=football team=hapoel_jerusalem tier=1 dup=None partial=False | ציון 10: כץ הצטיין וסידר להפועל פ\"ת 0:1 על הפועל י",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה גרמנית יצאה לפגרה עם ניצחון: 0:2 לבאיירן מינכ"
 ]
 }
