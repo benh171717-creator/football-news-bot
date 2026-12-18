@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a23b35789b753cec": 1797026795.7075152,
-"a8ac97bdf2654205": 1797026795.7077494,
-"3f7095bece06e7c2": 1797026795.7077503,
-"73d6765e04a797c9": 1797026795.9755821,
-"eabda9251ffd073f": 1797026795.9755876,
-"43e4f3da34a8602f": 1797026804.1279888,
 "fa59a51b0bcb24e0": 1797027434.0321546,
 "3ed9bef1ce779e43": 1797027434.3052652,
 "e7f4d3efd9a8e0bd": 1797027434.305269,
@@ -5671,7 +5665,13 @@
 "21de2ed6bd5ef941": 1797631391.6546965,
 "318a5b2bd7c2f7ee": 1797631391.6546988,
 "e8fbc2950f33ac4d": 1797631391.6546993,
-"30955c87eb1b554e": 1797631416.990292
+"30955c87eb1b554e": 1797631416.990292,
+"4f60ff3671deeba7": 1797632046.1080468,
+"04ad036cd71d36e3": 1797632046.2461073,
+"941bdf8f4878d493": 1797632046.2461104,
+"444b4953927e428d": 1797632046.246111,
+"d85e384d70368885": 1797632046.2461138,
+"d9bbd6c5349235c9": 1797632051.3926826
 },
 "sent": [
 {
@@ -6000,11 +6000,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 63,
+"summaries": 64,
 "triages": 59,
 "last_triage": 1797631391.5150905,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים רגע לפני הגמר ההיסטורי: ההתפתחות הדרמטית",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ליגת העל 14:00 בספורט1: ההרכבים של הפועל ירושלים ו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. PSG: suivez en live la conférence de press",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן סימנה מועמד לעמדת החלוץ, קארל י",
@@ -6033,6 +6032,7 @@
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | שלושה שינויים אצל זיו אריה, אבוקסיס חוזר לספסל בסכ",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=1 dup=None partial=False | ציון 10: כץ הצטיין וסידר להפועל פ\"ת 0:1 על הפועל י",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה גרמנית יצאה לפגרה עם ניצחון: 0:2 לבאיירן מינכ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים אחרי חצי שנה בלבד: הדיווח המפתיע לגבי עת"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים אחרי חצי שנה בלבד: הדיווח המפתיע לגבי עת",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מארסיי בסכנת הרחקה מאירופה, הוולודרום ייסגר לקהל ע"
 ]
 }
