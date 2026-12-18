@@ -5596,7 +5596,16 @@
 "89cdf2014674453e": 1797564179.4497893,
 "4df88f7e14a7dc41": 1797564179.6464663,
 "e536fdb2378b3f7b": 1797564179.7654777,
-"c2db1224b2c2aa24": 1797564179.88428
+"c2db1224b2c2aa24": 1797564179.88428,
+"5b47b2c04a7a92f2": 1797564789.8915884,
+"f365b8f9d28a5111": 1797564791.61151,
+"2a9f17abd637ef31": 1797564811.7337687,
+"2a2bb3b8042cdc75": 1797564831.8575487,
+"fc30e482229461eb": 1797564852.0423021,
+"009c649c0c1d78d8": 1797564873.6666503,
+"b343d2171860846e": 1797564893.8297415,
+"2b33187b4fa8dc24": 1797564914.0150278,
+"f6e85cb9d5b333ab": 1797564934.1133616
 },
 "sent": [
 {
@@ -5943,12 +5952,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 4,
+"summaries": 6,
 "triages": 8,
 "last_triage": 1797562168.4693453,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב",
@@ -5976,6 +5983,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carlos Espí marcó otro gol importante",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס"
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El mejor Barça de la era Flick ya tiene racha",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Sombras y luces"
 ]
 }
