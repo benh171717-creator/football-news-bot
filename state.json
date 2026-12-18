@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c932a0f5532d6816": 1797012994.1861486,
-"e9fcbe2d99bf7513": 1797012994.186152,
-"249bf0e399e04398": 1797012994.186154,
-"bffa7899e38ce36d": 1797012994.1861556,
-"7e75cc969e443dd4": 1797013002.9292274,
-"d93bc4daae662ee8": 1797013002.92924,
 "eb7b043bf4ea3eb5": 1797013631.648866,
 "1648c8d575d9eca6": 1797013631.8533478,
 "bc84e2ebae25dbd2": 1797013631.8533514,
@@ -5693,7 +5687,10 @@
 "608be0567a215b2d": 1797617378.184203,
 "defe975858c27636": 1797617378.1842036,
 "11c131b5a705bd27": 1797617378.1842043,
-"a771a8061f75ce70": 1797617378.184207
+"a771a8061f75ce70": 1797617378.184207,
+"b0e21cc8b2961f8c": 1797618008.165783,
+"168d940cc5399e84": 1797618008.165787,
+"91b9f4c464a2f209": 1797618015.5521624
 },
 "sent": [
 {
@@ -6031,11 +6028,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 53,
+"summaries": 54,
 "triages": 48,
 "last_triage": 1797617371.9065351,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק הטיל פצצה: \"אני רוצה לעזוב את ריאל מדריד\" 0",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל מכבי פתח תקוה סימנה כישרון מעבר לים: המהל",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל בית\"ר תמחק את הטראומה מהסיבוב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר",
@@ -6064,6 +6060,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בגלל אלי דסה: רן בן שמעון פוצץ את אימון מכבי חיפה ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי גם ברצלונה כבר בעקבותיו: פורטוגל מצאה",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | באיירן סימנה מועמד לעמדת החלוץ, קארל יפנה את המקום",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון כעס על דסה, והפסיק את אימון מכבי חיפה עוד"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון כעס על דסה, והפסיק את אימון מכבי חיפה עוד",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הזדמנות נוספת בדרך? ברצלונה הוגרלה מול ספורטינג חי"
 ]
 }
