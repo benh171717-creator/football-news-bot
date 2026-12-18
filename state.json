@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"dec410e00f82e071": 1796979289.4127307,
-"1a7f0b10d9c76c9b": 1796979289.412734,
-"9dd54d556b38b5d2": 1796979289.4127362,
-"64d59eab692ade2c": 1796979289.4127371,
-"078c599dbea3ac1e": 1796979289.4127378,
-"b701c5fee71ba1d1": 1796979294.643632,
-"843f53403600a41e": 1796979294.643634,
-"442e4a919e7b3972": 1796979294.6436367,
-"62e2452484125b1e": 1796979294.6436372,
-"09696461c72125d0": 1796979294.6436403,
 "dd9fcfa3e8bce59b": 1796979921.6062086,
 "35fc8391f06b375e": 1796979921.6062126,
 "753ddb7ced81048d": 1796979921.6062143,
@@ -5673,7 +5663,15 @@
 "510eff3ec320f6b4": 1797582986.5870283,
 "d79bfa9eca4752a3": 1797583617.4533827,
 "e6f27ae8bda9dd33": 1797583617.453387,
-"52ae5eb27a5de522": 1797583617.4533882
+"52ae5eb27a5de522": 1797583617.4533882,
+"580a57aaa4e8e533": 1797584231.4747994,
+"4db5fc2fc1a5e120": 1797584231.4748032,
+"639fb348fa7e6c0c": 1797584233.6351385,
+"b1afe1c798651e6a": 1797584233.6351433,
+"d032d85db1898d0b": 1797584233.6351457,
+"43a055fca0981838": 1797584233.6351469,
+"2767442d248b343b": 1797584233.6351483,
+"81b8bbc67b8ef6fa": 1797584254.793009
 },
 "sent": [
 {
@@ -6020,11 +6018,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 28,
-"triages": 21,
-"last_triage": 1797582983.6389613,
+"summaries": 29,
+"triages": 22,
+"last_triage": 1797584231.365597,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד",
@@ -6053,6 +6050,7 @@
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל מכבי פתח תקוה סימנה כישרון מעבר לים: המהל",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל בית\"ר תמחק את הטראומה מהסיבוב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית הכישרון של ריאל מדריד עשה ה"
 ]
 }
