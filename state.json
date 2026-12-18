@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ee606ddc5b3fc9ed": 1796984258.1654232,
-"718896b0758d6c64": 1796984258.1654248,
-"665a262449d406fd": 1796984258.3098245,
-"894b2ed4bbaa813d": 1796984262.2991395,
-"f2b556b5fc1a337f": 1796984262.2991443,
 "800fda86f0b2766a": 1796984889.886849,
 "eea43ae6e80fc66c": 1796984889.8868535,
 "d6efa9a075f5918a": 1796985498.9432378,
@@ -5670,18 +5665,17 @@
 "bc11947d157bcc63": 1797588688.7689915,
 "6d9a45f292c2b802": 1797588688.7689936,
 "79f05b68f36a24ee": 1797588688.7689943,
-"a52e7c4f09703167": 1797588692.3620186
+"a52e7c4f09703167": 1797588692.3620186,
+"a4155f5818cfe37a": 1797589326.6329205,
+"5f20019ac84cae49": 1797589329.750784,
+"78da1508625da49a": 1797589329.7507882,
+"fa3011e7206ed3ec": 1797589329.750789,
+"ead82bc0cedffbc0": 1797589329.7507896,
+"48e900c8e7ea1f06": 1797589329.7507904,
+"52c9561be0abef52": 1797589329.7507918,
+"dd8e758fdeb60ab9": 1797589351.2896798
 },
 "sent": [
-{
-"ts": 1797416135.8223045,
-"title": "מכבי נתניה: כרטיסים לבית\"ר ירושלים ויחזורו של ווטארה",
-"orig": "ליגת העל זעם גדול בקרב אוהדי נתניה לקראת בית\"ר ירושלים, בהנהלה הזהירו 16.12.26",
-"team": "maccabi_netanya",
-"url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2024139/",
-"summary": "במכבי נתניה מצפים לאצטדיון מלא לקראת המשחק מול בית\"ר ירושלים, אך המועדון הקצה כ-6,500 כרטיסים לאוהדי היריבה, בעוד שהמנכ\"ל היוצא, גיל לב, מאשימים את ההחלטה. האוהדים של היהלומים מתווכחים על ההקצאה ומזכירים לא למכור או להעביר מנויים. מצד שני, הקשר עזיז ווטארה החלים מפציעה וחזר לאימונים מלאים, צפוי לפתוח בהרכב. גם המגן גרגורי מורוזוב יחזור לסגל לאחר עונש הרחקה במשחק נגד בני סכנין.",
-"message": "🟡 בינוני · 🏥 פציעה · מכבי נתניה · 🗞 דיווח\n\n<b>מכבי נתניה: כרטיסים לבית&quot;ר ירושלים ויחזורו של ווטארה</b>\n\nבמכבי נתניה מצפים לאצטדיון מלא לקראת המשחק מול בית&quot;ר ירושלים, אך המועדון הקצה כ-6,500 כרטיסים לאוהדי היריבה, בעוד שהמנכ&quot;ל היוצא, גיל לב, מאשימים את ההחלטה. האוהדים של היהלומים מתווכחים על ההקצאה ומזכירים לא למכור או להעביר מנויים. מצד שני, הקשר עזיז ווטארה החלים מפציעה וחזר לאימונים מלאים, צפוי לפתוח בהרכב. גם המגן גרגורי מורוזוב יחזור לסגל לאחר עונש הרחקה במשחק נגד בני סכנין.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2024139/\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797421253.7655764,
 "title": "עירוני טבריה מבקשת 10 מיליון שקל לשישה חודשים הקרובים",
@@ -6026,11 +6020,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 33,
-"triages": 25,
-"last_triage": 1797588056.3461037,
+"summaries": 34,
+"triages": 26,
+"last_triage": 1797589326.4919207,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El mejor Barça de la era Flick ya tiene racha",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Sombras y luces",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Flick tiene su ley",
@@ -6059,6 +6052,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי ת\"א צפויה לקבל חיזוק משמעותי לקראת ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגת העל \"אם נבקיע ננצח\": האופטימיות של טבריה לפני",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | נבחרות ישראל בהתאחדות לכדורגל קיבלו החלטה: זה המאמ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שני, ספורט1 ליגה אנגלית צ'אבי אלונסו אישר: כוכב צ'"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שני, ספורט1 ליגה אנגלית צ'אבי אלונסו אישר: כוכב צ'",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים רגע לפני הגמר ההיסטורי: ההתפתחות הדרמטית"
 ]
 }
