@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"42c2e6bc99115b74": 1796993641.1743956,
-"70191a67a0b70b50": 1796993641.1746056,
-"49fcba4df4a3f1fc": 1796993641.3696694,
-"b1876ae5743ca430": 1796993641.3696747,
-"d335cbe262da0f7c": 1796993641.3696756,
 "e9cc70f904e824fb": 1796994253.3009508,
 "3bac487484d18158": 1796994253.3009539,
 "d609604fd8161f90": 1796994253.3009548,
@@ -5696,7 +5691,13 @@
 "caf71416d9f0f016": 1797598205.7683427,
 "36681a1411918f63": 1797598205.7683432,
 "04dffca974e4bd9b": 1797598205.7683463,
-"b61e896bc3fcb695": 1797598209.1418748
+"b61e896bc3fcb695": 1797598209.1418748,
+"418b83dba5322afa": 1797598838.0536025,
+"81ef89208d08c8f2": 1797598838.2562299,
+"27972fa923be86e5": 1797598838.2562337,
+"6a0881e6a59739f0": 1797598838.2562351,
+"1a11a1b28e15801c": 1797598843.089563,
+"7039821541172210": 1797598864.4318054
 },
 "sent": [
 {
@@ -6034,11 +6035,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 40,
+"summaries": 41,
 "triages": 33,
 "last_triage": 1797598205.5524013,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Esperando el 2027",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הפצצה של אנדריק: \"רוצה לעזוב את ריאל מדריד כבר בינ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ¿Bellingham o Pedri? Y si Kroos tiene razón...",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Hoy, sorteo del resto de la Champions femenina par",
@@ -6067,6 +6067,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן סימנה מועמד לעמדת החלוץ, קארל י",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שבת, ספורט2 ליגיונרים \"עשוי ליהנות\": באנגליה הצביע",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי \"לא ערבב אותי ולא כלום\": ההודעה הדרמ",
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל גיא חדידה לא ישחק יותר במכבי פתח תקוה: נח"
+"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל גיא חדידה לא ישחק יותר במכבי פתח תקוה: נח",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית אוריין גורן בדרך להופעה שנייה? נקבעה י"
 ]
 }
