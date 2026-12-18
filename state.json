@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"bb1ce6bb19bcbbe3": 1796983646.2521725,
-"f4572580282f6ea5": 1796983646.397745,
-"6d241cd42d7acc08": 1796983646.397747,
-"29de7614058b1fc9": 1796983646.3977482,
-"43c22d1d0ff055e0": 1796983646.3977485,
-"0eeff37e18e5c2eb": 1796983646.3977506,
-"4d684abba8b9c375": 1796983646.3977509,
 "ee606ddc5b3fc9ed": 1796984258.1654232,
 "718896b0758d6c64": 1796984258.1654248,
 "665a262449d406fd": 1796984258.3098245,
@@ -5672,7 +5665,12 @@
 "d57a8e6aa23f37c1": 1797588056.3465936,
 "5fe72ec0b3453b3c": 1797588056.4824197,
 "71e8f4d5aceca743": 1797588056.4824238,
-"5ad51b6baae49a12": 1797588056.4824247
+"5ad51b6baae49a12": 1797588056.4824247,
+"c94fb04fe7dddceb": 1797588688.7689874,
+"bc11947d157bcc63": 1797588688.7689915,
+"6d9a45f292c2b802": 1797588688.7689936,
+"79f05b68f36a24ee": 1797588688.7689943,
+"a52e7c4f09703167": 1797588692.3620186
 },
 "sent": [
 {
@@ -6028,11 +6026,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 32,
+"summaries": 33,
 "triages": 25,
 "last_triage": 1797588056.3461037,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carlos Espí marcó otro gol importante",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El mejor Barça de la era Flick ya tiene racha",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Sombras y luces",
@@ -6061,6 +6058,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית הכישרון של ריאל מדריד עשה ה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי ת\"א צפויה לקבל חיזוק משמעותי לקראת ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגת העל \"אם נבקיע ננצח\": האופטימיות של טבריה לפני",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | נבחרות ישראל בהתאחדות לכדורגל קיבלו החלטה: זה המאמ"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | נבחרות ישראל בהתאחדות לכדורגל קיבלו החלטה: זה המאמ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שני, ספורט1 ליגה אנגלית צ'אבי אלונסו אישר: כוכב צ'"
 ]
 }
