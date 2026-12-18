@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9652cc7f25e30d16": 1796971815.8260036,
-"b2932cb785519fc2": 1796971815.8260057,
-"6f7e84452c29c327": 1796971818.555162,
 "e2c4ab9906110704": 1796972450.148126,
 "699b3c73e7aea468": 1796972450.2224805,
 "793392d21267c5b0": 1796973059.2642858,
@@ -5635,7 +5632,9 @@
 "a7e40b32c7927af5": 1797575953.8699157,
 "007e3369efdf4222": 1797576588.5426989,
 "370d22f0c0073a0f": 1797576588.542734,
-"b7b3811623f0aa12": 1797576590.1707036
+"b7b3811623f0aa12": 1797576590.1707036,
+"faa4e1ca80a9d519": 1797577220.022549,
+"9a2917a2e111bcec": 1797577222.337601
 },
 "sent": [
 {
@@ -5973,11 +5972,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 23,
+"summaries": 24,
 "triages": 16,
 "last_triage": 1797576588.542329,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי האנזי פליק יאשר? ההצעה המפתיעה שהוגשה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים נקודת המפנה של מנור סולומון? \"ככה ציפיתי",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | כדורגל ישראלי שחקן מכבי חיפה בדרך החוצה? \"קבוצת כד",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אירופית אייאקס וגלוך רק בפלייאוף ש",
@@ -6006,6 +6004,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | החשיפה המדהימה: סמפאולי ונשיא מארסיי עישנו ג'וינטי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית אנדריק הטיל פצצה: \"אני רוצה לעזוב את ר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בדרך לוומבלי: חלאילי ופאלאס יפגשו את ליברפול בחצי ",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | ראשון, ספורט2 ליגת העל חשש גדול בהפועל ב\"ש: כוכב ה"
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | ראשון, ספורט2 ליגת העל חשש גדול בהפועל ב\"ש: כוכב ה",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק הטיל פצצה: \"אני רוצה לעזוב את ריאל מדריד\" 0"
 ]
 }
