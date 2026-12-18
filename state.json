@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b03ef72f96e3995a": 1797026184.2948704,
-"ae2c75bc67d4e0d0": 1797026184.2949038,
-"e78cca7f36c04ebc": 1797026184.2951567,
-"6d8b7818311d10c7": 1797026184.5605588,
-"d7afa1d671933579": 1797026184.5605612,
-"d7a07d3b5530b4e5": 1797026184.560562,
-"c02c2f325e5428a9": 1797026184.5605643,
 "a23b35789b753cec": 1797026795.7075152,
 "a8ac97bdf2654205": 1797026795.7077494,
 "3f7095bece06e7c2": 1797026795.7077503,
@@ -5674,7 +5667,11 @@
 "44941c813528687d": 1797630776.8522828,
 "d9b852e35d999324": 1797630776.8522856,
 "7a2eecf768399b8c": 1797630776.8522868,
-"5f0fa5a899201b85": 1797630776.8522882
+"5f0fa5a899201b85": 1797630776.8522882,
+"21de2ed6bd5ef941": 1797631391.6546965,
+"318a5b2bd7c2f7ee": 1797631391.6546988,
+"e8fbc2950f33ac4d": 1797631391.6546993,
+"30955c87eb1b554e": 1797631416.990292
 },
 "sent": [
 {
@@ -6003,11 +6000,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 62,
-"triages": 58,
-"last_triage": 1797630119.3176577,
+"summaries": 63,
+"triages": 59,
+"last_triage": 1797631391.5150905,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | שני, ספורט1 ליגה אנגלית צ'אבי אלונסו אישר: כוכב צ'",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגיונרים רגע לפני הגמר ההיסטורי: ההתפתחות הדרמטית",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=3 dup=None partial=False | ליגת העל 14:00 בספורט1: ההרכבים של הפועל ירושלים ו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | DIRECT. PSG: suivez en live la conférence de press",
@@ -6036,6 +6032,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | \"פה אני קובע מי משחק\": אלי דסה זומן לוועדת משמעת מ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | שלושה שינויים אצל זיו אריה, אבוקסיס חוזר לספסל בסכ",
 "verdict: relevant=True sport=football team=hapoel_jerusalem tier=1 dup=None partial=False | ציון 10: כץ הצטיין וסידר להפועל פ\"ת 0:1 על הפועל י",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה גרמנית יצאה לפגרה עם ניצחון: 0:2 לבאיירן מינכ"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה גרמנית יצאה לפגרה עם ניצחון: 0:2 לבאיירן מינכ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים אחרי חצי שנה בלבד: הדיווח המפתיע לגבי עת"
 ]
 }
