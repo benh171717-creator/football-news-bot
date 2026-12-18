@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9c39cd16c30060d1": 1796949252.396798,
-"33a79892a68427f5": 1796949277.1048887,
-"40a5cd4598a9bd06": 1796949298.4076831,
-"9fa01bcfb97948ad": 1796949319.1426148,
-"21f1d6bfd405b955": 1796949340.5434678,
 "ea1b01ad37e324e1": 1796949972.0498052,
 "323fa268c577139b": 1796949972.049806,
 "4b5b89496e8153de": 1796949972.1582897,
@@ -5590,7 +5585,15 @@
 "82ebc4c740d1300a": 1797553043.0573065,
 "d5768e819074b5b8": 1797553043.9838684,
 "e61b3260139788f8": 1797553658.247097,
-"b2a6a4bce8b11515": 1797553683.2178051
+"b2a6a4bce8b11515": 1797553683.2178051,
+"f5062c241af370d3": 1797554316.055593,
+"2b8377b3202895f8": 1797554316.055595,
+"fa609208a519265a": 1797554316.0556343,
+"39032b7de47979da": 1797554320.6872072,
+"a7142616218ef96b": 1797554322.2401888,
+"2ae3a620bed82b8f": 1797554343.760746,
+"decbbe911d156f77": 1797554363.972476,
+"508ab4e4c71607bc": 1797554384.217547
 },
 "sent": [
 {
@@ -5937,11 +5940,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 1,
+"summaries": 2,
 "triages": 2,
 "last_triage": 1797553658.2468698,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי הקאמבק הענק בדרך? לבנדובסקי הגיב לראש",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
@@ -5970,6 +5972,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד"
 ]
 }
