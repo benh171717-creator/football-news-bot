@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"bf54bc8bac7efd53": 1796950672.4932628,
-"afa807a31b83df2d": 1796950672.4932694,
-"972d49774f8161d3": 1796950672.4934287,
-"23acb73a739918f0": 1796950696.7097073,
-"97c460692704dd72": 1796950719.5206072,
-"c0168ac9d7e4c3b1": 1796950740.88164,
-"ba94e2e359d3a505": 1796950761.7855046,
-"6feb6302780c1826": 1796950782.0036705,
-"c87cf189e09d36e0": 1796950802.386564,
-"1be4921573170a96": 1796950822.786601,
-"effabf0f6353faeb": 1796950843.314676,
 "35f4562262c1ed11": 1796951454.292468,
 "43b3546cd6f43d10": 1796951454.2924852,
 "f0ebab9d8a916dad": 1796951454.292615,
@@ -5589,7 +5578,18 @@
 "853315f767a3deb8": 1797555046.7383795,
 "97341836945ab958": 1797555067.6639457,
 "3a3aa4b06171ff4a": 1797555088.7377043,
-"c02b441a66736e54": 1797555109.329693
+"c02b441a66736e54": 1797555109.329693,
+"cdbc04bb435f882f": 1797555741.5948405,
+"ab1e040b93a66f01": 1797555741.594855,
+"512634119108e109": 1797555741.5950577,
+"fa39185e054145bb": 1797555746.0461297,
+"04a8f5bbaede7bbe": 1797555746.7517178,
+"7e8c83a12e527b77": 1797555747.1654785,
+"9ab84d5122d72cc8": 1797555748.352233,
+"63fa716dd3d5213a": 1797555768.4495938,
+"ad59cfc5c21fa969": 1797555788.76681,
+"9ae8ef484912f62d": 1797555809.0053537,
+"be7b0e82b8176cee": 1797555829.3143616
 },
 "sent": [
 {
@@ -5936,11 +5936,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 2,
+"summaries": 3,
 "triages": 3,
 "last_triage": 1797555021.842492,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל \"אני מה זה מקווה שהוא לא יעשה אלי גוטמן מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית דרמה באימון באיירן מינכן: רעול פנים אי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי יניב קטן הדהים: \"גם לברצלונה אני לא ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית עסקת העשור: דיווח - ברצלונה תנסה להחתי",
@@ -5969,6 +5968,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק: אני רוצה לעזוב את ריאל מדריד",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carlos Espí marcó otro gol importante"
 ]
 }
