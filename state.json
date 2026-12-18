@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"d027f61ac3b71aa4": 1797029944.2522945,
-"6e427a9dd16c1df9": 1797029944.2522979,
-"e66a12b72d7b3afa": 1797029944.2523,
-"751e494569aa8a29": 1797029944.252301,
-"1a1aadc8f34fbf89": 1797029944.2523015,
 "b7068def63664cf3": 1797030559.1095865,
 "499a1e09c286546b": 1797030559.3689356,
 "f945a6ffaace9ee3": 1797030559.3689382,
@@ -5660,7 +5655,11 @@
 "82346ac23f6bec68": 1797634600.1097176,
 "7f8f49b56cbe0b66": 1797634600.2401037,
 "f2b1a4aaac3e453b": 1797634600.2401066,
-"ccc3bf9d22fad63e": 1797634605.2625847
+"ccc3bf9d22fad63e": 1797634605.2625847,
+"dad7e9420a1ce2f7": 1797635240.1705036,
+"f89ae43fbac92b42": 1797635240.2996635,
+"43ac700f6ea7d50d": 1797635240.2996662,
+"c64cd5ed7ec56a8d": 1797635244.7726114
 },
 "sent": [
 {
@@ -6007,11 +6006,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 66,
+"summaries": 67,
 "triages": 61,
 "last_triage": 1797633962.6339777,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן סימנה מועמד לעמדת החלוץ, קארל י",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שבת, ספורט2 ליגיונרים \"עשוי ליהנות\": באנגליה הצביע",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי \"לא ערבב אותי ולא כלום\": ההודעה הדרמ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל גיא חדידה לא ישחק יותר במכבי פתח תקוה: נח",
@@ -6040,6 +6038,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים אחרי חצי שנה בלבד: הדיווח המפתיע לגבי עת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מארסיי בסכנת הרחקה מאירופה, הוולודרום ייסגר לקהל ע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | \"היו למכבי תל אביב שני משחקים בלעדיו, וזו קטסטרופה",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת\"א בחצי הגמר "
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת\"א בחצי הגמר ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לא רק כוכבי צ'לסי: גם רשפורד תועד במועדון לילה אחר"
 ]
 }
