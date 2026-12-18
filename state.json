@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6a5ec152e28f0253": 1796962400.9655917,
 "f866c464c1f80129": 1796963013.2199798,
 "66ca74ee5ce5ba8d": 1796963036.6006458,
 "c35f878509af1eab": 1796963647.9483404,
@@ -5619,7 +5618,9 @@
 "62fe5aa00dd2e677": 1797566300.9387798,
 "8c77004a10978509": 1797566301.0197866,
 "5818ea6fe3c5a9e3": 1797566301.1754537,
-"fae2352a2f61e81c": 1797566915.754227
+"fae2352a2f61e81c": 1797566915.754227,
+"9ea4f21f42eafa55": 1797567524.866904,
+"8e044858ae625941": 1797567525.6510448
 },
 "sent": [
 {
@@ -5967,8 +5968,8 @@
 ],
 "day": "2026-12-18",
 "summaries": 7,
-"triages": 8,
-"last_triage": 1797562168.4693453,
+"triages": 9,
+"last_triage": 1797567524.8310552,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב",
