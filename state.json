@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4cacb7ef1eaf638c": 1796977442.5621576,
-"2f37df47b6720a5f": 1796977442.56216,
-"d8d02a626e690e9f": 1796977442.5621614,
 "31fd2d43c6c72109": 1796978050.35866,
 "7ccdf44fc46fe220": 1796978050.3586664,
 "bfe3e97d2f770917": 1796978050.4833438,
@@ -5681,7 +5678,8 @@
 "033d80d51d3b9f37": 1797581715.3885021,
 "349ff9cbd661a843": 1797581715.3885064,
 "857e1358fc6e2eb1": 1797581718.0878663,
-"0807e94dabdea0a4": 1797581718.0878718
+"0807e94dabdea0a4": 1797581718.0878718,
+"e7130c24eed474fd": 1797582353.4937544
 },
 "sent": [
 {
@@ -6028,11 +6026,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 27,
+"summaries": 28,
 "triages": 20,
 "last_triage": 1797581715.2875552,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 03:05 צפו עכשיו צפו בתקציר ליגה ספרדית הפעם בלי הפ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"הכל קרה קצת מהר\": גורן לא מסתפק בהופעת הבכורה בבר",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הצעת העתק של באיירן מינכן ושתי הענקיות שמחכות לאול",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Ligue Conférence: les quatre adversaires potentiel",
@@ -6061,6 +6058,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק הטיל פצצה: \"אני רוצה לעזוב את ריאל מדריד\" 0",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל מכבי פתח תקוה סימנה כישרון מעבר לים: המהל",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל בית\"ר תמחק את הטראומה מהסיבוב",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית \"שמילאן תשים את הכסף\": ריאל מדריד תיפר",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש"
 ]
 }
