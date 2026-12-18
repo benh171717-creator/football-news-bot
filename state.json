@@ -5605,7 +5605,15 @@
 "009c649c0c1d78d8": 1797564873.6666503,
 "b343d2171860846e": 1797564893.8297415,
 "2b33187b4fa8dc24": 1797564914.0150278,
-"f6e85cb9d5b333ab": 1797564934.1133616
+"f6e85cb9d5b333ab": 1797564934.1133616,
+"b93ebcbfafe4a853": 1797565547.7453058,
+"9412f449ad63b3d6": 1797565567.914816,
+"b5f362ddb576376a": 1797565588.0170574,
+"bbf6660fd846f735": 1797565608.255089,
+"a6ecdf858e16e362": 1797565628.4173815,
+"ee0dd1f711cc5c4a": 1797565648.5976892,
+"00251f1ea4309f49": 1797565668.8271153,
+"534a6b285a29a5f2": 1797565689.0168126
 },
 "sent": [
 {
@@ -5952,11 +5960,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 6,
+"summaries": 7,
 "triages": 8,
 "last_triage": 1797562168.4693453,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי יעלה לה 53 מיליון יורו: מנצ'סטר יוניי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה גרמנית באיירן הציעה שכר חסר תקדים, שתי קבוצות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ענפים נוספים מצדיעים ללוחמים: מכבי תל אביב ביקרה ב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה אנגלית תשבור שוב את שיא ההעברות בפרמיירליג? \"",
@@ -5985,6 +5992,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Carlos Espí marcó otro gol importante",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | שחקני הפועל תל אביב שנפרדו מדימיטריס איטודיס",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El mejor Barça de la era Flick ya tiene racha",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Sombras y luces"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Sombras y luces",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Flick tiene su ley"
 ]
 }
