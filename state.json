@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3a5b6cb75d876a28": 1797018655.4311528,
-"5f0368ba8ac746e3": 1797018655.4311564,
-"a59462d396ff9ce4": 1797018655.431192,
-"8c1baf48471bc097": 1797018655.4312446,
-"bc0cd4f9bfc6c79e": 1797018655.7038088,
-"b6049fa0886386ca": 1797018655.7038128,
-"2d32515b215115c7": 1797018655.7038136,
 "17b595f8c18838d4": 1797019271.3797085,
 "444c48fcf3dbac07": 1797019271.3799338,
 "f9c6f810695c2c4c": 1797019271.6515133,
@@ -5677,7 +5670,12 @@
 "164f95606dfc4288": 1797622482.4524508,
 "66efda97bc7eecd3": 1797622504.595842,
 "954aae05ec878f0a": 1797623138.1035914,
-"2aa501fca876c1c7": 1797623138.2506618
+"2aa501fca876c1c7": 1797623138.2506618,
+"95525895d76f1191": 1797623752.6268241,
+"9fe2e5cca6635ba6": 1797623752.626827,
+"71b84eb7eac234e8": 1797623755.6642034,
+"3ef64537fa579a8a": 1797623777.237605,
+"93ec91e42bf38fc9": 1797623799.4518247
 },
 "sent": [
 {
@@ -6006,11 +6004,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 57,
-"triages": 52,
-"last_triage": 1797622477.243057,
+"summaries": 58,
+"triages": 53,
+"last_triage": 1797623752.4843116,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי החלוץ שקושר לבאיירן מינכן הכחיש את הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגה ספרדית הכישרון של ריאל מדריד עשה ה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי ת\"א צפויה לקבל חיזוק משמעותי לקראת ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגת העל \"אם נבקיע ננצח\": האופטימיות של טבריה לפני",
@@ -6039,6 +6036,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הזדמנות נוספת בדרך? ברצלונה הוגרלה מול ספורטינג חי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בצל הבכורה של אוריין גורן: המחווה שעל",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | ליגת העל אחרי התבוסה ליובנטוס: העונש שספגה הפועל ב",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | רוני לוי יערוך שני שינויים בהרכב מכבי נתניה נגד בי"
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | רוני לוי יערוך שני שינויים בהרכב מכבי נתניה נגד בי",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי האנטישמיות ברשת והתקרית עם האירים: מ"
 ]
 }
