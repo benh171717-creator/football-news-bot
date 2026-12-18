@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"cde430871426170e": 1797010497.6292784,
-"f8f20da4b98c8289": 1797010497.629285,
 "263a62ce4bf9d985": 1797011129.4732606,
 "e1e7ac78f6b1d711": 1797011129.4732623,
 "9309b45e6f9ac7f9": 1797011129.4734585,
@@ -5692,7 +5690,15 @@
 "e1ca1d81cd2306d3": 1797614816.325311,
 "7e0dda94d1b9d7e3": 1797614816.3253114,
 "394c1ddc525c7869": 1797614823.3614068,
-"751465dcbffa3b27": 1797614823.3614128
+"751465dcbffa3b27": 1797614823.3614128,
+"48ffc1027e7d91bf": 1797615451.4401608,
+"4f0cd937b061000c": 1797615451.7175863,
+"f0f2c94ab4aa1ba4": 1797615451.7175891,
+"2cc6ae81da855272": 1797615451.71759,
+"07411caa9bdb5310": 1797615451.7175908,
+"1e2cf4df54d37c4b": 1797615451.717591,
+"2bf85c06edba820c": 1797615451.7175956,
+"b9777d417e27cb03": 1797615459.360043
 },
 "sent": [
 {
@@ -6030,11 +6036,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 51,
+"summaries": 52,
 "triages": 46,
 "last_triage": 1797614816.0511193,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בדרך לוומבלי: חלאילי ופאלאס יפגשו את ליברפול בחצי ",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | ראשון, ספורט2 ליגת העל חשש גדול בהפועל ב\"ש: כוכב ה",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אנדריק הטיל פצצה: \"אני רוצה לעזוב את ריאל מדריד\" 0",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל מכבי פתח תקוה סימנה כישרון מעבר לים: המהל",
@@ -6063,6 +6068,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: אופ\"א הטילה על מארסיי עונש יוצא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ענפים נוספים מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בגלל אלי דסה: רן בן שמעון פוצץ את אימון מכבי חיפה ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי גם ברצלונה כבר בעקבותיו: פורטוגל מצאה"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי גם ברצלונה כבר בעקבותיו: פורטוגל מצאה",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | באיירן סימנה מועמד לעמדת החלוץ, קארל יפנה את המקום"
 ]
 }
