@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2daac71a494dcdb1": 1796966830.2527716,
 "ef7ad0ab38edd935": 1796967466.7213316,
 "0f90e4e7ab44856f": 1796968079.931751,
 "0954d460329641b1": 1796968079.9840388,
@@ -5630,18 +5629,13 @@
 "f779444e2193842e": 1797571440.8185365,
 "5f483cc8dda3da93": 1797571461.585148,
 "32aaddd0ef4e441a": 1797571484.3553908,
-"16a16a39f3cd592d": 1797571505.686771
+"16a16a39f3cd592d": 1797571505.686771,
+"4c5e6cf7b06a6023": 1797572118.8276205,
+"3d5421e075882ec2": 1797572118.8276231,
+"ab82ca4f9dfc96a5": 1797572120.7592316,
+"4d5f59318ccbee93": 1797572143.6169374
 },
 "sent": [
-{
-"ts": 1797398842.4819458,
-"title": "בושנאק שוקל יציאה מבני סכנין לקראת חודשי החורף",
-"orig": "מכוכב לדמות שולית: בושנאק בדרך החוצה מסכנין",
-"team": "bnei_sakhnin",
-"url": "https://www.one.co.il/Article/541848.html",
-"summary": "ג'בייר בושנאק, ששיחק בעונה הקודמת חמש שערים ושני בישולים, מצוי בעמדה שונה בעונה הנוכחית ומקבל רק כ‑150 דקות משחק. הקבוצה מתקשה לייצר התקפה – תשעה שערים ב‑14 מחזורים – והפועל באר שבע הציעה כמיליון שקלים לרכישתו, אך דרישות כספיות של סכנין מנעו את ההשלמה. לפי ONE, לקראת חלון ההעברות של ינואר בושנאק נמצא במרכז הבדיקה של קבוצות ליגת העל, כאשר השחקן מבקש לצאת לדרך חדשה ולקבל יותר זמן משחק. אם סכנין תסכים לשחררו, הוא עשוי להצטרף למועדון אחר ולחזור להיות שחקן משמעותי במגרש.",
-"message": "🟡 בינוני · 🚨 העברה · בני סכנין · 🗞 דיווח\n\n<b>בושנאק שוקל יציאה מבני סכנין לקראת חודשי החורף</b>\n\nג&#x27;בייר בושנאק, ששיחק בעונה הקודמת חמש שערים ושני בישולים, מצוי בעמדה שונה בעונה הנוכחית ומקבל רק כ‑150 דקות משחק. הקבוצה מתקשה לייצר התקפה – תשעה שערים ב‑14 מחזורים – והפועל באר שבע הציעה כמיליון שקלים לרכישתו, אך דרישות כספיות של סכנין מנעו את ההשלמה. לפי ONE, לקראת חלון ההעברות של ינואר בושנאק נמצא במרכז הבדיקה של קבוצות ליגת העל, כאשר השחקן מבקש לצאת לדרך חדשה ולקבל יותר זמן משחק. אם סכנין תסכים לשחררו, הוא עשוי להצטרף למועדון אחר ולחזור להיות שחקן משמעותי במגרש.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/541848.html\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797399514.484613,
 "title": "מדריד מתמקם במניעת פציעות",
@@ -5995,12 +5989,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 18,
+"summaries": 20,
 "triages": 12,
 "last_triage": 1797571440.144376,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | הולאנד התחפש לסנטה קלאוס והותיר אוהד יונייטד בהלם ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית מכה ובשורה: העונש שספגה מארסיי וההחלטה",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל רוני לוי התייחס לתדמית של מכב",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל מכבי חיפה בדרך לזעזוע ענק? \"אם הוא מפסיד ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי שחקן ריאל מדריד למנצ'סטר יונייטד בינו",
@@ -6028,6 +6020,8 @@
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל לא מתרגשת מאנדריק: \"טעות של שחקן צעיר\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כאוהד מנצ'סטר יונייטד, אני באמת מפחד מירידת ליגה |",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב"
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי שחקן ריאל מדריד הטיל פצצה:",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | החשיפה המדהימה: סמפאולי ונשיא מארסיי עישנו ג'וינטי"
 ]
 }
