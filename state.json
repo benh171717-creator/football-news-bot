@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"85e4fdd9024a7fb1": 1796994886.6417499,
-"e5d878411cee8db3": 1796994886.6417534,
-"9e16bb1897a1af4d": 1796994886.6417546,
-"f096e210cc30647e": 1796994886.6417558,
-"4274facbdda0ac63": 1796994886.6417565,
 "5f02cd95f445b966": 1796995499.0420856,
 "0fdc7da73802ec7d": 1796995499.0420897,
 "2b80a10bc3e931a2": 1796995499.0420914,
@@ -5692,7 +5687,11 @@
 "fa8c0fd087fa4a67": 1797599501.3863049,
 "c2845c570d894c07": 1797599501.386307,
 "79b7e8c6c62bc330": 1797599501.3863087,
-"86a6d5f1f714f3de": 1797599501.3863094
+"86a6d5f1f714f3de": 1797599501.3863094,
+"bb79687298702662": 1797600131.2710047,
+"b24847122f7f2628": 1797600131.4811404,
+"66fca53d706739fe": 1797600131.4811435,
+"29389492d5970974": 1797600136.4145424
 },
 "sent": [
 {
@@ -6021,11 +6020,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 41,
+"summaries": 42,
 "triages": 34,
 "last_triage": 1797599497.2780006,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | הפצצה של אנדריק: \"רוצה לעזוב את ריאל מדריד כבר בינ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ¿Bellingham o Pedri? Y si Kroos tiene razón...",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Hoy, sorteo del resto de la Champions femenina par",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ריאל לא מתרגשת מאנדריק: \"טעות של שחקן צעיר\"",
@@ -6054,6 +6052,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שבת, ספורט2 ליגיונרים \"עשוי ליהנות\": באנגליה הצביע",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל ישראלי \"לא ערבב אותי ולא כלום\": ההודעה הדרמ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל גיא חדידה לא ישחק יותר במכבי פתח תקוה: נח",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית אוריין גורן בדרך להופעה שנייה? נקבעה י"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה ספרדית אוריין גורן בדרך להופעה שנייה? נקבעה י",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | כדורגל ישראלי \"ברברים וקניבלים\": הביקורת החריפה על"
 ]
 }
