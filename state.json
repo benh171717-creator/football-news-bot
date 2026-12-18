@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f2bac5660e1d974e": 1797000515.8506515,
-"c9d1de5b61340f51": 1797000515.8506565,
-"4c0cc55c41f77063": 1797000515.8506577,
-"468c0151a1cce0cb": 1797000515.8506584,
-"08573be1a74a66a2": 1797000516.644139,
-"d23b4bd5bcdc644c": 1797000524.495873,
-"ea75156b02643203": 1797000524.495875,
-"abec988aedc2e497": 1797000524.495879,
 "eea77bafb957d7e3": 1797001157.3880951,
 "c6a628f2b00b939f": 1797001157.3880994,
 "78f762dec3fc19ed": 1797001766.4127357,
@@ -5690,7 +5682,15 @@
 "68d8a6e7e8a78fb9": 1797604634.62014,
 "75c3e846d5f51be1": 1797604656.6238346,
 "d22f15642566092f": 1797605284.7741396,
-"1d9d246749b6ea03": 1797605284.774144
+"1d9d246749b6ea03": 1797605284.774144,
+"9d660ede7cce9063": 1797605901.7145326,
+"35e380711546eca2": 1797605901.714536,
+"6cdb13fc370ceef0": 1797605901.7145367,
+"66ed76b47326606f": 1797605901.714538,
+"04dc1126d29b9643": 1797605901.7145386,
+"fa3b98b3ef1796aa": 1797605906.109573,
+"7f6c5e4def6ccd8e": 1797605906.1095755,
+"f07fa4d20eff1db7": 1797605927.8321118
 },
 "sent": [
 {
@@ -6037,11 +6037,10 @@
 }
 ],
 "day": "2026-12-18",
-"summaries": 45,
-"triages": 38,
-"last_triage": 1797604629.5667953,
+"summaries": 46,
+"triages": 39,
+"last_triage": 1797605901.4900923,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כאוהד מנצ'סטר יונייטד, אני באמת מפחד מירידת ליגה |",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר כדורגל עולמי שחקן ריאל מדריד הטיל פצצה:",
@@ -6070,6 +6069,7 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | כדורגל ישראלי \"ברברים וקניבלים\": הביקורת החריפה על",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל זכרונות נעימים מבית\"ר: רוני ל",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת ",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור"
 ]
 }
