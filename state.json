@@ -5677,7 +5677,8 @@
 "c2ee67edb002aacf": 1797594402.896005,
 "652e49e993b34154": 1797595034.1078742,
 "c90081d29a7e2752": 1797595034.2778032,
-"43c0af5475b5fe3f": 1797595037.948997
+"43c0af5475b5fe3f": 1797595037.948997,
+"740711389a6be7da": 1797595669.0786242
 },
 "sent": [
 {
@@ -6016,8 +6017,8 @@
 ],
 "day": "2026-12-18",
 "summaries": 38,
-"triages": 30,
-"last_triage": 1797594399.9605079,
+"triages": 31,
+"last_triage": 1797595668.3927968,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה גרמנית כוכב העבר של באיירן מינכן סימן את הבעי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי \"ננקוט צעדים משפטיים\": אל נאסר יוצאת ",
