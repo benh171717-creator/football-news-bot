@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"78f762dec3fc19ed": 1797001766.4127357,
-"6070b83778821269": 1797001766.4127407,
-"20ed2549a21e830a": 1797001773.8484442,
-"21269769bc0ff494": 1797001773.848451,
-"eab36b3b595f283b": 1797001773.848454,
-"752dae0433598b49": 1797002400.923123,
-"a99e8bddbf1e585d": 1797002400.9231286,
-"032d5bb45aeefac9": 1797002400.923129,
 "6e7ad28640390b42": 1797003018.8052177,
 "708efb9547b568d8": 1797003018.8052204,
 "3d5f936dee977d65": 1797003018.8052216,
@@ -5690,7 +5682,9 @@
 "7f6c5e4def6ccd8e": 1797605906.1095755,
 "f07fa4d20eff1db7": 1797605927.8321118,
 "0a5fa879ba734757": 1797606559.9171257,
-"19ae924cfac745ba": 1797606559.9171302
+"19ae924cfac745ba": 1797606559.9171302,
+"6e825d5fe8bccdbb": 1797607176.7597487,
+"1803549bf3773512": 1797607181.495905
 },
 "sent": [
 {
@@ -6029,8 +6023,8 @@
 ],
 "day": "2026-12-18",
 "summaries": 46,
-"triages": 39,
-"last_triage": 1797605901.4900923,
+"triages": 40,
+"last_triage": 1797607176.5310419,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El Barça de Flick es el menos protestón que se rec",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה עבדו על נקודת התורפה שלהם העונה. וגם: ההתלב",
