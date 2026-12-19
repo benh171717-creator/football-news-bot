@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"336093b1b9252bb8": 1797077466.6152644,
-"0f5116f793ed66d0": 1797077466.6152673,
-"5b2a98e4d214cddb": 1797077466.6152678,
-"69c0b247d826f716": 1797077470.1406481,
-"35c760ec2f6df59b": 1797077470.140651,
-"cbc32a3bc93ea3fe": 1797077470.1406517,
 "5bca5e91ed777a51": 1797078099.905003,
 "c599b9405003379f": 1797078099.9050064,
 "b147ba1ffc9826d7": 1797078099.9050071,
@@ -5703,7 +5697,12 @@
 "18246cc340bf33a9": 1797681168.5770442,
 "a40676eb80c915dc": 1797681170.519074,
 "e4d44f609f44da79": 1797681191.2928429,
-"dcd42df577169e6d": 1797681821.6002178
+"dcd42df577169e6d": 1797681821.6002178,
+"771e4e1890b8f691": 1797682451.421078,
+"66f95a953866aaed": 1797682451.4210823,
+"9c6f20a8f547bd1e": 1797682451.4210837,
+"8746feadaf386f1c": 1797682453.4983556,
+"7ec9053626efbd5c": 1797682475.1734695
 },
 "sent": [
 {
@@ -6041,11 +6040,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 51,
-"triages": 24,
-"last_triage": 1797681168.4532726,
+"summaries": 52,
+"triages": 25,
+"last_triage": 1797682451.2928834,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | על השחתת הכדורגל וגניבת התארים: למה אסור לרחם על מ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"זה אסון מוחלט\": מאמנו של ענאן חלאילי יוצא למאבק ב",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון התאכזב מדסה, שעשוי להיענש ולא לפתוח מול מ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las claves del Barça-Real Sociedad, por el Lobo Ca",
@@ -6074,6 +6072,7 @@
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ראשון, ספורט2 ליגת העל בהפועל באר שבע רוצים לשפר א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל אחד הסמלים של מכבי חיפה גילה למה הקיא לפנ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגיונרים מבוקש גם בליגת העל: הקבוצה שבה עשוי לחתו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגיונרים ב-14:30: מנור סולומון בהרכב ווסטהאם מול "
 ]
 }
