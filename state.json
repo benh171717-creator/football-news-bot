@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"515a880da4707591": 1797116967.101425,
-"11c15b03af50db3a": 1797116967.3106349,
 "d6723158e29deb0e": 1797117578.7946448,
 "a4a97e87940f6625": 1797117578.7946477,
 "335a4ac00b02e1db": 1797117578.7946484,
@@ -5734,7 +5732,10 @@
 "c53a64c9dccce93b": 1797721331.837087,
 "6c0de3ec45ba3789": 1797721332.0101135,
 "42a138ca1dd4c3e2": 1797721332.010116,
-"a146bc07b92e4083": 1797721355.114123
+"a146bc07b92e4083": 1797721355.114123,
+"4d166553c56d7717": 1797721985.5730035,
+"2237aa41f51e5e8b": 1797721985.5730062,
+"0559d77b7f133f55": 1797721988.9361205
 },
 "sent": [
 {
@@ -6099,11 +6100,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 83,
+"summaries": 84,
 "triages": 55,
 "last_triage": 1797721331.836881,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי פניית פרסה: מכירת הענק של אקס הפועל ת",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | 02:18 צפו עכשיו ישיר בספורט4 ליגת העל הפועל תל אבי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו ברגע הפציעה דאגה באנגליה ממצבו של מנור סולומון",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי בעיטות, נשיכות ונגיחות: האישומים החדש",
@@ -6132,6 +6132,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שישייה קלילה: פ.ס.ז' בשלב הבא בגביע הצרפתי",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"זה הזמן למקסימום נקודות\": סימני השאלה בהפועל באר ",
 "verdict: relevant=True sport=football team=מכבי נתניה tier=1 dup=None partial=False | אלמוג כהן: \"עזו היחיד שמביא אקסטרה. אצילי פחות התא",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | היהלום של מכבי נתניה כבש בפעם השנייה העונה. זהו מת"
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | היהלום של מכבי נתניה כבש בפעם השנייה העונה. זהו מת",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית "
 ]
 }
