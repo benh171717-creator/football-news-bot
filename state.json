@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"9e6954d5f2b14e91": 1797060670.7645824,
-"65c83ac4a9def523": 1797060670.7645838,
-"47870f78dff5afd0": 1797060670.7645845,
-"7555e048efe7c9e8": 1797060670.7645848,
-"f44fbc360ee43143": 1797060674.7042022,
 "5bec5b0a65526f93": 1797061304.479295,
 "f7c2940f06a049d0": 1797061304.4792972,
 "9908da4bd46728d9": 1797061304.4792984,
@@ -5697,7 +5692,16 @@
 "be88253f46949b3d": 1797664705.3391628,
 "ef6e7ea0cce15845": 1797665314.211238,
 "bb55168428483e0f": 1797665315.118836,
-"3e94548d7bff46e7": 1797665336.4706135
+"3e94548d7bff46e7": 1797665336.4706135,
+"ccda9e6ac4d23afd": 1797665943.8982246,
+"0a4b41900c7d52dc": 1797665943.8982296,
+"5448c201ce0471bc": 1797665943.94532,
+"5114d788d56fa2e0": 1797665943.9453223,
+"5271d56235ba4c16": 1797665943.9453228,
+"9eb3bc5175e44e12": 1797665945.340856,
+"24aff297c3d19ae6": 1797665966.1773057,
+"13be153f55c8936f": 1797665986.367321,
+"5655e4099a0673bb": 1797666006.7500517
 },
 "sent": [
 {
@@ -6026,12 +6030,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 36,
+"summaries": 38,
 "triages": 12,
 "last_triage": 1797665314.1702604,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | \"הניצחון הכי חשוב העונה, עכשיו יש קצת שקט\"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El gol de Leo Messi con el escudo",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי פיצוי מיוחד למנצ'סטר יונייטד? הסכום ש",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 90 דקות לתורג'מן, ניו אינגלנד הפסידה בגמר ה-MLS חל",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"מה היה קורה אם היה בועט?\": דור תורג'מן במוקד",
@@ -6059,6 +6061,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | קרב קצוות לוהט: ארסנל תעמיק את המשבר של מנצ'סטר יו",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל גילי ורמוט ביקר דמות בכירה בכדורגל הישראל",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=1 dup=None partial=False | ליגת העל שחקנים בהפועל תל אביב אמרו ש\"הוא לא קשור ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בת זוגו של כוכב ליברפול הגישה תביעה: \"הגוף שלי הפך"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בת זוגו של כוכב ליברפול הגישה תביעה: \"הגוף שלי הפך",
+"verdict: relevant=True sport=football team=הפועל ירושלים tier=2 dup=None partial=False | צפו. בקבוצה הגיבו לאירוע מדקות הסיום מול הפועל פ\"ת",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Le risque d'une défaite sur tapis vert pour l'OM? "
 ]
 }
