@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"3c7e4037f8862fda": 1797044522.5988243,
-"2d2f18b13aac8ad8": 1797044522.598869,
-"15bccd9bd39d77db": 1797044522.7636204,
-"9bf14464d9d5c425": 1797044522.9778194,
-"c79b982deb59e768": 1797044523.4515896,
-"40bb1deea5407788": 1797044523.5449739,
-"8584d0b6bb97816b": 1797044523.5860963,
-"ce778f81f4bc8f4a": 1797044523.6404636,
-"79c71ec25c74eefe": 1797044523.6788428,
-"46a219f395412d8b": 1797044524.002396,
 "395c9eea74d72869": 1797045130.9565845,
 "4add7e68172716ba": 1797045130.9565868,
 "cb24753abc6f45c7": 1797045131.1222286,
@@ -5653,7 +5643,8 @@
 "901aec086ff52ea5": 1797646940.1061535,
 "d19dc4726f5c5302": 1797647548.9859831,
 "b5507e7fdb81333b": 1797647549.3210495,
-"c6b16bdfbd15191a": 1797647549.5653327
+"c6b16bdfbd15191a": 1797647549.5653327,
+"885378ef14f6f4ee": 1797649378.402376
 },
 "sent": [
 {
@@ -6009,11 +6000,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 3,
+"summaries": 4,
 "triages": 2,
 "last_triage": 1797646168.1403527,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות טובות לברצלונה: הכוכב שחוזר, ה",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: אופ\"א הטילה על מארסיי עונש יוצא",
@@ -6042,6 +6032,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק",
+"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp"
 ]
 }
