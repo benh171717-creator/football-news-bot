@@ -5661,7 +5661,18 @@
 "e34ae42ff1e90b7f": 1797637789.1518946,
 "0c5f71db20b75c80": 1797637789.1518958,
 "ccd32b88c2af40c6": 1797637789.273281,
-"1f3046e0bf95d689": 1797637793.6960063
+"1f3046e0bf95d689": 1797637793.6960063,
+"051dd5328260486d": 1797638426.9896557,
+"4fc19672fd282f15": 1797638426.989731,
+"58f910b83e310a05": 1797638426.989831,
+"635c9f1cca102c24": 1797638430.1461089,
+"65cccba229e6d256": 1797638430.8398104,
+"970715f6d9e560ee": 1797638432.0736942,
+"fa697fd3ceffce7a": 1797638432.1782405,
+"7eff3b9f9ee57f72": 1797638433.441364,
+"418d0a03acfef142": 1797638453.9104886,
+"49b5ac2d2ab35bb7": 1797638474.0877771,
+"5f767b8a22fc56ab": 1797638494.205802
 },
 "sent": [
 {
@@ -6016,12 +6027,11 @@
 "message": "🟡 בינוני · 🚨 העברה · מכבי תל אביב · 🗞 דיווח\n\n<b>רוי נאווי מסיים השאלת קריוובס ומקבל התרת חוזה</b>\n\nרוי נאווי, קשר בן 22, צפוי לסיים את תקופת ההשאלה בקריוובס האוקראינית לאחר שהגיע להסכם עם הנהלת המועדון על התרת חוזהו, לפי דיווחים בתקשורת האוקראינית. נאווי הושאל בקיץ ממכבי תל אביב לעונה אחת עם אופציית רכישה של 250 אלף יורו, והשתלב בהרכב הקבוצה, רשם 19 הופעות, כבש שני שערים ובישל שניים. במועדון, שמאמן אותה אלכסנדר פטרקוב, סיימה את חלקה הראשון של העונה במקום הלפני אחרון והמתמודדת עם קשיים כלכליים. לא נמסר מה יהיה עתידו של השחקן לאחר סיום ההשאלה, והקשר עדיין שייך למכבי תל אביב. לפי המקורות, השיחה עם הנהלת קריוובס הסתיימה בהסכמה על התרת החוזה, אך פרטים נוספים לא נחשפו.\n\n📰 לפי וואלה ספורט · <a href=\"https://sports.walla.co.il/item/3879958\">לכתבה המלאה</a>"
 }
 ],
-"day": "2026-12-18",
-"summaries": 71,
-"triages": 61,
+"day": "2026-12-19",
+"summaries": 1,
+"triages": 0,
 "last_triage": 1797633962.6339777,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=3 dup=None partial=False | כדורגל ישראלי \"ברברים וקניבלים\": הביקורת החריפה על",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל זכרונות נעימים מבית\"ר: רוני ל",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו",
@@ -6050,6 +6060,7 @@
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | בגלל האבוקות נגד יובנטוס: אופ\"א הענישה את הפועל בא",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלם ליברפול חשף: \"אשתי החביאה ממני את כדורי השינה\"",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática"
 ]
 }
