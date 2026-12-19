@@ -5640,7 +5640,9 @@
 "c6b16bdfbd15191a": 1797647549.5653327,
 "885378ef14f6f4ee": 1797649378.402376,
 "f091ead53e5c40b1": 1797650595.5208042,
-"41cdbbb83c11224d": 1797651202.7326865
+"41cdbbb83c11224d": 1797651202.7326865,
+"a8a534b610009ad1": 1797653028.1556506,
+"892e65f51ce0d657": 1797653049.4167182
 },
 "sent": [
 {
@@ -5996,11 +5998,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 5,
-"triages": 2,
-"last_triage": 1797646168.1403527,
+"summaries": 6,
+"triages": 3,
+"last_triage": 1797653027.738715,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות טובות לברצלונה: הכוכב שחוזר, ה",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: אופ\"א הטילה על מארסיי עונש יוצא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ענפים נוספים מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בגלל אלי דסה: רן בן שמעון פוצץ את אימון מכבי חיפה ",
@@ -6029,6 +6030,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Felices goleadas"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Felices goleadas",
+"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Un '9' al 2026 del Barça de Flick"
 ]
 }
