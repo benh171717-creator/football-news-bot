@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"930ff28132ce3216": 1797081859.9246287,
-"ecc653b916384b78": 1797081859.924632,
-"9ee52281771a35ea": 1797081859.9246328,
-"319b02fc107a98c0": 1797081859.9246335,
-"c4edea6a9616f6f9": 1797081865.3603203,
 "8606c50bebd26cce": 1797082476.8353753,
 "15ae8567de3435ae": 1797082476.835379,
 "f7dc501f5e0c5f3d": 1797082476.8353794,
@@ -5706,7 +5701,12 @@
 "256a2e11eead993e": 1797685629.9648345,
 "2755ff269eb3a176": 1797686256.795058,
 "0844efeb1e9b90d6": 1797686256.998388,
-"0c97b76060052316": 1797686258.8509936
+"0c97b76060052316": 1797686258.8509936,
+"b8f1a0fcae726691": 1797686886.3365576,
+"57bba0ae11193627": 1797686886.3365617,
+"b7ea5fef590c10a8": 1797686886.3365622,
+"e83c333622a3514d": 1797686886.3365633,
+"e6a5aa455ad19cf3": 1797686888.610743
 },
 "sent": [
 {
@@ -6035,11 +6035,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 54,
+"summaries": 55,
 "triages": 28,
 "last_triage": 1797686256.6901033,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las claves del Barça-Real Sociedad, por el Lobo Ca",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
@@ -6068,6 +6067,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגיונרים ב-14:30: מנור סולומון בהרכב ווסטהאם מול ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי הבכורה ההיסטורית: בשורה מאכזבת לאוריין גורן ל",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי פניית פרסה: מכירת הענק של אקס הפועל ת"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי פניית פרסה: מכירת הענק של אקס הפועל ת",
+"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | 02:18 צפו עכשיו ישיר בספורט4 ליגת העל הפועל תל אבי"
 ]
 }
