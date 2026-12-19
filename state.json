@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0b443599e14b8feb": 1797055054.6070964,
-"15cf7909288a7435": 1797055054.6070993,
 "5375cd3a04be5f9f": 1797055686.4545288,
 "88683b765d3c6b03": 1797056295.5224564,
 "0a04e83bf2ade6c6": 1797056295.5859802,
@@ -5655,18 +5653,15 @@
 "eb3c705f2a7c3157": 1797659406.1771276,
 "688dbf7d8ed0541c": 1797659406.177128,
 "e8dd37921399ad90": 1797659406.1771288,
-"2422784386b31c42": 1797659406.1771297
+"2422784386b31c42": 1797659406.1771297,
+"919d9b1a4a31d672": 1797660012.106191,
+"2c118b8d45702961": 1797660012.1491163,
+"fbed85a0b6049273": 1797660012.149118,
+"0f6161f8f6e5da32": 1797660013.5723207,
+"d971434c629d176b": 1797660033.7616694,
+"8978937c838b398e": 1797660054.700437
 },
 "sent": [
-{
-"ts": 1797486989.0561216,
-"title": "הפועל חיפה ייעדר ווהיב חביבאללה מול הפועל תל אביב",
-"orig": "קשר הפועל חיפה ייעדר גם מול הפועל ת\"א. וגם: השחקנים שצפויים לחזור",
-"team": "hapoel_haifa",
-"url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573663",
-"summary": "הפועל חיפה סופרת שני הפסדים רצופים – דרבי מול מכבי חיפה והפועל באר שבע בטרנר – ומצפה לשינוי במגרש החוץ. הקשר עומר שרעבי ייעדר את המשחק מול הפועל תל אביב, שכן הוא סובל מקרע בשריר הירך האחורי, הפציעה השלישית שלו העונה. בנוסף, לירן רוטמן ושיקאנה דיאקיטה גם הם פצועים. דור מלול ואיבן קריצ'אק צפויים לחזור לסגל. במועדון הביעו מאוכזבים מהתצוגה מול הפועל באר שבע, והדגישו את הצורך בגישה יותר מחויבת. הפועל חיפה מתכננת להתארגן מחדש לפני המשחק הבא.\n",
-"message": "🟡 בינוני · 🏥 פציעה · הפועל חיפה · 🗞 דיווח\n\n<b>הפועל חיפה ייעדר ווהיב חביבאללה מול הפועל תל אביב</b>\n\nהפועל חיפה סופרת שני הפסדים רצופים – דרבי מול מכבי חיפה והפועל באר שבע בטרנר – ומצפה לשינוי במגרש החוץ. הקשר עומר שרעבי ייעדר את המשחק מול הפועל תל אביב, שכן הוא סובל מקרע בשריר הירך האחורי, הפציעה השלישית שלו העונה. בנוסף, לירן רוטמן ושיקאנה דיאקיטה גם הם פצועים. דור מלול ואיבן קריצ&#x27;אק צפויים לחזור לסגל. במועדון הביעו מאוכזבים מהתצוגה מול הפועל באר שבע, והדגישו את הצורך בגישה יותר מחויבת. הפועל חיפה מתכננת להתארגן מחדש לפני המשחק הבא.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=573663\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797487661.483018,
 "title": "בארסה: פגיעה באוטובוס בזארagoza",
@@ -6011,12 +6006,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 20,
+"summaries": 22,
 "triages": 8,
 "last_triage": 1797659405.3867629,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה גרמנית יצאה לפגרה עם ניצחון: 0:2 לבאיירן מינכ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים אחרי חצי שנה בלבד: הדיווח המפתיע לגבי עת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מארסיי בסכנת הרחקה מאירופה, הוולודרום ייסגר לקהל ע",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | \"היו למכבי תל אביב שני משחקים בלעדיו, וזו קטסטרופה",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת\"א בחצי הגמר ",
@@ -6044,6 +6037,8 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | זה היחס שקבעו בווינר לבית\"ר ירושלים מול נתניה",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | סילבס ישחק במערך של שלושה בלמים מול הפועל ת\"א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | דווקא אחרי הגב בנבחרת: אכזבה במכבי חיפה מדסה",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un rival incómodo para la celebración del 'Pichich"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un rival incómodo para la celebración del 'Pichich",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הסיבה שבבית\"ר ירושלים לא הגיבו לטענות של ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | על השחתת הכדורגל וגניבת התארים: למה אסור לרחם על מ"
 ]
 }
