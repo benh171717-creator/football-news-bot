@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e02ede44c0f054a6": 1797049418.360988,
-"8b6496090993695a": 1797049418.4627635,
-"5e4032994e5bc601": 1797049418.4949477,
 "669817ad1305e8f5": 1797050061.546127,
 "39b53a52adcd9af7": 1797050082.636505,
 "bbfc5e810b01d938": 1797050688.9105139,
@@ -5642,7 +5639,10 @@
 "41cdbbb83c11224d": 1797651202.7326865,
 "a8a534b610009ad1": 1797653028.1556506,
 "892e65f51ce0d657": 1797653049.4167182,
-"e61ee73b5de8aeed": 1797653656.49145
+"e61ee73b5de8aeed": 1797653656.49145,
+"fb98e58d274787b9": 1797654265.5301516,
+"8bf2a27f0c9dfac7": 1797654287.242389,
+"597e87fe81fc2062": 1797654308.316546
 },
 "sent": [
 {
@@ -5998,11 +5998,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 6,
-"triages": 3,
-"last_triage": 1797653027.738715,
+"summaries": 7,
+"triages": 4,
+"last_triage": 1797654265.1137028,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: אופ\"א הטילה על מארסיי עונש יוצא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ענפים נוספים מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בגלל אלי דסה: רן בן שמעון פוצץ את אימון מכבי חיפה ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי גם ברצלונה כבר בעקבותיו: פורטוגל מצאה",
@@ -6031,6 +6030,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Felices goleadas",
-"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Un '9' al 2026 del Barça de Flick"
+"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Un '9' al 2026 del Barça de Flick",
+"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | \"הניצחון הכי חשוב העונה, עכשיו יש קצת שקט\""
 ]
 }
