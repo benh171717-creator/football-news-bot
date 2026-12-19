@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6eb2ecc019016c25": 1797070017.1684034,
-"40800afd8b65540a": 1797070017.168406,
-"a5d7332e086531f1": 1797070017.1684067,
 "ad33a1db4cdd29df": 1797070645.1005945,
 "7ee78ebbab1931a9": 1797071253.0344384,
 "9374c05e1b5f7ccb": 1797071253.03444,
@@ -5708,7 +5705,12 @@
 "a92f028acbb45c6a": 1797673610.6764174,
 "ff62fe0358f88813": 1797674241.1109881,
 "9aac685053081e58": 1797674241.1934164,
-"04d59789117addd1": 1797674241.1934183
+"04d59789117addd1": 1797674241.1934183,
+"ee849d789029b009": 1797674852.824054,
+"abb4fad007534920": 1797674854.2986612,
+"8cfb89dd8acb30ed": 1797674854.2986662,
+"a68eed2bbaf9be34": 1797674854.298667,
+"9655ee63369f4635": 1797674875.4957821
 },
 "sent": [
 {
@@ -6028,11 +6030,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 45,
-"triages": 18,
-"last_triage": 1797673587.7013955,
+"summaries": 46,
+"triages": 19,
+"last_triage": 1797674852.7282057,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | דסה יושעה? הבוקר שאחרי במכבי חיפה אימון הירוקים מה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | זה היחס שקבעו בווינר לבית\"ר ירושלים מול נתניה",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | סילבס ישחק במערך של שלושה בלמים מול הפועל ת\"א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | דווקא אחרי הגב בנבחרת: אכזבה במכבי חיפה מדסה",
@@ -6061,6 +6062,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 02:04 צפו עכשיו ליגת העל תשחזר את חלון ינואר שבו ה",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הסכום נחשף, אבל יש מכשול משמעותי: סעיף הרכישה של ע",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל צ'ארון שרי נשאל מהו הרגע היפה ביותר בקריי",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל אחד המשחקים הגדולים בכדורגל הישראלי ישוחק"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל אחד המשחקים הגדולים בכדורגל הישראלי ישוחק",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: הנבחרת שפנתה לפיפ\"א בבקשה לקבל "
 ]
 }
