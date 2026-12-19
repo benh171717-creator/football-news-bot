@@ -1,15 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"231075c7f15394a3": 1797108866.23288,
-"8a4a322a21aaeefb": 1797108866.2328858,
-"40e2e429683846d2": 1797108866.232888,
-"1e068b414a604c90": 1797108866.232889,
-"1f66acd6d7816ee4": 1797108866.2328904,
-"b1249b21271098f4": 1797108874.5813594,
-"c91b25cd0bad3772": 1797108874.581364,
-"e55cbe58fa06ff67": 1797108874.5813658,
-"aeab52a6535bdb5f": 1797109499.5049093,
 "573083140de6f6c9": 1797110107.3009133,
 "d5a7ad854f6f4259": 1797110107.300918,
 "f803468e4ae6a2ab": 1797110107.300919,
@@ -5730,7 +5721,20 @@
 "1a580989eae38075": 1797713656.839164,
 "3d918fafb639f482": 1797713656.8391664,
 "4eca9637d367e543": 1797713656.8391676,
-"88b0beeb8d90a7e1": 1797713656.8391688
+"88b0beeb8d90a7e1": 1797713656.8391688,
+"580ff983ae41e355": 1797714270.1272876,
+"3b91bce6e918273e": 1797714270.127341,
+"803837001cdb409d": 1797714270.1274981,
+"7c169ba341017c4c": 1797714270.1275003,
+"65df82c71e15f93c": 1797714270.288418,
+"28fe5ec060026f1b": 1797714270.2884195,
+"f4fa9b607f697277": 1797714270.2884197,
+"8ad55f4ec1f7c8ae": 1797714270.288421,
+"c449bba55ca3bf8a": 1797714270.2884219,
+"dcc0785490024f92": 1797714273.383967,
+"e36548efa21578e1": 1797714273.3839688,
+"e6001ee61eaa5b54": 1797714273.3839698,
+"4f280c571559e8c6": 1797714294.9940276
 },
 "sent": [
 {
@@ -6086,11 +6090,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 75,
-"triages": 49,
-"last_triage": 1797712999.8038182,
+"summaries": 76,
+"triages": 50,
+"last_triage": 1797714270.127024,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: הנבחרת שפנתה לפיפ\"א בבקשה לקבל ",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=3 dup=None partial=False | צפו בתקציר ליגת העל בהפועל פתח תקוה השתחרר המון לח",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ראשון, ספורט2 ליגת העל בהפועל באר שבע רוצים לשפר א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל אחד הסמלים של מכבי חיפה גילה למה הקיא לפנ",
@@ -6119,6 +6122,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | 02:18 צפו עכשיו ליגת העל דאבו לה בחלום: 1:3 למכבי ",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מאמן סכנין סיכם תיקו נוסף של קבוצתו. אריה: \"חדידה?",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | סיכויים קלושים שהליו וארלה יהיה כשיר למכבי חיפה עו",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רשמית: זה מאמנו החדש של רוי רביבו באלצ'ה אדוארדו ק"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רשמית: זה מאמנו החדש של רוי רביבו באלצ'ה אדוארדו ק",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים \"יהודי בן *ונה\": הסערה סביב אוריין גורן "
 ]
 }
