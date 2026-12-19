@@ -1,19 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8d52f34cbe66daaf": 1797041130.5349667,
-"c9675b9d26aa44b4": 1797041130.5351284,
-"d3f3841140e97a79": 1797041130.5351655,
-"9de4615fdfd56dcc": 1797041130.535174,
-"a520e5c8491866ee": 1797041133.7515323,
-"fc68b525333f5322": 1797041154.7106628,
-"2c3426dd15428aa8": 1797041175.7044423,
-"e114a89e155e61d9": 1797041197.5948117,
-"1c1b6e98055c1bea": 1797041217.8723526,
-"68e1dc232754a509": 1797041237.9468837,
-"32596a4fea3f83b7": 1797041258.2215006,
-"0904223329f2983c": 1797041278.45996,
-"2801f08e590646df": 1797041298.595974,
 "a1a425151c329f92": 1797041909.854571,
 "bf4626aad3eaa7a1": 1797041909.8545725,
 "19a7f0499edb4c61": 1797041909.8546302,
@@ -5677,7 +5664,20 @@
 "b1ba049472b461e8": 1797645560.0174532,
 "c1c9787d5d786d1e": 1797645560.1504724,
 "7b4db05c51a523a4": 1797645560.4268372,
-"55bda7eaa02096a9": 1797645561.7752368
+"55bda7eaa02096a9": 1797645561.7752368,
+"cccba6aa5f418788": 1797646168.1406517,
+"f4af43a78abdf7c1": 1797646168.140672,
+"16548cb04532fafc": 1797646169.1313298,
+"1f772ef133d2061c": 1797646169.1313317,
+"4d7b25a17984acbc": 1797646169.1313324,
+"366317c9c834c4f5": 1797646190.2777457,
+"d07ab5982ba99d1f": 1797646210.5939891,
+"ff7480a525cfb2ad": 1797646230.7115638,
+"8d4594c887e4176f": 1797646250.9044113,
+"80b196e7d2ce8fa9": 1797646271.1829686,
+"e80c3ef2b7ef620d": 1797646291.3364658,
+"2dd0e08c2a2b27b7": 1797646311.6847615,
+"492b261673c37d66": 1797646331.8955805
 },
 "sent": [
 {
@@ -6033,11 +6033,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 2,
-"triages": 1,
-"last_triage": 1797643436.0258534,
+"summaries": 3,
+"triages": 2,
+"last_triage": 1797646168.1403527,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות טובות לברצלונה: הכוכב שחוזר, ה",
@@ -6066,6 +6065,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלם ליברפול חשף: \"אשתי החביאה ממני את כדורי השינה\"",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק"
 ]
 }
