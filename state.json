@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4071a514fbf16358": 1797081222.8576486,
-"28af26e39f8a94b0": 1797081223.0091746,
-"08bd3ad8d3d17413": 1797081223.0091784,
-"50ef4f5ebd3a8b4a": 1797081226.7652736,
-"d5a9b8d3623af480": 1797081226.7652793,
-"1ac572aab9db5417": 1797081226.76528,
-"e633c7ec81220eda": 1797081226.7652805,
-"8d023c598e55b6b4": 1797081226.765281,
 "930ff28132ce3216": 1797081859.9246287,
 "ecc653b916384b78": 1797081859.924632,
 "9ee52281771a35ea": 1797081859.9246328,
@@ -5711,7 +5703,10 @@
 "65f5ca5ee2622db7": 1797685627.0458455,
 "4a6a25659501f95f": 1797685627.0458565,
 "db1410ecc63c1cde": 1797685627.045857,
-"256a2e11eead993e": 1797685629.9648345
+"256a2e11eead993e": 1797685629.9648345,
+"2755ff269eb3a176": 1797686256.795058,
+"0844efeb1e9b90d6": 1797686256.998388,
+"0c97b76060052316": 1797686258.8509936
 },
 "sent": [
 {
@@ -6041,8 +6036,8 @@
 ],
 "day": "2026-12-19",
 "summaries": 54,
-"triages": 27,
-"last_triage": 1797684997.907955,
+"triages": 28,
+"last_triage": 1797686256.6901033,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las claves del Barça-Real Sociedad, por el Lobo Ca",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
