@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0c5611deaba27817": 1797118821.0066366,
-"70f2fe37ec54bbac": 1797118821.224222,
-"bdfd99a44877d0b0": 1797118821.2242262,
-"07916e2d48106ab7": 1797118821.2242267,
-"867a8605da91ed65": 1797118821.2242277,
-"52c2f199f5801d48": 1797118821.224228,
-"89078cad9c6c267f": 1797118821.2242303,
 "496264dff737a7ca": 1797119452.7114525,
 "213aa4e013749339": 1797119452.7114584,
 "447d70e287d149b6": 1797120060.8869822,
@@ -5737,7 +5730,10 @@
 "93dae7cca09c85c7": 1797722660.7064745,
 "917514db39962323": 1797722680.796406,
 "33ac1f9e78824e58": 1797723306.8583329,
-"4e63f7f0e8943f9e": 1797723307.0270305
+"4e63f7f0e8943f9e": 1797723307.0270305,
+"0bafb11bebec4185": 1797723936.1847086,
+"8e6d4d4920824a8a": 1797723936.3563743,
+"3c265935cb56e177": 1797723939.5919425
 },
 "sent": [
 {
@@ -6111,11 +6107,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 85,
+"summaries": 86,
 "triages": 56,
 "last_triage": 1797723306.8580875,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו ברגע הפציעה דאגה באנגליה ממצבו של מנור סולומון",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי בעיטות, נשיכות ונגיחות: האישומים החדש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי מנצ'סטר יונייטד רוצה את כוכב הסרייה A",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל מי תישאר במקום האחרון? ההרכבים של טבריה ו",
@@ -6144,6 +6139,7 @@
 "verdict: relevant=True sport=football team=מכבי נתניה tier=1 dup=None partial=False | אלמוג כהן: \"עזו היחיד שמביא אקסטרה. אצילי פחות התא",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | היהלום של מכבי נתניה כבש בפעם השנייה העונה. זהו מת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית ",
-"verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו"
+"verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק"
 ]
 }
