@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"abfdc4eaced8d8fe": 1797085613.8088715,
-"2eec5421bfff189e": 1797085613.808875,
-"60a4863573668490": 1797085613.8088758,
 "a4007ba970724675": 1797086225.999024,
 "75d554e64aef5f54": 1797086225.999027,
 "5ce4f32b5f3e6442": 1797086225.999028,
@@ -5700,7 +5697,13 @@
 "dae2f2ad351c2514": 1797688789.362995,
 "3da6f631ea69a1f7": 1797689419.5232513,
 "8b45e2ab903dfa3a": 1797689421.8021858,
-"a97679a3d62c0a06": 1797690051.1712234
+"a97679a3d62c0a06": 1797690051.1712234,
+"ace7c644718d017a": 1797690679.792459,
+"cf70aa627cfc20c6": 1797690679.9058704,
+"de69cce3b4dfcec3": 1797690679.905873,
+"9fb6a22194ab61ce": 1797690679.9058754,
+"c4c0299cd6744050": 1797690679.905876,
+"10448ec3f75b8941": 1797690682.251346
 },
 "sent": [
 {
@@ -6029,11 +6032,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 57,
+"summaries": 58,
 "triages": 31,
 "last_triage": 1797690051.0608892,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | “A la tercera que nos dijeron ‘esto es el Real Mad",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El último partido del año",
@@ -6062,6 +6064,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי פניית פרסה: מכירת הענק של אקס הפועל ת",
 "verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | 02:18 צפו עכשיו ישיר בספורט4 ליגת העל הפועל תל אבי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו ברגע הפציעה דאגה באנגליה ממצבו של מנור סולומון",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי בעיטות, נשיכות ונגיחות: האישומים החדש"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי בעיטות, נשיכות ונגיחות: האישומים החדש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי מנצ'סטר יונייטד רוצה את כוכב הסרייה A"
 ]
 }
