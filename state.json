@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5375cd3a04be5f9f": 1797055686.4545288,
 "88683b765d3c6b03": 1797056295.5224564,
 "0a04e83bf2ade6c6": 1797056295.5859802,
 "2b096a0f3265ecf8": 1797056295.5859818,
@@ -5659,18 +5658,19 @@
 "fbed85a0b6049273": 1797660012.149118,
 "0f6161f8f6e5da32": 1797660013.5723207,
 "d971434c629d176b": 1797660033.7616694,
-"8978937c838b398e": 1797660054.700437
+"8978937c838b398e": 1797660054.700437,
+"e5fc3f8960279a3e": 1797660661.700838,
+"a3e12c2e4a1568c1": 1797660661.7008412,
+"44a264714319a37d": 1797660682.7488012,
+"33fd0aafd8612627": 1797660702.8634946,
+"b2a50211b9d1dd2c": 1797660723.905667,
+"1dd81872194fb882": 1797660744.955403,
+"c94d093d4a4e7e4d": 1797660765.575694,
+"332bdc9ed74a9ce4": 1797660785.6858869,
+"eee2c108c01ee26a": 1797660805.754307,
+"b39d01790691de79": 1797660826.3268414
 },
 "sent": [
-{
-"ts": 1797487661.483018,
-"title": "בארסה: פגיעה באוטובוס בזארagoza",
-"orig": "Demasiadas piedras en los buses y el agravio de las gafas",
-"team": "barcelona",
-"url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263891/demasiadas-piedras-buses-agravio-gafas.html",
-"summary": "בזארagoza, אוטובוס של קבוצת ברצלונה הגיע למגרש האיברקאהה ונתקל ברצף של פגיעות – קופסאות, אבנים ופריטים אחרים שפרצו את החלון הקדמי. התמונות התפשטו ברשתות החברתיות והתקבלו תגובות שליליות מהעיתונות המקומית והבינלאומית. המנהיגים של ברצלונה הביעו התנגדות חדה למקרה, והדגישו את הצורך במניעת התנהגות כזו. דומה למקרה שהתרחש באוטובוס של אטלטיקו מדריד, כאשר גם הוא נתקף באבנים במהלך טיול ל-Camp Nou. בנוסף, במהלך המשחק האחרון בין ברצלונה למדריד, שופט קוינטרו גונזález פסק כרטיס אדום ל-Cancelo בעקבות גישה לא תקינה. המקרה עורר דיון על מידת הענישה והצורך בשקיפות. ברצלונה מבקשת להבטיח שהאירוע לא יחזור על עצמו.\n",
-"message": "⚪ שולי · ⚽ חדשות · ברצלונה · 🗞 דיווח\n\n<b>בארסה: פגיעה באוטובוס בזארagoza</b>\n\nבזארagoza, אוטובוס של קבוצת ברצלונה הגיע למגרש האיברקאהה ונתקל ברצף של פגיעות – קופסאות, אבנים ופריטים אחרים שפרצו את החלון הקדמי. התמונות התפשטו ברשתות החברתיות והתקבלו תגובות שליליות מהעיתונות המקומית והבינלאומית. המנהיגים של ברצלונה הביעו התנגדות חדה למקרה, והדגישו את הצורך במניעת התנהגות כזו. דומה למקרה שהתרחש באוטובוס של אטלטיקו מדריד, כאשר גם הוא נתקף באבנים במהלך טיול ל-Camp Nou. בנוסף, במהלך המשחק האחרון בין ברצלונה למדריד, שופט קוינטרו גונזález פסק כרטיס אדום ל-Cancelo בעקבות גישה לא תקינה. המקרה עורר דיון על מידת הענישה והצורך בשקיפות. ברצלונה מבקשת להבטיח שהאירוע לא יחזור על עצמו.\n\n📰 לפי Mundo Deportivo · <a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263891/demasiadas-piedras-buses-agravio-gafas.html\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797489542.596847,
 "title": "חביבאללה ייעדר, ניסיון להכשיר את קריצ'אק ומלול",
@@ -6006,15 +6006,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 22,
-"triages": 8,
-"last_triage": 1797659405.3867629,
+"summaries": 27,
+"triages": 9,
+"last_triage": 1797660661.1280427,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מארסיי בסכנת הרחקה מאירופה, הוולודרום ייסגר לקהל ע",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=3 dup=None partial=False | \"היו למכבי תל אביב שני משחקים בלעדיו, וזו קטסטרופה",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת\"א בחצי הגמר ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לא רק כוכבי צ'לסי: גם רשפורד תועד במועדון לילה אחר",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | בגלל האבוקות נגד יובנטוס: אופ\"א הענישה את הפועל בא",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלם ליברפול חשף: \"אשתי החביאה ממני את כדורי השינה\"",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
@@ -6039,6 +6034,11 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | דווקא אחרי הגב בנבחרת: אכזבה במכבי חיפה מדסה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un rival incómodo para la celebración del 'Pichich",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הסיבה שבבית\"ר ירושלים לא הגיבו לטענות של ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | על השחתת הכדורגל וגניבת התארים: למה אסור לרחם על מ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | על השחתת הכדורגל וגניבת התארים: למה אסור לרחם על מ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"זה אסון מוחלט\": מאמנו של ענאן חלאילי יוצא למאבק ב",
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון התאכזב מדסה, שעשוי להיענש ולא לפתוח מול מ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las claves del Barça-Real Sociedad, por el Lobo Ca",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año"
 ]
 }
