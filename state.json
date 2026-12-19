@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"258fd17ceed7462e": 1797067512.0897396,
-"74b76565b26e8bdb": 1797067512.153404,
-"48aa32a470aa576d": 1797067512.1534069,
-"54e713a959636504": 1797067512.1534076,
-"d70b1940bcf8686e": 1797067512.153408,
 "2e36c85da9cd155f": 1797068140.7781005,
 "4f15740438fef01f": 1797068144.0063217,
 "1d40fa2bb87ab4a3": 1797068774.5799294,
@@ -5711,7 +5706,11 @@
 "4c7519a11b1c0a85": 1797671091.1384096,
 "c47be26cec21c06a": 1797671718.6909385,
 "21a829e5d78e672a": 1797671718.6909425,
-"3b606f7161bcae97": 1797671718.6909435
+"3b606f7161bcae97": 1797671718.6909435,
+"596c24b014341a91": 1797672327.4425797,
+"34fd2af4417b1e33": 1797672327.4425845,
+"7b7e134eb48e9971": 1797672327.442585,
+"0a5c31d0187f0a41": 1797672349.418346
 },
 "sent": [
 {
@@ -6031,11 +6030,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 43,
-"triages": 16,
-"last_triage": 1797671089.8616586,
+"summaries": 44,
+"triages": 17,
+"last_triage": 1797672327.3654149,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Liverpool - Tottenham : à quelle heure et sur quel",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 02:26 צפו עכשיו ליגיונרים נגיעה מהחלום: 90 דקות לד",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | דסה יושעה? הבוקר שאחרי במכבי חיפה אימון הירוקים מה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | זה היחס שקבעו בווינר לבית\"ר ירושלים מול נתניה",
@@ -6064,6 +6062,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצרפת ביקרו: דמבלה כבר לא נראה כמו שחקן פ.ס.ז'",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בהרכב הכי חזק: בארסה רוצה לסגור את 2026 עם שיא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 02:04 צפו עכשיו ליגת העל תשחזר את חלון ינואר שבו ה",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הסכום נחשף, אבל יש מכשול משמעותי: סעיף הרכישה של ע"
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הסכום נחשף, אבל יש מכשול משמעותי: סעיף הרכישה של ע",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל צ'ארון שרי נשאל מהו הרגע היפה ביותר בקריי"
 ]
 }
