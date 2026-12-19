@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"767ab1456ea39c14": 1797110742.9053466,
-"015cb87df89deeb2": 1797110743.109971,
 "5a0ababd7093dd43": 1797111352.786509,
 "52f8a171e432b6a8": 1797111352.7865117,
 "f516c96094127fa9": 1797111352.7865138,
@@ -5732,7 +5730,16 @@
 "1a3b6a49693066a1": 1797714925.5601003,
 "2f109805e8411f35": 1797714925.5601287,
 "54fc10346eea9a23": 1797714925.711061,
-"fd615e2275306060": 1797714925.7110653
+"fd615e2275306060": 1797714925.7110653,
+"59f5e3195b1d2e95": 1797715539.1578891,
+"d32ca7d4d6c66575": 1797715539.3173478,
+"023c18830ea69187": 1797715539.3173492,
+"6b39921ee8ceac4f": 1797715539.3173494,
+"afa9f229b38296be": 1797715539.3173509,
+"2207f562788ad04f": 1797715539.3173516,
+"dbb3ba7a1b2050d9": 1797715539.3173525,
+"60cdbec53ba2f4bf": 1797715542.1313565,
+"fdedf57554ba2db2": 1797715564.0945678
 },
 "sent": [
 {
@@ -6088,11 +6095,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 76,
-"triages": 50,
-"last_triage": 1797714270.127024,
+"summaries": 77,
+"triages": 51,
+"last_triage": 1797715539.1577282,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_petah_tikva tier=3 dup=None partial=False | צפו בתקציר ליגת העל בהפועל פתח תקוה השתחרר המון לח",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ראשון, ספורט2 ליגת העל בהפועל באר שבע רוצים לשפר א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל אחד הסמלים של מכבי חיפה גילה למה הקיא לפנ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגיונרים מבוקש גם בליגת העל: הקבוצה שבה עשוי לחתו",
@@ -6121,6 +6127,7 @@
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מאמן סכנין סיכם תיקו נוסף של קבוצתו. אריה: \"חדידה?",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | סיכויים קלושים שהליו וארלה יהיה כשיר למכבי חיפה עו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רשמית: זה מאמנו החדש של רוי רביבו באלצ'ה אדוארדו ק",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים \"יהודי בן *ונה\": הסערה סביב אוריין גורן "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים \"יהודי בן *ונה\": הסערה סביב אוריין גורן ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומ"
 ]
 }
