@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ff8b5b8ea9563926": 1797112603.7536573,
-"071f0c0607793d47": 1797112611.6774733,
-"f650bc543244b082": 1797112611.677477,
 "e4afa0e9c0dfabbc": 1797113239.7159169,
 "1640e32ff7c100e2": 1797113239.7159212,
 "f296b6238950cd61": 1797113239.715922,
@@ -5731,7 +5728,12 @@
 "e7af0906ec190e14": 1797716199.8237681,
 "a8551cb3ca14a6f8": 1797716806.8526342,
 "b575d11476b23781": 1797716810.045274,
-"aa300c9875246ef9": 1797716810.0452757
+"aa300c9875246ef9": 1797716810.0452757,
+"8183879d9d184270": 1797717437.6728163,
+"71e1c2162159cf05": 1797717437.8339748,
+"0ec1c8286fd150cc": 1797717437.8339767,
+"532463fca406cc9d": 1797717437.833978,
+"0761427d5b14eab8": 1797717441.8362534
 },
 "sent": [
 {
@@ -6087,11 +6089,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 77,
+"summaries": 78,
 "triages": 52,
 "last_triage": 1797716806.8523047,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ראשון, ספורט2 ליגת העל בהפועל באר שבע רוצים לשפר א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל אחד הסמלים של מכבי חיפה גילה למה הקיא לפנ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגיונרים מבוקש גם בליגת העל: הקבוצה שבה עשוי לחתו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת",
@@ -6120,6 +6121,7 @@
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | סיכויים קלושים שהליו וארלה יהיה כשיר למכבי חיפה עו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | רשמית: זה מאמנו החדש של רוי רביבו באלצ'ה אדוארדו ק",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים \"יהודי בן *ונה\": הסערה סביב אוריין גורן ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגב"
 ]
 }
