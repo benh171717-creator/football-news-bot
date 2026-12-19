@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"03699bdcc3b58a68": 1797095729.457618,
-"678ac61e9b7107a2": 1797095729.4576197,
-"4ab1eba4d8b7d86c": 1797095729.6876855,
-"9df2b3c0faff559d": 1797095729.687693,
-"c63cecb961b4c3fa": 1797095729.6876938,
-"612eb88e33d12267": 1797095729.6876945,
-"963f6511843d0655": 1797095735.6607487,
-"aa5472f1124dc27f": 1797095757.1155674,
 "441d24562a1519ec": 1797096389.6308382,
 "cd7bb05abc74353f": 1797096389.867621,
 "d61f5bb3072428ea": 1797096389.867623,
@@ -5699,7 +5691,23 @@
 "03feb2058044c2d0": 1797700146.9475641,
 "a2f8e2c824ef402c": 1797700146.9475653,
 "f3b12ff64055ae0b": 1797700146.947566,
-"f0c51716e189446e": 1797700146.9475665
+"f0c51716e189446e": 1797700146.9475665,
+"c54b4826d7f7a88d": 1797700778.5587022,
+"9b4ea65bd253b2db": 1797700778.7083068,
+"77895fd3bf7d28f4": 1797700778.7083097,
+"7af7ea1014a214ed": 1797700778.708311,
+"7feaf75cc96c6805": 1797700778.708312,
+"ac75e0de9166701c": 1797700778.7083137,
+"695ea15b20111e7b": 1797700778.7083151,
+"21770bc5eecc3adb": 1797700778.708316,
+"c1108d1e070c0428": 1797700778.7083182,
+"39e6325440bad207": 1797700778.7083185,
+"e8bb718dfff9fce2": 1797700782.4941747,
+"d356d4851a843bee": 1797700803.3541677,
+"6664c9d0ddf86b41": 1797700838.785832,
+"ab82d21b94a11141": 1797700859.2703147,
+"b393015c23cd581b": 1797700879.7511737,
+"0efc201c1fb4579e": 1797700899.8899958
 },
 "sent": [
 {
@@ -6055,11 +6063,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 64,
+"summaries": 65,
 "triages": 39,
 "last_triage": 1797700144.050163,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=1 dup=None partial=False | ליגת העל שחקנים בהפועל תל אביב אמרו ש\"הוא לא קשור ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בת זוגו של כוכב ליברפול הגישה תביעה: \"הגוף שלי הפך",
 "verdict: relevant=True sport=football team=הפועל ירושלים tier=2 dup=None partial=False | צפו. בקבוצה הגיבו לאירוע מדקות הסיום מול הפועל פ\"ת",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Le risque d'une défaite sur tapis vert pour l'OM? ",
@@ -6088,6 +6095,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: אקס בית\"ר ירושלים נפצע וצפוי ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא מנצ'סטר סיטי: דיווח באנגליה - קבוצ",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי תל אביב חוששת: הכוכב עלול להחמיץ את "
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי תל אביב חוששת: הכוכב עלול להחמיץ את ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 19:30, ספורט1 כדורגל עולמי בדרך לזעזוע בליברפול? כ"
 ]
 }
