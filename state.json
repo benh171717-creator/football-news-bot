@@ -1,18 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fdab88987abfdf43": 1797089987.2424254,
-"93d6c7df4fe6778e": 1797089987.433671,
-"1df6fde18bfbe170": 1797089987.4336731,
-"0fa4565ca63b2625": 1797089987.433674,
-"aa475be4a3b6f0ac": 1797089987.433676,
-"972dae37b44047a9": 1797089987.4336767,
-"618f02742f2d35e0": 1797089987.4336798,
-"a7da64dd15693e5c": 1797089987.4336803,
-"cb0be7747fc946ab": 1797089987.4336805,
-"d801997ead82816b": 1797089987.4336815,
-"00923f5e4abd4663": 1797089987.5001605,
-"161db0f2ac8a3222": 1797089988.3851907,
 "039b935c0b617922": 1797090622.6774855,
 "1e6fbb9ea6d50dce": 1797090628.3415692,
 "1a97f30a5a30208b": 1797090649.1466267,
@@ -5697,7 +5685,11 @@
 "24a693e4fe7f62a0": 1797694474.2899742,
 "e9b3347449cccb3c": 1797694474.2899778,
 "e781b06955fc5f28": 1797694474.2899783,
-"f3bbcf29bc1fc03d": 1797694474.2899802
+"f3bbcf29bc1fc03d": 1797694474.2899802,
+"e958d36c755fff02": 1797695082.892384,
+"79ff9993f83ab26a": 1797695082.892388,
+"8f2bc80691149c56": 1797695082.8923903,
+"dc1ea39f1c4f190a": 1797695106.459504
 },
 "sent": [
 {
@@ -6044,11 +6036,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 60,
-"triages": 34,
-"last_triage": 1797693819.698532,
+"summaries": 61,
+"triages": 35,
+"last_triage": 1797695082.7694852,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El último partido del año",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ראשון, ספורט1 ליגה אנגלית עם שישה עמודים של מסמכים",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | קרב קצוות לוהט: ארסנל תעמיק את המשבר של מנצ'סטר יו",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל גילי ורמוט ביקר דמות בכירה בכדורגל הישראל",
@@ -6077,6 +6068,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי בעיטות, נשיכות ונגיחות: האישומים החדש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי מנצ'סטר יונייטד רוצה את כוכב הסרייה A",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל מי תישאר במקום האחרון? ההרכבים של טבריה ו",
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני "
+"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי"
 ]
 }
