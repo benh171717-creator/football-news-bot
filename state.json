@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b2de22221ac6395d": 1797114483.5813673,
-"e27d93d2304e6034": 1797114483.7928557,
-"22564db64cce9c3e": 1797114483.7928588,
-"6a5ccb23291e7a33": 1797114483.7928593,
-"2612310251899177": 1797114483.7928603,
-"dcf6eea87f6adc9a": 1797114483.7928624,
-"ef14e17b9d489866": 1797114486.7592385,
 "a45ac0dd2479a01b": 1797115092.5185692,
 "fb06616db4282072": 1797115092.5185742,
 "58cf3aba20303e12": 1797115092.5185764,
@@ -5733,7 +5726,19 @@
 "25112273724c9d21": 1797718706.117721,
 "460c14d3163821bc": 1797718706.1177232,
 "f46e7d7fe542ad8a": 1797718706.117724,
-"f6e827152298be9a": 1797718711.2394247
+"f6e827152298be9a": 1797718711.2394247,
+"58507a4e7d710a01": 1797719342.7383785,
+"8105296faac61f5b": 1797719342.9025576,
+"92343caeeb910834": 1797719342.90256,
+"88b375e3bdf4225d": 1797719342.902561,
+"56c734d4900dd342": 1797719342.9025614,
+"ac9b15d09dd7101d": 1797719342.902562,
+"a78fc33fd8bdd157": 1797719342.9025638,
+"48f36b98662ca536": 1797719345.8930588,
+"7a37d166e1ad8de6": 1797719345.893063,
+"25ff8a136f0d1b55": 1797719366.0665505,
+"c7d3d3e6d3bb511d": 1797719387.484027,
+"5add738f9044d210": 1797719409.6725996
 },
 "sent": [
 {
@@ -6089,11 +6094,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 79,
-"triages": 53,
-"last_triage": 1797718072.4238684,
+"summaries": 80,
+"triages": 54,
+"last_triage": 1797719342.7380242,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגיונרים מבוקש גם בליגת העל: הקבוצה שבה עשוי לחתו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגיונרים ב-14:30: מנור סולומון בהרכב ווסטהאם מול ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי הבכורה ההיסטורית: בשורה מאכזבת לאוריין גורן ל",
@@ -6122,6 +6126,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים \"יהודי בן *ונה\": הסערה סביב אוריין גורן ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגב",
-"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מלכת התיקו לא שעממה הפעם: 2:2 לסכנין מול מכבי פתח "
+"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מלכת התיקו לא שעממה הפעם: 2:2 לסכנין מול מכבי פתח ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שישייה קלילה: פ.ס.ז' בשלב הבא בגביע הצרפתי"
 ]
 }
