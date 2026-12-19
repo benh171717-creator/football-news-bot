@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8606c50bebd26cce": 1797082476.8353753,
-"15ae8567de3435ae": 1797082476.835379,
-"f7dc501f5e0c5f3d": 1797082476.8353794,
-"67e75595bafcacd3": 1797082476.8353808,
-"904108e1e24a6bc2": 1797082476.8353813,
-"9bf41990333bca56": 1797082476.8353822,
-"f3c7986c41591586": 1797082479.7584376,
-"c2a1df2c294d4fb0": 1797082479.7584398,
 "a53989a33a730d4a": 1797083112.7027152,
 "1ce51372ac0c6cac": 1797083112.7027202,
 "ac0f89b64884b8e4": 1797083112.7027209,
@@ -5706,7 +5698,10 @@
 "57bba0ae11193627": 1797686886.3365617,
 "b7ea5fef590c10a8": 1797686886.3365622,
 "e83c333622a3514d": 1797686886.3365633,
-"e6a5aa455ad19cf3": 1797686888.610743
+"e6a5aa455ad19cf3": 1797686888.610743,
+"fbb7fe45f993cb1a": 1797687523.085163,
+"4af7e08c9eb8a528": 1797687523.0851676,
+"97df76c795c2f092": 1797687523.0851681
 },
 "sent": [
 {
@@ -6036,8 +6031,8 @@
 ],
 "day": "2026-12-19",
 "summaries": 55,
-"triages": 28,
-"last_triage": 1797686256.6901033,
+"triages": 29,
+"last_triage": 1797687522.9772274,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año",
