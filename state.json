@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a215d1a0094ce8df": 1797053814.5979524,
-"29d2e7489839c52e": 1797053814.5979552,
-"d096148074fbe607": 1797053814.6481726,
-"499d1babba09e205": 1797053814.648176,
-"c8666491d6313bf3": 1797053814.6481764,
-"6b29d5fbbf16c73d": 1797053817.0345242,
 "6ddeffc5246ff7e4": 1797054445.37456,
 "0b443599e14b8feb": 1797055054.6070964,
 "15cf7909288a7435": 1797055054.6070993,
@@ -5653,7 +5647,9 @@
 "5a49cc31bb72dec1": 1797658123.1656084,
 "633c18a275b50f0d": 1797658144.3318167,
 "2f4fcfcf94a95a1a": 1797658165.686349,
-"27d76ceddf07d253": 1797658187.758597
+"27d76ceddf07d253": 1797658187.758597,
+"e851916b5a8e60e3": 1797658795.2951121,
+"465f4cd90b277198": 1797658796.0859804
 },
 "sent": [
 {
@@ -6009,11 +6005,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 19,
+"summaries": 20,
 "triages": 7,
 "last_triage": 1797658122.7009563,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_jerusalem tier=1 dup=None partial=False | ציון 10: כץ הצטיין וסידר להפועל פ\"ת 0:1 על הפועל י",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגה גרמנית יצאה לפגרה עם ניצחון: 0:2 לבאיירן מינכ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים אחרי חצי שנה בלבד: הדיווח המפתיע לגבי עת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מארסיי בסכנת הרחקה מאירופה, הוולודרום ייסגר לקהל ע",
@@ -6042,6 +6037,7 @@
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | דסה יושעה? הבוקר שאחרי במכבי חיפה אימון הירוקים מה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | זה היחס שקבעו בווינר לבית\"ר ירושלים מול נתניה",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | סילבס ישחק במערך של שלושה בלמים מול הפועל ת\"א",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | דווקא אחרי הגב בנבחרת: אכזבה במכבי חיפה מדסה"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | דווקא אחרי הגב בנבחרת: אכזבה במכבי חיפה מדסה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Un rival incómodo para la celebración del 'Pichich"
 ]
 }
