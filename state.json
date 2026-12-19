@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4f9ea2d9826896ac": 1797100807.5622287,
-"a3d3cefd5838b3cb": 1797100807.5622325,
-"616c3f83a28baa7c": 1797100807.5622337,
-"5254a09ec3dfcfdb": 1797100807.5622342,
-"226b9d4455cd48a8": 1797100807.5622344,
-"e612c02fedf2edba": 1797100807.5622363,
-"14d3c0b4dce84f91": 1797100807.5622382,
-"e50f2d677f181369": 1797100807.5622385,
 "7ce3cc7c78e155bb": 1797101418.6219223,
 "6ecc95aa1eebebf3": 1797101418.621928,
 "5affc1531a1d4ba5": 1797101424.0187037,
@@ -5683,7 +5675,13 @@
 "82f09733ae9e79c4": 1797705321.723427,
 "2641159c017b87f1": 1797705321.7234292,
 "2c74d1ee6c7f3c71": 1797705325.0854611,
-"3f983c399c531135": 1797705325.0854642
+"3f983c399c531135": 1797705325.0854642,
+"0922183711ba489f": 1797705985.1479604,
+"856c3ca4b3014abe": 1797705985.1479626,
+"eee8d31f6a434c78": 1797705985.147963,
+"4a30f7eefbba889c": 1797705985.1479647,
+"32a88c3dcdce52ee": 1797705985.147966,
+"e020f191a8e02d4f": 1797705989.1968107
 },
 "sent": [
 {
@@ -6039,11 +6037,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 68,
+"summaries": 69,
 "triages": 43,
 "last_triage": 1797705321.5550187,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגה ספרדית הכוכב סירב למעבר: \"בפעם השלישית שאמרו ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצרפת ביקרו: דמבלה כבר לא נראה כמו שחקן פ.ס.ז'",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בהרכב הכי חזק: בארסה רוצה לסגור את 2026 עם שיא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 02:04 צפו עכשיו ליגת העל תשחזר את חלון ינואר שבו ה",
@@ -6072,6 +6069,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 19:30, ספורט1 כדורגל עולמי בדרך לזעזוע בליברפול? כ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא באלדה: דיווח - שחקן ברצלונה שוקל ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגיונרים מה אמר מנור סולומון למאמנו אח",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל לפני בית\"ר ירושלים: המחווה של אוהדי מכבי "
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל לפני בית\"ר ירושלים: המחווה של אוהדי מכבי ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי הטעות של דונארומה עלולה לע"
 ]
 }
