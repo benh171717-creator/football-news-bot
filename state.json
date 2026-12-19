@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"1d40fa2bb87ab4a3": 1797068774.5799294,
-"4710891482957adc": 1797068774.645738,
-"957a8ed01855c71e": 1797068774.645741,
-"3881e44308b7d641": 1797068774.645742,
-"998b6e5d429b9035": 1797068774.6457422,
 "43a2cb3929dd6e58": 1797069405.709873,
 "9b2129b3082d4dae": 1797069405.709877,
 "9cb22fdb23c52c50": 1797069405.709878,
@@ -5710,7 +5705,11 @@
 "7b7e134eb48e9971": 1797672327.442585,
 "0a5c31d0187f0a41": 1797672349.418346,
 "af331e048a3948f3": 1797672979.3130121,
-"fd69066bef376ddb": 1797672979.313017
+"fd69066bef376ddb": 1797672979.313017,
+"38df683ed7b41ea5": 1797673587.7018032,
+"c4e1eb3a6637a455": 1797673587.7820473,
+"8b399fce95ac17b0": 1797673587.78205,
+"a92f028acbb45c6a": 1797673610.6764174
 },
 "sent": [
 {
@@ -6030,11 +6029,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 44,
-"triages": 17,
-"last_triage": 1797672327.3654149,
+"summaries": 45,
+"triages": 18,
+"last_triage": 1797673587.7013955,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 02:26 צפו עכשיו ליגיונרים נגיעה מהחלום: 90 דקות לד",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | דסה יושעה? הבוקר שאחרי במכבי חיפה אימון הירוקים מה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | זה היחס שקבעו בווינר לבית\"ר ירושלים מול נתניה",
 "verdict: relevant=True sport=football team=hapoel_haifa tier=2 dup=None partial=False | סילבס ישחק במערך של שלושה בלמים מול הפועל ת\"א",
@@ -6063,6 +6061,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בהרכב הכי חזק: בארסה רוצה לסגור את 2026 עם שיא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 02:04 צפו עכשיו ליגת העל תשחזר את חלון ינואר שבו ה",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הסכום נחשף, אבל יש מכשול משמעותי: סעיף הרכישה של ע",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל צ'ארון שרי נשאל מהו הרגע היפה ביותר בקריי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל צ'ארון שרי נשאל מהו הרגע היפה ביותר בקריי",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל אחד המשחקים הגדולים בכדורגל הישראלי ישוחק"
 ]
 }
