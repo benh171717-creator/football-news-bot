@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"bbfc5e810b01d938": 1797050688.9105139,
 "2bb2034d8372c877": 1797051299.5368676,
 "320846c288f0dcee": 1797051322.844108,
 "2953764f19c17edb": 1797051930.5326583,
@@ -5643,7 +5642,10 @@
 "597e87fe81fc2062": 1797654308.316546,
 "bd91a9236d6a2779": 1797654917.8110154,
 "d796d87348b9a1b5": 1797654917.8110168,
-"7d1ef8938d65d1bd": 1797654918.8622205
+"7d1ef8938d65d1bd": 1797654918.8622205,
+"ca5df335ddebc9b8": 1797655524.902588,
+"4976cd28308235d8": 1797655525.2039232,
+"1be3a388c4ca16ad": 1797655525.203926
 },
 "sent": [
 {
@@ -6000,8 +6002,8 @@
 ],
 "day": "2026-12-19",
 "summaries": 8,
-"triages": 4,
-"last_triage": 1797654265.1137028,
+"triages": 5,
+"last_triage": 1797655524.863047,
 "debug": [
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בגלל אלי דסה: רן בן שמעון פוצץ את אימון מכבי חיפה ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי גם ברצלונה כבר בעקבותיו: פורטוגל מצאה",
