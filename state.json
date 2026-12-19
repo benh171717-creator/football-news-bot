@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"88683b765d3c6b03": 1797056295.5224564,
-"0a04e83bf2ade6c6": 1797056295.5859802,
-"2b096a0f3265ecf8": 1797056295.5859818,
 "6b2a8e21dab448a1": 1797056928.228722,
 "6e83a8af64006110": 1797056932.1525452,
 "85480c00a2636a2c": 1797058791.9633608,
@@ -5668,7 +5665,17 @@
 "c94d093d4a4e7e4d": 1797660765.575694,
 "332bdc9ed74a9ce4": 1797660785.6858869,
 "eee2c108c01ee26a": 1797660805.754307,
-"b39d01790691de79": 1797660826.3268414
+"b39d01790691de79": 1797660826.3268414,
+"6167ded04e027f5f": 1797661435.6259856,
+"07e0c439dfaff067": 1797661435.6259875,
+"a56564b9de6ba0d0": 1797661435.625988,
+"996d2a25ea4d8c42": 1797661435.6259887,
+"3f4c4b053476b053": 1797661435.625989,
+"f8da96a4dd4c4f20": 1797661435.6259894,
+"b01a0d3efe61b776": 1797661435.62599,
+"8f0bf71a6c9c9a42": 1797661436.3551722,
+"b933880a8c8fbfb6": 1797661457.1423178,
+"c7265305cf13a786": 1797661477.3083394
 },
 "sent": [
 {
@@ -6006,12 +6013,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 27,
+"summaries": 29,
 "triages": 9,
 "last_triage": 1797660661.1280427,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מד",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלם ליברפול חשף: \"אשתי החביאה ממני את כדורי השינה\"",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
@@ -6039,6 +6044,8 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון התאכזב מדסה, שעשוי להיענש ולא לפתוח מול מ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las claves del Barça-Real Sociedad, por el Lobo Ca",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad"
 ]
 }
