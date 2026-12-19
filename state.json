@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a37b34549de97e5e": 1797097026.8128633,
-"8566917bcaf5de1f": 1797097026.813015,
-"a5909d7e17bd78a3": 1797097027.0429428,
-"1548984bf3dabba7": 1797097027.0429459,
-"84c2f6c3e1f9d551": 1797097027.0429468,
-"000cd9c17425d1f8": 1797097027.0429504,
-"671108983d1be6d7": 1797097027.1304953,
-"e68f7c9d5d0b339f": 1797097033.7073,
 "1428430b1708d1e9": 1797097646.5614345,
 "d6a9267d6a87f07c": 1797097646.5614383,
 "9b2d9ee9ecb6a687": 1797097646.5614388,
@@ -5703,7 +5695,12 @@
 "86479ac49dbaf289": 1797701527.115972,
 "ecb5431122fb9b82": 1797701527.1159732,
 "83c1e48430777d98": 1797701527.1159744,
-"1a6e80641b54e26c": 1797701527.1159747
+"1a6e80641b54e26c": 1797701527.1159747,
+"37c897bf7c9a7736": 1797702162.144756,
+"f6679e12e44fef71": 1797702162.2929907,
+"7611bf40234efaa5": 1797702162.2929935,
+"d03457e417129206": 1797702162.2929945,
+"41246a74cb171d7b": 1797702166.113823
 },
 "sent": [
 {
@@ -6059,11 +6056,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 65,
+"summaries": 66,
 "triages": 40,
 "last_triage": 1797701526.9712877,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בת זוגו של כוכב ליברפול הגישה תביעה: \"הגוף שלי הפך",
 "verdict: relevant=True sport=football team=הפועל ירושלים tier=2 dup=None partial=False | צפו. בקבוצה הגיבו לאירוע מדקות הסיום מול הפועל פ\"ת",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Le risque d'une défaite sur tapis vert pour l'OM? ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגה ספרדית הכוכב סירב למעבר: \"בפעם השלישית שאמרו ",
@@ -6092,6 +6088,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: אקס בית\"ר ירושלים נפצע וצפוי ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא מנצ'סטר סיטי: דיווח באנגליה - קבוצ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי תל אביב חוששת: הכוכב עלול להחמיץ את ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 19:30, ספורט1 כדורגל עולמי בדרך לזעזוע בליברפול? כ"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 19:30, ספורט1 כדורגל עולמי בדרך לזעזוע בליברפול? כ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא באלדה: דיווח - שחקן ברצלונה שוקל ל"
 ]
 }
