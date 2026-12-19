@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2953764f19c17edb": 1797051930.5326583,
-"0e24fc7eb562c7c3": 1797051930.5725875,
-"844fb3e0f2c79e56": 1797051930.5725896,
-"a381a793326e2a4f": 1797051934.0307052,
-"2771fabdeeecb551": 1797051954.0947387,
 "4a618094fdd092c6": 1797052562.9463494,
 "9edf6bb023e08ac0": 1797052562.9931383,
 "a5c364428571ff8d": 1797052562.9931407,
@@ -5644,7 +5639,15 @@
 "ca5df335ddebc9b8": 1797655524.902588,
 "4976cd28308235d8": 1797655525.2039232,
 "1be3a388c4ca16ad": 1797655525.203926,
-"8998bec40cbc673b": 1797656131.479238
+"8998bec40cbc673b": 1797656131.479238,
+"d36d0e03c631d110": 1797656759.5868304,
+"e4a62cd5555fd280": 1797656780.661703,
+"e5cb14837e655bed": 1797656802.4944036,
+"cbdfa0dc2632118e": 1797656823.4263456,
+"7eef73ebdd8d3334": 1797656845.4475384,
+"437933e7f227d084": 1797656866.2082832,
+"36cf3e750c75600a": 1797656886.389545,
+"fe54e59b92ca0082": 1797656907.5417557
 },
 "sent": [
 {
@@ -5997,20 +6000,22 @@
 "url": "https://sports.walla.co.il/item/3879958",
 "summary": "רוי נאווי, קשר בן 22, צפוי לסיים את תקופת ההשאלה בקריוובס האוקראינית לאחר שהגיע להסכם עם הנהלת המועדון על התרת חוזהו, לפי דיווחים בתקשורת האוקראינית. נאווי הושאל בקיץ ממכבי תל אביב לעונה אחת עם אופציית רכישה של 250 אלף יורו, והשתלב בהרכב הקבוצה, רשם 19 הופעות, כבש שני שערים ובישל שניים. במועדון, שמאמן אותה אלכסנדר פטרקוב, סיימה את חלקה הראשון של העונה במקום הלפני אחרון והמתמודדת עם קשיים כלכליים. לא נמסר מה יהיה עתידו של השחקן לאחר סיום ההשאלה, והקשר עדיין שייך למכבי תל אביב. לפי המקורות, השיחה עם הנהלת קריוובס הסתיימה בהסכמה על התרת החוזה, אך פרטים נוספים לא נחשפו.",
 "message": "🟡 בינוני · 🚨 העברה · מכבי תל אביב · 🗞 דיווח\n\n<b>רוי נאווי מסיים השאלת קריוובס ומקבל התרת חוזה</b>\n\nרוי נאווי, קשר בן 22, צפוי לסיים את תקופת ההשאלה בקריוובס האוקראינית לאחר שהגיע להסכם עם הנהלת המועדון על התרת חוזהו, לפי דיווחים בתקשורת האוקראינית. נאווי הושאל בקיץ ממכבי תל אביב לעונה אחת עם אופציית רכישה של 250 אלף יורו, והשתלב בהרכב הקבוצה, רשם 19 הופעות, כבש שני שערים ובישל שניים. במועדון, שמאמן אותה אלכסנדר פטרקוב, סיימה את חלקה הראשון של העונה במקום הלפני אחרון והמתמודדת עם קשיים כלכליים. לא נמסר מה יהיה עתידו של השחקן לאחר סיום ההשאלה, והקשר עדיין שייך למכבי תל אביב. לפי המקורות, השיחה עם הנהלת קריוובס הסתיימה בהסכמה על התרת החוזה, אך פרטים נוספים לא נחשפו.\n\n📰 לפי וואלה ספורט · <a href=\"https://sports.walla.co.il/item/3879958\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797656824.2941265,
+"title": "בנו של בעלי הפועל ת\"א פנה לממשלה לסייע למיליארדו אסרט",
+"orig": "בנו של בעלי הפועל ת\"א ביקש מרה\"מ ושר הפנים לסייע בנושא מיליארדו אסרט",
+"team": "maccabi_tel_aviv",
+"url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573914",
+"summary": "מואיז ספרא, בנו של בעלי הפועל תל אביב, פנה לראש הממשלה ושר הפנים בבקשה לסייע למיליארדו אסרט, שגדל בישראל אך נחשב לזר מבחינת מעמד. אסרט, שצבר ניסיון במחלקת הנוער של הפועל ת\"א, נאלץ לשחרר את עצמו לאחר שהמקום במועדון הושלם. ספרא פרסם את הבקשה בערוץ הספורט והדגיש כי אסרט חולם להתגייס לצה\"ל ולשחק בנבחרת ישראל.",
+"message": "🟡 בינוני · ⚽ חדשות · מכבי תל אביב · 🗞 דיווח\n\n<b>בנו של בעלי הפועל ת&quot;א פנה לממשלה לסייע למיליארדו אסרט</b>\n\nמואיז ספרא, בנו של בעלי הפועל תל אביב, פנה לראש הממשלה ושר הפנים בבקשה לסייע למיליארדו אסרט, שגדל בישראל אך נחשב לזר מבחינת מעמד. אסרט, שצבר ניסיון במחלקת הנוער של הפועל ת&quot;א, נאלץ לשחרר את עצמו לאחר שהמקום במועדון הושלם. ספרא פרסם את הבקשה בערוץ הספורט והדגיש כי אסרט חולם להתגייס לצה&quot;ל ולשחק בנבחרת ישראל.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=573914\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-19",
-"summaries": 8,
-"triages": 5,
-"last_triage": 1797655524.863047,
+"summaries": 15,
+"triages": 6,
+"last_triage": 1797656738.0048215,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בגלל אלי דסה: רן בן שמעון פוצץ את אימון מכבי חיפה ",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי גם ברצלונה כבר בעקבותיו: פורטוגל מצאה",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | באיירן סימנה מועמד לעמדת החלוץ, קארל יפנה את המקום",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון כעס על דסה, והפסיק את אימון מכבי חיפה עוד",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | הזדמנות נוספת בדרך? ברצלונה הוגרלה מול ספורטינג חי",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בצל הבכורה של אוריין גורן: המחווה שעל",
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | ליגת העל אחרי התבוסה ליובנטוס: העונש שספגה הפועל ב",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | רוני לוי יערוך שני שינויים בהרכב מכבי נתניה נגד בי",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל ישראלי האנטישמיות ברשת והתקרית עם האירים: מ",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | \"פה אני קובע מי משחק\": אלי דסה זומן לוועדת משמעת מ",
@@ -6033,6 +6038,13 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Felices goleadas",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Un '9' al 2026 del Barça de Flick",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | \"הניצחון הכי חשוב העונה, עכשיו יש קצת שקט\"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El gol de Leo Messi con el escudo"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El gol de Leo Messi con el escudo",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי פיצוי מיוחד למנצ'סטר יונייטד? הסכום ש",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 90 דקות לתורג'מן, ניו אינגלנד הפסידה בגמר ה-MLS חל",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"מה היה קורה אם היה בועט?\": דור תורג'מן במוקד",
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | בנו של בעלי הפועל ת\"א ביקש מרה\"מ ושר הפנים לסייע ב",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ההגנה חורקת – וברצלונה דווקא שוקלת לוותר על רכש | ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Liverpool - Tottenham : à quelle heure et sur quel",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 02:26 צפו עכשיו ליגיונרים נגיעה מהחלום: 90 דקות לד"
 ]
 }
