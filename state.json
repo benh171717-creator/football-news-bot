@@ -1,18 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7b30cce0ef588fbd": 1797076857.378968,
-"9529e908486ba642": 1797076857.3789725,
-"9cbb8280ca54e2bb": 1797076857.3789735,
-"56a049bc1a6507eb": 1797076857.3789742,
-"c9f4298c9f66c64d": 1797076857.3789747,
-"959d978c064ac02d": 1797076857.3789754,
-"341dda3df3de2af6": 1797076857.3789763,
-"b5402e04aa1c6787": 1797076857.378977,
-"32d58232cb98c5e2": 1797076857.3789775,
-"01c32f4b9556a63b": 1797076857.3789778,
-"08e5505169c4b82d": 1797076857.3789785,
-"5dd5f4307d1636e5": 1797076857.3789802,
 "336093b1b9252bb8": 1797077466.6152644,
 "0f5116f793ed66d0": 1797077466.6152673,
 "5b2a98e4d214cddb": 1797077466.6152678,
@@ -5714,7 +5702,8 @@
 "1f96b1941183d18e": 1797680555.0100157,
 "18246cc340bf33a9": 1797681168.5770442,
 "a40676eb80c915dc": 1797681170.519074,
-"e4d44f609f44da79": 1797681191.2928429
+"e4d44f609f44da79": 1797681191.2928429,
+"dcd42df577169e6d": 1797681821.6002178
 },
 "sent": [
 {
@@ -6052,11 +6041,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 50,
+"summaries": 51,
 "triages": 24,
 "last_triage": 1797681168.4532726,
 "debug": [
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל הסיבה שבבית\"ר ירושלים לא הגיבו לטענות של ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | על השחתת הכדורגל וגניבת התארים: למה אסור לרחם על מ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | \"זה אסון מוחלט\": מאמנו של ענאן חלאילי יוצא למאבק ב",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | בן שמעון התאכזב מדסה, שעשוי להיענש ולא לפתוח מול מ",
@@ -6085,6 +6073,7 @@
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=3 dup=None partial=False | צפו בתקציר ליגת העל בהפועל פתח תקוה השתחרר המון לח",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=3 dup=None partial=False | ראשון, ספורט2 ליגת העל בהפועל באר שבע רוצים לשפר א",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=3 dup=None partial=False | ליגת העל אחד הסמלים של מכבי חיפה גילה למה הקיא לפנ",
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגיונרים מבוקש גם בליגת העל: הקבוצה שבה עשוי לחתו"
+"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגיונרים מבוקש גם בליגת העל: הקבוצה שבה עשוי לחתו",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת"
 ]
 }
