@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"701cafe8d1084c28": 1797046345.7044923,
-"77144ef3694a61da": 1797046369.9558384,
 "dbbfc99cd8f61f80": 1797048808.3658233,
 "e02ede44c0f054a6": 1797049418.360988,
 "8b6496090993695a": 1797049418.4627635,
@@ -5641,7 +5639,8 @@
 "b5507e7fdb81333b": 1797647549.3210495,
 "c6b16bdfbd15191a": 1797647549.5653327,
 "885378ef14f6f4ee": 1797649378.402376,
-"f091ead53e5c40b1": 1797650595.5208042
+"f091ead53e5c40b1": 1797650595.5208042,
+"41cdbbb83c11224d": 1797651202.7326865
 },
 "sent": [
 {
@@ -5997,11 +5996,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 4,
+"summaries": 5,
 "triages": 2,
 "last_triage": 1797646168.1403527,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי בשורות טובות לברצלונה: הכוכב שחוזר, ה",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי חריג: אופ\"א הטילה על מארסיי עונש יוצא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ענפים נוספים מכבי ראשל\"צ, רמת השרון, אשדוד ומכבי ת",
@@ -6030,6 +6028,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק",
-"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp"
+"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Felices goleadas"
 ]
 }
