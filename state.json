@@ -5689,7 +5689,11 @@
 "ddf5d5fde224b855": 1797662126.1843295,
 "894def67109dbbf2": 1797662734.5938294,
 "6928a1a88e6af66e": 1797662734.6338603,
-"5877a9c95e87e364": 1797662734.8061938
+"5877a9c95e87e364": 1797662734.8061938,
+"60fbd27bf0c98413": 1797663344.4510136,
+"223867e1c1f8cc83": 1797663344.4915748,
+"d3185255f6703cab": 1797663346.1676905,
+"20219031647a666d": 1797663366.84963
 },
 "sent": [
 {
@@ -6018,12 +6022,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 31,
+"summaries": 33,
 "triages": 10,
 "last_triage": 1797662083.9837313,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Felices goleadas",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Un '9' al 2026 del Barça de Flick",
@@ -6051,6 +6053,8 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | “A la tercera que nos dijeron ‘esto es el Real Mad",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El último partido del año"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El último partido del año",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ראשון, ספורט1 ליגה אנגלית עם שישה עמודים של מסמכים",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | קרב קצוות לוהט: ארסנל תעמיק את המשבר של מנצ'סטר יו"
 ]
 }
