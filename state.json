@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f628c1135b3ab83e": 1797065027.5777812,
-"138992b870a3ea19": 1797065027.5777836,
-"842bbd65244a0d7c": 1797065030.3776748,
-"0c08cc8ab81243ee": 1797065030.3776784,
 "7c658f63e1103754": 1797065658.2815018,
 "dec47e4f0ae0d4bd": 1797065658.3380215,
 "6b19204aab8ebb18": 1797065661.4015956,
@@ -5706,7 +5702,9 @@
 "980441371a6aaffc": 1797669196.392748,
 "e5789a1004dc5ed0": 1797669196.3927505,
 "d49620146461ae15": 1797669196.4509878,
-"14d7261008eb6fd3": 1797669198.3355038
+"14d7261008eb6fd3": 1797669198.3355038,
+"85808e424094c399": 1797669828.5911176,
+"2c7cfa506152dd52": 1797669828.591121
 },
 "sent": [
 {
@@ -6018,8 +6016,8 @@
 ],
 "day": "2026-12-19",
 "summaries": 42,
-"triages": 14,
-"last_triage": 1797668568.4642642,
+"triages": 15,
+"last_triage": 1797669828.5256667,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ההגנה חורקת – וברצלונה דווקא שוקלת לוותר על רכש | ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Liverpool - Tottenham : à quelle heure et sur quel",
