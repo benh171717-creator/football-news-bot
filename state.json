@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2ac936de92eba81d": 1797062542.442362,
-"f9095b86676ab281": 1797062542.4423642,
-"c02979080f9d1f9a": 1797062547.2155876,
-"8670d49a89699667": 1797062547.2155952,
 "d54cfe8a93b49dd2": 1797063176.2265277,
 "559f9de7514fd97d": 1797063176.2831366,
 "b3253843390d7175": 1797063786.9677541,
@@ -5703,7 +5699,17 @@
 "c8faec6d61709847": 1797667264.8003411,
 "476538aab67375d1": 1797667264.800343,
 "5e5ab67950023154": 1797667265.2966433,
-"284ea1f0d0b0c6ae": 1797667286.6482213
+"284ea1f0d0b0c6ae": 1797667286.6482213,
+"108d061b302869f6": 1797667914.811297,
+"3c0c0fbb71e81b28": 1797667914.8112996,
+"86dfb62c6314e35a": 1797667914.8115418,
+"64a4fea4407bbed8": 1797667914.8714821,
+"95d8b744cd470dc0": 1797667914.8714862,
+"6207875119ffd83b": 1797667914.871487,
+"b05146551a62add3": 1797667914.8714886,
+"e3f1fae5710f8d48": 1797667915.2042856,
+"8c357bb3191a6dcd": 1797667916.4579248,
+"67dec2a370a0c091": 1797667936.6399088
 },
 "sent": [
 {
@@ -6014,11 +6020,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 40,
+"summaries": 41,
 "triages": 13,
 "last_triage": 1797667264.748544,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | \"מה היה קורה אם היה בועט?\": דור תורג'מן במוקד",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | בנו של בעלי הפועל ת\"א ביקש מרה\"מ ושר הפנים לסייע ב",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ההגנה חורקת – וברצלונה דווקא שוקלת לוותר על רכש | ",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Liverpool - Tottenham : à quelle heure et sur quel",
@@ -6047,6 +6052,7 @@
 "verdict: relevant=True sport=football team=הפועל ירושלים tier=2 dup=None partial=False | צפו. בקבוצה הגיבו לאירוע מדקות הסיום מול הפועל פ\"ת",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Le risque d'une défaite sur tapis vert pour l'OM? ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגה ספרדית הכוכב סירב למעבר: \"בפעם השלישית שאמרו ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצרפת ביקרו: דמבלה כבר לא נראה כמו שחקן פ.ס.ז'"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצרפת ביקרו: דמבלה כבר לא נראה כמו שחקן פ.ס.ז'",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בהרכב הכי חזק: בארסה רוצה לסגור את 2026 עם שיא"
 ]
 }
