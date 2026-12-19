@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4a3f880b1a0371b4": 1797103291.7861707,
-"58e66ecee0540a37": 1797103291.7861745,
-"da987371e346726e": 1797103291.7861757,
-"2173b33a7a29a525": 1797103291.7861776,
 "662b63efc1ae55e1": 1797103898.4607463,
 "2663e4248e0a1264": 1797103898.6463969,
 "166669eafca6273e": 1797103898.6464012,
@@ -5682,7 +5678,11 @@
 "34b6e2069fd0f8a8": 1797707881.7947793,
 "ad096ef7b475e466": 1797707881.7947822,
 "348913754a15866c": 1797707881.7947829,
-"400d8fea11c0ac2d": 1797707881.794785
+"400d8fea11c0ac2d": 1797707881.794785,
+"ffe7d357bdae449a": 1797708515.1618128,
+"c296da2f94083fd2": 1797708515.1618147,
+"aae340ed42cb1984": 1797708515.1618168,
+"72f7e759b4a1cfed": 1797708519.0390816
 },
 "sent": [
 {
@@ -6029,11 +6029,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 70,
+"summaries": 71,
 "triages": 45,
 "last_triage": 1797707881.6439114,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בהרכב הכי חזק: בארסה רוצה לסגור את 2026 עם שיא",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | 02:04 צפו עכשיו ליגת העל תשחזר את חלון ינואר שבו ה",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הסכום נחשף, אבל יש מכשול משמעותי: סעיף הרכישה של ע",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגת העל צ'ארון שרי נשאל מהו הרגע היפה ביותר בקריי",
@@ -6062,6 +6061,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגיונרים מה אמר מנור סולומון למאמנו אח",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל לפני בית\"ר ירושלים: המחווה של אוהדי מכבי ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי הטעות של דונארומה עלולה לע",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה לפני המשחק של ריאל מדריד: נזק נג"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי דרמה לפני המשחק של ריאל מדריד: נזק נג",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו בתקציר גקאפו והולאנד כבשו צמדים, ליברפול וסיטי"
 ]
 }
