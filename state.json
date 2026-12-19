@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6b2a8e21dab448a1": 1797056928.228722,
-"6e83a8af64006110": 1797056932.1525452,
 "85480c00a2636a2c": 1797058791.9633608,
 "f3a1a4cebc0b664b": 1797058791.963364,
 "279282f856331edb": 1797058796.1900866,
@@ -5675,7 +5673,20 @@
 "b01a0d3efe61b776": 1797661435.62599,
 "8f0bf71a6c9c9a42": 1797661436.3551722,
 "b933880a8c8fbfb6": 1797661457.1423178,
-"c7265305cf13a786": 1797661477.3083394
+"c7265305cf13a786": 1797661477.3083394,
+"fa84cabbcaa0f749": 1797662084.0371099,
+"f12eb30bba74b180": 1797662084.0371115,
+"b81adc24ae050499": 1797662084.037112,
+"5aaf64e059e432f7": 1797662084.0371125,
+"c28afeed4abd68cb": 1797662084.0371127,
+"32064d806be7ea2d": 1797662084.0371134,
+"00e6f4921dbabdb1": 1797662084.0371141,
+"ad4735bca5c67b7d": 1797662084.7431319,
+"7218f681924a78f9": 1797662084.7431345,
+"85a85917d3496ba5": 1797662084.7431355,
+"18349428e8cff707": 1797662084.7431362,
+"ff67711b4c0e9c4d": 1797662105.6425457,
+"ddf5d5fde224b855": 1797662126.1843295
 },
 "sent": [
 {
@@ -6013,12 +6024,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 29,
-"triages": 9,
-"last_triage": 1797660661.1280427,
+"summaries": 31,
+"triages": 10,
+"last_triage": 1797662083.9837313,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | חי, גמר: תורג`מן וניו אינגלנד מול ונקובר לחצו למעק",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Los homenajes del cierre de año en el Spotify Camp",
@@ -6046,6 +6055,8 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | “A la tercera que nos dijeron ‘esto es el Real Mad",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El último partido del año"
 ]
 }
