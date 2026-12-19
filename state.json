@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a45ac0dd2479a01b": 1797115092.5185692,
-"fb06616db4282072": 1797115092.5185742,
-"58cf3aba20303e12": 1797115092.5185764,
-"c6bc1f252092e53d": 1797115092.5185773,
-"b3f7055e6f0d6128": 1797115099.3900561,
-"28eb29627e376460": 1797115099.3900602,
 "81913f3f66b9d0d5": 1797115726.7665365,
 "4568e27e51859d50": 1797115726.972803,
 "4092de3b23fdabfa": 1797115726.9728057,
@@ -5738,7 +5732,10 @@
 "7a37d166e1ad8de6": 1797719345.893063,
 "25ff8a136f0d1b55": 1797719366.0665505,
 "c7d3d3e6d3bb511d": 1797719387.484027,
-"5add738f9044d210": 1797719409.6725996
+"5add738f9044d210": 1797719409.6725996,
+"9411aeeb76482d5a": 1797720037.427575,
+"cd0a5a8bf7f8ce29": 1797720037.5935936,
+"366d0ca46cda6644": 1797720041.9687517
 },
 "sent": [
 {
@@ -6094,11 +6091,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 80,
+"summaries": 81,
 "triages": 54,
 "last_triage": 1797719342.7380242,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית הצעת ענק: 30 מיליון יורו ואסנסיו תמורת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגיונרים ב-14:30: מנור סולומון בהרכב ווסטהאם מול ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי הבכורה ההיסטורית: בשורה מאכזבת לאוריין גורן ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי פניית פרסה: מכירת הענק של אקס הפועל ת",
@@ -6127,6 +6123,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגב",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מלכת התיקו לא שעממה הפעם: 2:2 לסכנין מול מכבי פתח ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שישייה קלילה: פ.ס.ז' בשלב הבא בגביע הצרפתי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שישייה קלילה: פ.ס.ז' בשלב הבא בגביע הצרפתי",
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"זה הזמן למקסימום נקודות\": סימני השאלה בהפועל באר "
 ]
 }
