@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e2a2967a25ad4ffc": 1797098281.1401339,
-"0d046395baf9f57b": 1797098281.140137,
-"b6e1fa448d2697c6": 1797098281.1401389,
-"992d218347ba1829": 1797098281.1401403,
-"4ecd7167bad15ac2": 1797098281.1401424,
-"c1968b293566de48": 1797098288.0891685,
 "f0b480bfd93dcc2d": 1797098900.7700844,
 "3a5fd91dd29c1a32": 1797098900.7700863,
 "d4d5f06312c2efe6": 1797098900.7700875,
@@ -5697,7 +5691,14 @@
 "62ee8590cb938e5a": 1797702793.0832021,
 "612c4a1a18682e3f": 1797702793.0832036,
 "72fd8e33eb6348ea": 1797702793.0832055,
-"3e6545cf437c8635": 1797702796.0807085
+"3e6545cf437c8635": 1797702796.0807085,
+"626657441c7b63f3": 1797703426.0427105,
+"5f5d33a1ee0d0d3b": 1797703426.0427153,
+"c0d53cbfd7029558": 1797703426.0427177,
+"ffd3901794219545": 1797703426.0427184,
+"88d2364108297c83": 1797703426.0427196,
+"dd973bc77a9377c0": 1797703426.04272,
+"c5167b136819e16d": 1797703430.0941086
 },
 "sent": [
 {
@@ -6053,11 +6054,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 66,
+"summaries": 67,
 "triages": 41,
 "last_triage": 1797702792.9360845,
 "debug": [
-"verdict: relevant=True sport=football team=הפועל ירושלים tier=2 dup=None partial=False | צפו. בקבוצה הגיבו לאירוע מדקות הסיום מול הפועל פ\"ת",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Le risque d'une défaite sur tapis vert pour l'OM? ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגה ספרדית הכוכב סירב למעבר: \"בפעם השלישית שאמרו ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בצרפת ביקרו: דמבלה כבר לא נראה כמו שחקן פ.ס.ז'",
@@ -6086,6 +6086,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא מנצ'סטר סיטי: דיווח באנגליה - קבוצ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי תל אביב חוששת: הכוכב עלול להחמיץ את ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | 19:30, ספורט1 כדורגל עולמי בדרך לזעזוע בליברפול? כ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא באלדה: דיווח - שחקן ברצלונה שוקל ל"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא באלדה: דיווח - שחקן ברצלונה שוקל ל",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו בתקציר ליגיונרים מה אמר מנור סולומון למאמנו אח"
 ]
 }
