@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0863477bf7781c27": 1797066267.2291667,
 "41a99e1684c74085": 1797066898.5475116,
 "94bec51fc07b5944": 1797066902.846193,
 "258fd17ceed7462e": 1797067512.0897396,
@@ -5705,7 +5704,13 @@
 "0480b428db12daf1": 1797670459.9425948,
 "f3cd5fcdfc6add7e": 1797670459.942598,
 "94d0b4ba35610cc6": 1797670459.942599,
-"be8e64eb3ba11d4c": 1797670461.3514884
+"be8e64eb3ba11d4c": 1797670461.3514884,
+"3d7bc3c010b87859": 1797671089.9350505,
+"eeffea96fdef9154": 1797671089.935054,
+"0c34cafd0399f919": 1797671091.138406,
+"a9ce11531f3ccbde": 1797671091.1384082,
+"3f20a452667cdd81": 1797671091.1384091,
+"4c7519a11b1c0a85": 1797671091.1384096
 },
 "sent": [
 {
@@ -6026,8 +6031,8 @@
 ],
 "day": "2026-12-19",
 "summaries": 43,
-"triages": 15,
-"last_triage": 1797669828.5256667,
+"triages": 16,
+"last_triage": 1797671089.8616586,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Liverpool - Tottenham : à quelle heure et sur quel",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | 02:26 צפו עכשיו ליגיונרים נגיעה מהחלום: 90 דקות לד",
