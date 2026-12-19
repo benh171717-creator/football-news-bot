@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"40c95abaa2745761": 1797084977.670739,
-"a752875fb9451983": 1797084977.6707428,
-"a9ab6bd0b1bc4ea8": 1797084980.4918883,
 "abfdc4eaced8d8fe": 1797085613.8088715,
 "2eec5421bfff189e": 1797085613.808875,
 "60a4863573668490": 1797085613.8088758,
@@ -5702,7 +5699,8 @@
 "568da1a501d8fe78": 1797688789.3629937,
 "dae2f2ad351c2514": 1797688789.362995,
 "3da6f631ea69a1f7": 1797689419.5232513,
-"8b45e2ab903dfa3a": 1797689421.8021858
+"8b45e2ab903dfa3a": 1797689421.8021858,
+"a97679a3d62c0a06": 1797690051.1712234
 },
 "sent": [
 {
@@ -6032,8 +6030,8 @@
 ],
 "day": "2026-12-19",
 "summaries": 57,
-"triages": 30,
-"last_triage": 1797688786.891131,
+"triages": 31,
+"last_triage": 1797690051.0608892,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad",
