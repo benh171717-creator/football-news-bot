@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a53989a33a730d4a": 1797083112.7027152,
-"1ce51372ac0c6cac": 1797083112.7027202,
-"ac0f89b64884b8e4": 1797083112.7027209,
-"3445c8b294202710": 1797083112.7027214,
 "8a406acadb1d9540": 1797083726.2403922,
 "b7a9ec3c8f303949": 1797083726.4042606,
 "3606f70b85af1798": 1797083726.404264,
@@ -5701,7 +5697,13 @@
 "e6a5aa455ad19cf3": 1797686888.610743,
 "fbb7fe45f993cb1a": 1797687523.085163,
 "4af7e08c9eb8a528": 1797687523.0851676,
-"97df76c795c2f092": 1797687523.0851681
+"97df76c795c2f092": 1797687523.0851681,
+"2f271e6dced8d405": 1797688152.9651048,
+"36d88c736b7d6254": 1797688152.9651074,
+"269404e08db8e0e6": 1797688152.9651084,
+"f1440d5ac8de872f": 1797688152.9651096,
+"79ddf3586ea607ba": 1797688152.96511,
+"f75bff8de839c114": 1797688155.9156725
 },
 "sent": [
 {
@@ -6030,11 +6032,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 55,
+"summaries": 56,
 "triages": 29,
 "last_triage": 1797687522.9772274,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Perte de confiance, blessure et frustration: Lucas",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Al Barça le ha costado cerrar bien los últimos año",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארטטה לקראת קרב הקצוות: \"מנצ'סטר יונייטד לא תרד\" מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El probable once del Barça ante la Real Sociedad",
@@ -6063,6 +6064,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | ליגיונרים ב-14:30: מנור סולומון בהרכב ווסטהאם מול ",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | אחרי הבכורה ההיסטורית: בשורה מאכזבת לאוריין גורן ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי פניית פרסה: מכירת הענק של אקס הפועל ת",
-"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | 02:18 צפו עכשיו ישיר בספורט4 ליגת העל הפועל תל אבי"
+"verdict: relevant=True sport=football team=הפועל תל אביב tier=2 dup=None partial=False | 02:18 צפו עכשיו ישיר בספורט4 ליגת העל הפועל תל אבי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | צפו ברגע הפציעה דאגה באנגליה ממצבו של מנור סולומון"
 ]
 }
