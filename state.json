@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"627b1b3527861076": 1797091278.8687263,
-"331d73cc2cfb7d08": 1797091278.8687303,
-"9e4cf8c778333915": 1797091278.8687325,
-"b0e22b490b28c05d": 1797091278.8687334,
-"df928ac8d69d48cc": 1797091278.8687348,
-"6ef335c0320f2eab": 1797091278.8687356,
-"059c57077080361d": 1797091278.8687365,
 "aa4f630195be3859": 1797091914.914798,
 "0cdea8c07abaf9c6": 1797091914.914802,
 "9f57516f8baba7a4": 1797091921.3431754,
@@ -5691,7 +5684,14 @@
 "a6cf8285d2e611eb": 1797695736.8032598,
 "2f7490327593b9b8": 1797695736.8032618,
 "4fc436e5cff194fe": 1797695736.803263,
-"5ef8d0e575ea0aab": 1797695736.8032637
+"5ef8d0e575ea0aab": 1797695736.8032637,
+"c8e7aaf16a7c4084": 1797696349.7298772,
+"12ff19649a733dab": 1797696349.7299018,
+"aeff3c9810a5d5ed": 1797696349.8622353,
+"c255fd88723323df": 1797696349.8622377,
+"c94c8430e5bc2fa6": 1797696349.862239,
+"4e49b4eec0567f04": 1797696349.8622396,
+"f9ed7e70ff4656d7": 1797696373.6430292
 },
 "sent": [
 {
@@ -6038,11 +6038,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 61,
-"triages": 35,
-"last_triage": 1797695082.7694852,
+"summaries": 62,
+"triages": 36,
+"last_triage": 1797696349.72952,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ראשון, ספורט1 ליגה אנגלית עם שישה עמודים של מסמכים",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | קרב קצוות לוהט: ארסנל תעמיק את המשבר של מנצ'סטר יו",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל גילי ורמוט ביקר דמות בכירה בכדורגל הישראל",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=1 dup=None partial=False | ליגת העל שחקנים בהפועל תל אביב אמרו ש\"הוא לא קשור ",
@@ -6071,6 +6070,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי מנצ'סטר יונייטד רוצה את כוכב הסרייה A",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל מי תישאר במקום האחרון? ההרכבים של טבריה ו",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: אקס בית\"ר ירושלים נפצע וצפוי ל"
 ]
 }
