@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"567999e16eed425a": 1797039227.0001478,
-"1de07fc83f1ad0ca": 1797039227.0002334,
-"eedfbd183096f093": 1797039228.5912862,
-"7fbf08f81aa13fdf": 1797039229.5411327,
-"a12ad487e05cf724": 1797039230.4138381,
-"2407714945c23b84": 1797039231.4545498,
-"6521d2c8da7eb808": 1797039231.6481428,
-"1f52d3fa9ff4ab80": 1797039231.743995,
-"41f4def17896375b": 1797039231.8634117,
-"e966149060461e7d": 1797039231.9032342,
 "0dd4b7b8b4e4cb79": 1797039842.335431,
 "e604f2a3d49236f1": 1797039866.0857089,
 "0f16faf321b757a6": 1797039887.6978834,
@@ -5673,7 +5663,15 @@
 "3fedb9f22dfdb232": 1797643539.8184516,
 "8c24354726b4792c": 1797643560.1876287,
 "2526dfd1bd923c54": 1797643580.3047051,
-"48f1bab0cceefe84": 1797643600.6169856
+"48f1bab0cceefe84": 1797643600.6169856,
+"f6f95605d9268e7b": 1797644207.7441535,
+"72710614160551a5": 1797644208.7552893,
+"118615d0692e722e": 1797644229.1097817,
+"a282b7fba8b82a31": 1797644249.414939,
+"581f71e51e6371c1": 1797644269.5646687,
+"6953308c49782400": 1797644289.7805061,
+"cda359431017b6de": 1797644310.0996556,
+"979178f2e55aad9e": 1797644330.3629038
 },
 "sent": [
 {
@@ -6029,11 +6027,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 1,
+"summaries": 2,
 "triages": 1,
 "last_triage": 1797643436.0258534,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | שבת, ספורט2 ליגת העל זכרונות נעימים מבית\"ר: רוני ל",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל זיו אריה מתכנן שלושה שינויים בהרכב לקראת ",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | שבת, ספורט4 ליגת העל המהפכה הכפויה של ברדה: כך צפו",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגיונרים חיים רביבו בהצהרה מפוצצת לגבי אוריין גור",
@@ -6062,6 +6059,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | האנטישמיות ברשת והתקרית עם האירים: מנור סולומון מד",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלם ליברפול חשף: \"אשתי החביאה ממני את כדורי השינה\"",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | יחזור למכבי ת\"א? רוי נאווי סיכם על התרת חוזהו בקרי",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Mbappé se alía con la matemática",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | En busca del broche de oro"
 ]
 }
