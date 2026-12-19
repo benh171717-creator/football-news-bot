@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ffc75f361694e7f4": 1797060039.3107884,
 "9e6954d5f2b14e91": 1797060670.7645824,
 "65c83ac4a9def523": 1797060670.7645838,
 "47870f78dff5afd0": 1797060670.7645845,
@@ -5695,7 +5694,10 @@
 "d144a5d0bb2c706d": 1797664073.3616533,
 "8344a6727186cc91": 1797664682.4727323,
 "c678e783efee63ff": 1797664684.018613,
-"be88253f46949b3d": 1797664705.3391628
+"be88253f46949b3d": 1797664705.3391628,
+"ef6e7ea0cce15845": 1797665314.211238,
+"bb55168428483e0f": 1797665315.118836,
+"3e94548d7bff46e7": 1797665336.4706135
 },
 "sent": [
 {
@@ -6024,11 +6026,10 @@
 }
 ],
 "day": "2026-12-19",
-"summaries": 35,
-"triages": 11,
-"last_triage": 1797663990.3159862,
+"summaries": 36,
+"triages": 12,
+"last_triage": 1797665314.1702604,
 "debug": [
-"verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | Un '9' al 2026 del Barça de Flick",
 "verdict: relevant=True sport=football team=hapoel_petah_tikva tier=2 dup=None partial=False | \"הניצחון הכי חשוב העונה, עכשיו יש קצת שקט\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | El gol de Leo Messi con el escudo",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי פיצוי מיוחד למנצ'סטר יונייטד? הסכום ש",
@@ -6057,6 +6058,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ראשון, ספורט1 ליגה אנגלית עם שישה עמודים של מסמכים",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | קרב קצוות לוהט: ארסנל תעמיק את המשבר של מנצ'סטר יו",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ליגת העל גילי ורמוט ביקר דמות בכירה בכדורגל הישראל",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=1 dup=None partial=False | ליגת העל שחקנים בהפועל תל אביב אמרו ש\"הוא לא קשור "
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=1 dup=None partial=False | ליגת העל שחקנים בהפועל תל אביב אמרו ש\"הוא לא קשור ",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | בת זוגו של כוכב ליברפול הגישה תביעה: \"הגוף שלי הפך"
 ]
 }
