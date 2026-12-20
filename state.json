@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"60fe265d5c40e42f": 1797203277.1281,
-"149616b981e4b16f": 1797203277.1281035,
-"9f19dfa12fd2a99e": 1797203277.1281056,
 "bb516b913b74782e": 1797203885.2034543,
 "63fb15ad0e441d24": 1797203885.20355,
 "fed6a2e4710e2030": 1797203885.3618002,
@@ -5683,7 +5680,8 @@
 "b7d72712b463ae2a": 1797807867.8138003,
 "b5cbda7094e247ce": 1797807867.8138018,
 "4d291944b248da22": 1797807874.8840184,
-"93cc44c29fd7e123": 1797807896.3852158
+"93cc44c29fd7e123": 1797807896.3852158,
+"b219c99ec0c17b16": 1797808529.4959395
 },
 "sent": [
 {
@@ -6112,8 +6110,8 @@
 ],
 "day": "2026-12-20",
 "summaries": 85,
-"triages": 49,
-"last_triage": 1797807228.6221428,
+"triages": 50,
+"last_triage": 1797808529.225514,
 "debug": [
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | ליגה ספרדית מתנת חג המולד של האנזי פליק לשחקני ברצ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | שחקן מכבי פתח תקוה הציע נישואין לבת זוגו בחדר ההלב",
