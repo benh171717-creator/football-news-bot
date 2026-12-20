@@ -1,19 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"86ab65a3f4334ad0": 1797192285.5805802,
-"b4c14b62d83bc6bc": 1797192285.5805845,
-"117aa3fda17917af": 1797192285.5805857,
-"dc4e5e81e5010d3d": 1797192285.5805864,
-"4d5c532099d20f65": 1797192285.5805871,
-"5e5a6aef331e11bc": 1797192285.580588,
-"bced44d81603d92a": 1797192285.5805888,
-"b8b5decfc33a5119": 1797192285.5805902,
-"3e20bdee6cef47e0": 1797192285.5805914,
-"8d2bc51b2c84989f": 1797192285.5805938,
-"dc4e910e611ab6f1": 1797192287.5024166,
-"db3bb6dad05ad2fa": 1797192287.5024219,
-"a5f9c4bf82c597c2": 1797192287.5024223,
 "524827e059868fac": 1797192897.647466,
 "9b751d38add3005c": 1797192897.6475515,
 "4169430a55a263fb": 1797192897.7704992,
@@ -5659,7 +5646,14 @@
 "86241a31fcc599e3": 1797796961.312429,
 "480ad3cb022a77fe": 1797796961.3124332,
 "15ba070108b69edc": 1797796961.3124337,
-"414804852c4345f1": 1797796961.3124366
+"414804852c4345f1": 1797796961.3124366,
+"82857e585f5fff62": 1797797593.0799553,
+"3d00774372f78c14": 1797797593.0801122,
+"5dacacea5b2d7ef5": 1797797593.080223,
+"ab49c0b81166e552": 1797797593.3474658,
+"f4c1f05d11cc6770": 1797797593.3474672,
+"a721f55d044db461": 1797797595.3420546,
+"047e731cc85d138b": 1797797600.6784105
 },
 "sent": [
 {
@@ -6132,11 +6126,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 76,
+"summaries": 77,
 "triages": 41,
 "last_triage": 1797796954.3904653,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | פליק \"מאוהב\" ומסביר: זה מה שהופך את ברצלונה לקטלני",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | ליגת העל אבל כבד בהפועל באר שבע: מאיר ברד הלך לעול",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כבר סיכם במכבי חיפה, ואז נפצע. יעקב שחר: ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הרחקת שחקן ברצלונה הייתה רק ההתחלה: ה",
@@ -6165,6 +6158,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית סימני השאלה של ארסנל: \"אם א",
 "verdict: relevant=True sport=football team=brighton tier=2 dup=None partial=False | ברייטון עלתה למקום השלישי, גם נוטינגהאם ניצחה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית ברונו פרננדש: \"מנצ'סטר יוני",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב העבר של מנצ'סטר יונייטד עורר סער"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב העבר של מנצ'סטר יונייטד עורר סער",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ"
 ]
 }
