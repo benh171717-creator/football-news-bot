@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a55ec7e17f101fc3": 1797121469.7586362,
-"ce0690577bca7735": 1797121469.9587274,
-"8c61ee0d4828edfd": 1797121475.2418678,
-"5089c9ba8f49f823": 1797121475.241874,
-"f550445446addc6e": 1797121495.993174,
-"0988bcee67f7dbdc": 1797121516.9572835,
-"0f065a23add9ddef": 1797121537.9248343,
 "cab308a5fbeb678a": 1797122166.121699,
 "242473c08df7cb79": 1797122167.1418183,
 "0acf57157494bdfe": 1797122167.862263,
@@ -5735,7 +5728,12 @@
 "cd7c9dab5de43905": 1797725899.146038,
 "10a155f0ff4d4133": 1797725919.5978396,
 "57ba1ffe1a65e75d": 1797725939.685997,
-"6499c5fb9e1378b4": 1797725959.9595885
+"6499c5fb9e1378b4": 1797725959.9595885,
+"b3f9f957290e9963": 1797726611.6688807,
+"4a59b0b67181fd74": 1797726615.1310563,
+"86b0c507ee2a45ec": 1797726615.2518234,
+"5c8899df029bfc31": 1797726616.0937717,
+"c3278c75964c823f": 1797726636.4254205
 },
 "sent": [
 {
@@ -6109,11 +6107,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 2,
+"summaries": 3,
 "triages": 0,
 "last_triage": 1797724567.0932748,
 "debug": [
-"verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל מי תישאר במקום האחרון? ההרכבים של טבריה ו",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: אקס בית\"ר ירושלים נפצע וצפוי ל",
@@ -6142,6 +6139,7 @@
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\""
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?"
 ]
 }
