@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8fa682609b3926ed": 1797200228.39076,
 "26a5c887041161f2": 1797200838.566085,
 "bb0bccd4a176eaca": 1797200840.6368537,
 "70a0a961a7e747e3": 1797201450.8800697,
@@ -5660,7 +5659,13 @@
 "8109bfe13e0e0429": 1797804644.5445716,
 "82acf76ab5104446": 1797804644.544573,
 "657d887ebc23f755": 1797804644.544575,
-"aa51246f71017e56": 1797804671.681858
+"aa51246f71017e56": 1797804671.681858,
+"d87feee633f68f6f": 1797805303.8946815,
+"9a52382619452ffa": 1797805303.8946836,
+"422e0b1b15ac7e36": 1797805303.894684,
+"0aa52037bef09271": 1797805303.8946846,
+"56cc35a7e051ef20": 1797805303.8946884,
+"fd0d985fb8fc3b77": 1797805312.3602493
 },
 "sent": [
 {
@@ -6106,11 +6111,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 81,
+"summaries": 82,
 "triages": 47,
 "last_triage": 1797804644.260812,
 "debug": [
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | 03:04 צפו עכשיו ליגת העל מכבי תל אביב חוששת מדחיית",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | \"כשאוריין גורן ישחק בברצלונה הבוגרת, הוא יהיה אפיל",
 "verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | ליגה ספרדית ברצלונה מפזרת רמזים, אבל יש בעיה גדולה",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | 20:15, ספורט2 ליגת העל מכה להפועל רמת גן לפני באר ",
@@ -6139,6 +6143,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | כדורגל ישראלי אלמוג כהן על סף החלטה דרמטית בבית\"ר ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית אחרי ההפסד לארסנל: הבשורה ה",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל \"לא מדברים עליו, אבל הוא נמחק בבית\"ר ירוש",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל יניב קטן: \"לא מקצועי בעיניי. ליאור רפאלוב"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל יניב קטן: \"לא מקצועי בעיניי. ליאור רפאלוב",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי ישוב לישראל? אקס מכבי תל אביב שיתף: "
 ]
 }
