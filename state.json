@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"a951bf4294b0dcbe": 1797193508.7429264,
-"f8c7616423439d06": 1797193508.7431817,
-"b9b1aa6dd5eaaeff": 1797193508.743274,
-"1258a794846d6983": 1797193508.8611119,
-"5fbaf44c44c391fc": 1797193510.6302402,
 "984a5cc22da65910": 1797194121.2202725,
 "fb8c71b7ed0ef583": 1797194121.220277,
 "9824b9dcd8fe5a95": 1797194733.0164802,
@@ -5656,7 +5651,10 @@
 "b8af45b40ae29f45": 1797798235.6821194,
 "fedf9acf26b7ea22": 1797798235.682121,
 "d2a7d677a3ecbf15": 1797798235.6821215,
-"c2715b071160ba79": 1797798236.774768
+"c2715b071160ba79": 1797798236.774768,
+"6227c0e01fb34536": 1797798875.647435,
+"426af93e119eca3f": 1797798875.9217925,
+"6d2e850717a71718": 1797798884.1162755
 },
 "sent": [
 {
@@ -6120,11 +6118,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 77,
+"summaries": 78,
 "triages": 42,
 "last_triage": 1797798235.3998241,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | ליגת העל אבל כבד בהפועל באר שבע: מאיר ברד הלך לעול",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כבר סיכם במכבי חיפה, ואז נפצע. יעקב שחר: ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הרחקת שחקן ברצלונה הייתה רק ההתחלה: ה",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | אף אחד לא ציפה לזה: ההפתעה שהכין שחקן מכבי פתח תקו",
@@ -6153,6 +6150,7 @@
 "verdict: relevant=True sport=football team=brighton tier=2 dup=None partial=False | ברייטון עלתה למקום השלישי, גם נוטינגהאם ניצחה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית ברונו פרננדש: \"מנצ'סטר יוני",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב העבר של מנצ'סטר יונייטד עורר סער",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ",
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | כדורגל ישראלי אלמוג כהן על סף החלטה דרמטית בבית\"ר "
 ]
 }
