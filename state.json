@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"cab308a5fbeb678a": 1797122166.121699,
-"242473c08df7cb79": 1797122167.1418183,
-"0acf57157494bdfe": 1797122167.862263,
-"88ff677468f64704": 1797122168.2191663,
-"599565b14e478f24": 1797122170.6567216,
-"7ec1ee9d151a8060": 1797122191.8244789,
-"2b6ee70dbea4804e": 1797122211.9493024,
-"0acbbb77bee47be2": 1797122232.0791492,
 "13792e18653e2d36": 1797122863.6531596,
 "515e50511ef621d3": 1797122884.7636905,
 "7e8e30acab767208": 1797122905.516638,
@@ -5733,7 +5725,18 @@
 "4a59b0b67181fd74": 1797726615.1310563,
 "86b0c507ee2a45ec": 1797726615.2518234,
 "5c8899df029bfc31": 1797726616.0937717,
-"c3278c75964c823f": 1797726636.4254205
+"c3278c75964c823f": 1797726636.4254205,
+"4b2bc1791dd018ed": 1797727266.868584,
+"e84ce0e190c48588": 1797727266.8686466,
+"cb88e67e4d9d9048": 1797727266.8687408,
+"50cccc7a783b2c5a": 1797727270.155275,
+"fff5446208d8635d": 1797727270.9965076,
+"4a158e24604df3b7": 1797727271.064728,
+"620b9ed39f717370": 1797727271.3971474,
+"75976ba8eae5009f": 1797727272.3805025,
+"846f250a90dd880f": 1797727292.5754561,
+"a12c60a262cc2380": 1797727312.741399,
+"7a588bca690daa01": 1797727332.9301586
 },
 "sent": [
 {
@@ -6107,11 +6110,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 3,
+"summaries": 4,
 "triages": 0,
 "last_triage": 1797724567.0932748,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: אקס בית\"ר ירושלים נפצע וצפוי ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא מנצ'סטר סיטי: דיווח באנגליה - קבוצ",
@@ -6140,6 +6142,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Echange de maillots, hommage de Luis Enrique: malg"
 ]
 }
