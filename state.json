@@ -1,21 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"baba089025ab153b": 1797159258.8467195,
-"7a4894b8b8fbe529": 1797159258.9720752,
-"8b8a66d5a84b1c7b": 1797159266.095978,
-"b58563f271431efc": 1797159266.0959804,
-"a0fd998da5c0811f": 1797159266.0959852,
-"df40b2d0d924637e": 1797159266.0959857,
-"9a9aabfdbb0d7f4b": 1797159266.0959864,
-"e41080897cfcea82": 1797159266.095987,
-"71e10837328d1549": 1797159266.0959878,
-"24abf6f2373230c1": 1797159266.0959892,
-"e5b46e7b6876d833": 1797159266.0959897,
-"f6391ce86998d93c": 1797159266.0959902,
-"e343dcdd46e68fa8": 1797159266.0959928,
-"f8a87de8ac5f098c": 1797159266.0959933,
-"bc3f515b86829a31": 1797159266.0959945,
 "99e1727e13a1f797": 1797160503.375499,
 "e10f6f213487d80e": 1797160503.5014353,
 "e7a856e1e1324c98": 1797160503.501437,
@@ -5749,7 +5734,13 @@
 "8ed01b22fdb14dde": 1797763451.7309933,
 "d597d596e5db69a4": 1797763451.7309945,
 "6b7b7266e2bd7a3e": 1797763451.7309961,
-"52ab25a774679d8e": 1797763451.7309973
+"52ab25a774679d8e": 1797763451.7309973,
+"4e87b65cfc3f6687": 1797764082.735368,
+"bb50a5985ad84081": 1797764082.7353723,
+"43df35fdc8eb93f1": 1797764082.7353735,
+"ea3ffdb694488c51": 1797764082.7353754,
+"6c50bbd0ab95d8e0": 1797764086.4489546,
+"11fce136244436e8": 1797764108.3017564
 },
 "sent": [
 {
@@ -6150,12 +6141,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 45,
+"summaries": 47,
 "triages": 19,
 "last_triage": 1797763449.359464,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | הדרישה של אבי לוזון על חזן: 4 מיליון על 80%",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | גם הבכירים לא יהיו חסינים. מה שקורה במועדון בעקבות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Arsenal - Manchester United : à quelle heure et su",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה מתמוגגים: \"אנחנו בכושר הכי טוב בליגה\"",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 05:29 צפו עכשיו צפו בתקציר ליגת העל דרמה בבית\"ר יר",
@@ -6183,6 +6172,8 @@
 "verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | צפו בתקציר ליגת העל החיוך חזר לעירוני קרית שמונה, ",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | כדורגל עולמי ריאל מדריד הציבה אולטימטום לפיפ\"א: גמ",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | ליגת העל \"אדם שייצג את הפועל באר שבע בגאווה\": אלונ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי פעם זה היה משחק העונה: "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי פעם זה היה משחק העונה: ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הבינה המלאכותית קבעה: כך יסתיים המשחק",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | פליק \"מאוהב\" ומסביר: זה מה שהופך את ברצלונה לקטלני"
 ]
 }
