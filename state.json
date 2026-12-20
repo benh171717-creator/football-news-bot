@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b537ced2a80eea8d": 1797144944.8597488,
-"10cb293d967f2f25": 1797144944.9336145,
-"d918e451041c8177": 1797144944.9336154,
 "0927b319fc602a0e": 1797145554.2760465,
 "baef1aec6f09d1af": 1797145554.3531897,
 "3ec3a0cb6772ea71": 1797145554.3531911,
@@ -5722,7 +5719,9 @@
 "51028dd777ce6971": 1797749498.9697087,
 "d4c1875257cb86c9": 1797749498.9697115,
 "3337b78241d84a23": 1797749498.969713,
-"6ce4dbc45c40b4c4": 1797749498.9697137
+"6ce4dbc45c40b4c4": 1797749498.9697137,
+"f3f43fe4aef10d51": 1797750125.9812818,
+"3a601bddeeadae8a": 1797750127.9409184
 },
 "sent": [
 {
@@ -6123,11 +6122,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 31,
+"summaries": 32,
 "triages": 8,
 "last_triage": 1797749498.0647671,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Echange de maillots, hommage de Luis Enrique: malg",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | הפגישה בין השניים, ההפתעה מצד אצילי, המערך שלא צלח",
@@ -6156,6 +6154,7 @@
 "verdict: relevant=True sport=football team=ברצלונה tier=1 dup=None partial=False | כדורגל עולמי המאבק בספרד כבר הוכרע? \"ריאל מדריד לא",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רוחות הרפאים של 1973: מנצ'סטר יונייטד חוזרת לסיוט ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הוא לא רצה להגיע לשם\": קו",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=3 dup=None partial=False | קבוצה אחרת: המחסור באיכות ממשיך להשפיע על הפועל ת\""
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=3 dup=None partial=False | קבוצה אחרת: המחסור באיכות ממשיך להשפיע על הפועל ת\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 20:15, ספורט2 ליגת העל הפועל באר שבע רוצה להלחיץ א"
 ]
 }
