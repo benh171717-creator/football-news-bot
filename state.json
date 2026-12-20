@@ -5740,7 +5740,18 @@
 "43df35fdc8eb93f1": 1797764082.7353735,
 "ea3ffdb694488c51": 1797764082.7353754,
 "6c50bbd0ab95d8e0": 1797764086.4489546,
-"11fce136244436e8": 1797764108.3017564
+"11fce136244436e8": 1797764108.3017564,
+"0969ddf1b059b3eb": 1797764735.381912,
+"908072a04cdcf252": 1797764735.3820207,
+"74e827357e13184a": 1797764735.5285196,
+"590a66de16bcf351": 1797764735.5285244,
+"1cf02e8ff1ef9718": 1797764735.5285254,
+"0ec0cbf6ced78ffd": 1797764735.5285268,
+"8e2b69938e68314f": 1797764737.7159631,
+"064bbf743b6c58b2": 1797764737.7159657,
+"36141d4e5add2f42": 1797764737.7159665,
+"5ada18b959e72c16": 1797764737.7159674,
+"ef6134cf12fcf8d3": 1797764737.7159686
 },
 "sent": [
 {
@@ -6142,8 +6153,8 @@
 ],
 "day": "2026-12-20",
 "summaries": 47,
-"triages": 19,
-"last_triage": 1797763449.359464,
+"triages": 20,
+"last_triage": 1797764735.381587,
 "debug": [
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Arsenal - Manchester United : à quelle heure et su",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה מתמוגגים: \"אנחנו בכושר הכי טוב בליגה\"",
