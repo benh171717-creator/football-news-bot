@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c9928609321c885f": 1797141195.731226,
-"dd8af1707356e14b": 1797141195.7312934,
 "060cc326a43fe7ae": 1797141824.7021544,
 "5db3c96fa63bd927": 1797141824.7022152,
 "766116a845e05e9f": 1797141824.7022257,
@@ -5717,7 +5715,10 @@
 "abed6017158ab5e9": 1797745652.75408,
 "fb93b7038c497c9f": 1797745652.7540808,
 "20564859bd54c107": 1797745652.7540815,
-"a239083a3d8d4d4b": 1797745652.754082
+"a239083a3d8d4d4b": 1797745652.754082,
+"395f29aec645f0cb": 1797746281.4695234,
+"2b6df92b5c65b869": 1797746281.4695258,
+"af3de2f1fbfd6104": 1797746282.579805
 },
 "sent": [
 {
@@ -6118,11 +6119,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 26,
+"summaries": 27,
 "triages": 5,
 "last_triage": 1797745652.000585,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | היהלום של מכבי נתניה כבש בפעם השנייה העונה. זהו מת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית ",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק",
@@ -6151,6 +6151,7 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ביקורת חריפה בהפועל ת\"א על ברדה: \"מה הפלא שעוד אין",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El Barça, a sumar para ser segundo clasificado",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | תסכול בבית\"ר: המצב לא טוב, צריך למצוא פתרונות",
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל התיקו נגד הפועל חיפה ישפיע על "
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל התיקו נגד הפועל חיפה ישפיע על ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגת העל עירוני טבריה שקועה במקום האחרו"
 ]
 }
