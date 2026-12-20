@@ -1,17 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"447d70e287d149b6": 1797120060.8869822,
-"d354f104cd347715": 1797120061.0992224,
-"ad883c189227fa17": 1797120068.6972048,
-"c1e4034670da7391": 1797120088.8416512,
-"55a12556cd75b853": 1797120109.893838,
-"6f8c46e03f346e71": 1797120130.726922,
-"5c10f5fa3e8cd3f9": 1797120151.7283142,
-"57f4399042b91c86": 1797120171.8684394,
-"8c9b65eaf6c53088": 1797120191.917284,
-"418def2590031409": 1797120212.1341498,
-"8fad1ea05d09c986": 1797120232.5098379,
 "cb678451a52ab2b0": 1797120861.5724897,
 "15e8f29c98a6e513": 1797120862.8523421,
 "369ccb9b53930c5e": 1797120863.472634,
@@ -5738,7 +5727,15 @@
 "afc25ca3370d62c6": 1797724569.9496193,
 "4138ca62d37315a8": 1797724569.949622,
 "94117faabf27d7f0": 1797724569.949623,
-"3bac955ba4ed45b4": 1797724569.9496243
+"3bac955ba4ed45b4": 1797724569.9496243,
+"3ee663203a02803e": 1797725201.3451474,
+"ca2e43523083db81": 1797725205.0001671,
+"670610ac32e3cbb7": 1797725206.0277867,
+"223ae2c83effe06c": 1797725207.2679777,
+"d0122aad8ba37a94": 1797725207.92615,
+"71fa48b7c28455a4": 1797725228.2809703,
+"859d73f69807bcd3": 1797725248.4706585,
+"39f5864339e7e04a": 1797725268.5509465
 },
 "sent": [
 {
@@ -6111,12 +6108,11 @@
 "message": "⚪ שולי · 💬 ציטוט · עירוני טבריה · 🗞 דיווח\n\n<b>שי ברדה: &quot;היום זה סוף סוף נכנס&quot;</b>\n\nשי ברדה, שחקן מ&quot;טבריה&quot;, אמר כי הקבוצה הצליחה להכניס את המהלך האחרון שהציפיה כללה. הוא ציין כי לאחר ארבעה משחקים האחרונים, המצב השתפר והצוות הצליח להפיק מצבים טובים. ברדה הדגיש את חשיבות השיחות המנטליות וההסתמכות על XG גבוה בליגה. הוא גם הזכיר פגישה עם בעל הבית והצורך בחיזוק בינואר כדי להבטיח ימים יפים לק&quot;ש. בנוסף, הוא הביע תקווה שהחזרה המתקרבת לק&quot;ש תביא להתרגשות והזדמנויות חדשות. ברדה סיכם כי הקבוצה שיחקה כדורגל טוב בכל הסיבוב והצוות מוכן להמשיך להתקיים בצורה ראויה. הוא גם ציין את הרצון להמשיך להאמין ולשמור על משחק ביתי.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=11840&amp;docID=573957\">לכתבה המלאה</a>"
 }
 ],
-"day": "2026-12-19",
-"summaries": 86,
-"triages": 57,
+"day": "2026-12-20",
+"summaries": 1,
+"triages": 0,
 "last_triage": 1797724567.0932748,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי בעיטות, נשיכות ונגיחות: האישומים החדש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי מנצ'סטר יונייטד רוצה את כוכב הסרייה A",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל מי תישאר במקום האחרון? ההרכבים של טבריה ו",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני ",
@@ -6145,6 +6141,7 @@
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | היהלום של מכבי נתניה כבש בפעם השנייה העונה. זהו מת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית ",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm"
 ]
 }
