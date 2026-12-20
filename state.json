@@ -1,21 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e407632a0059892a": 1797173391.222914,
-"2b3dfdb1998cc089": 1797173391.2229187,
-"df500954a429334e": 1797173391.22292,
-"231a13ba5c24c12b": 1797173391.222921,
-"6c4e458b9cb91643": 1797173391.222923,
-"402b1e5731d3e456": 1797173391.2229233,
-"aa9c8d68a4415cb4": 1797173391.2229238,
-"2c4e2ba25d39ee4a": 1797173394.378219,
-"087c8df8cf74e11f": 1797173394.3782222,
-"74db98c73062034e": 1797173394.3782232,
-"2ac949a6227d4dc7": 1797173394.3782265,
-"c9ee7c8307c9aa25": 1797173394.3782272,
-"a69763177d0692d3": 1797173394.3782287,
-"632ea30e0e5ae2d9": 1797173416.2664764,
-"1a392ad4d16eea06": 1797173439.0136542,
 "38a77b4bb958e54a": 1797173461.5175776,
 "79ce00f3bb5324c7": 1797174073.2907474,
 "24f9758e47fb0c80": 1797174073.2907536,
@@ -5731,7 +5716,13 @@
 "4cb849a280f32e7d": 1797777595.304824,
 "4b35f8afdae8b088": 1797777595.304825,
 "371d49601cb7b06a": 1797777595.3048258,
-"dc79c251acfc3421": 1797777595.3048263
+"dc79c251acfc3421": 1797777595.3048263,
+"9c11ddc39aad0f0f": 1797778229.3359926,
+"bea09fa9fb0f53f6": 1797778229.3359973,
+"079f1c72c20b1b81": 1797778229.3359995,
+"b6b3892497f520d3": 1797778229.3359997,
+"1b511b9ad6713f48": 1797778229.3360004,
+"6ca103058b77d8d9": 1797778234.472285
 },
 "sent": [
 {
@@ -6159,11 +6150,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 58,
+"summaries": 59,
 "triages": 28,
 "last_triage": 1797777590.3351917,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רוחות הרפאים של 1973: מנצ'סטר יונייטד חוזרת לסיוט ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הוא לא רצה להגיע לשם\": קו",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=3 dup=None partial=False | קבוצה אחרת: המחסור באיכות ממשיך להשפיע על הפועל ת\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 20:15, ספורט2 ליגת העל הפועל באר שבע רוצה להלחיץ א",
@@ -6192,6 +6182,7 @@
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | 20:15, ספורט2 ליגת העל מכה להפועל רמת גן לפני באר ",
 "verdict: relevant=True sport=football team=ברצלונה tier=3 dup=None partial=False | ליגה ספרדית מתנת חג המולד של האנזי פליק לשחקני ברצ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | שחקן מכבי פתח תקוה הציע נישואין לבת זוגו בחדר ההלב",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל חבר כנסת מהרשימה המשותפת פנה להתאחדות בנו"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל חבר כנסת מהרשימה המשותפת פנה להתאחדות בנו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 17:45, ספורט2 ליגיונרים 17:45, חי בספורט2: אוסקר ג"
 ]
 }
