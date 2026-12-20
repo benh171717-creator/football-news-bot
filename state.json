@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"c68a61f0cd711306": 1797142456.8092217,
-"94423054bb48d593": 1797142456.8092992,
-"9f461c5a54357d5a": 1797142456.809313,
-"65b2d4ed91239ab5": 1797142456.8093352,
-"6be07bf273dae55e": 1797142456.809336,
-"3280fcab8b4bac7b": 1797142456.8094015,
-"e2e8f52724fe5be0": 1797142456.8855217,
 "fce61c148e6417a4": 1797143067.4617062,
 "8e3e15d17a0e10fe": 1797143067.4617078,
 "5673ece05ea6c087": 1797143067.4617558,
@@ -5715,7 +5708,22 @@
 "bfbbaf141d94b6e7": 1797746913.9844344,
 "87d2d8c1bb4c3ce5": 1797746913.984436,
 "420e8167f9d27cf6": 1797746913.9844365,
-"d8d78a784caf562a": 1797746913.9844372
+"d8d78a784caf562a": 1797746913.9844372,
+"5f0e3aa424e398eb": 1797747565.2078028,
+"4122c64c0e0143d3": 1797747565.2078068,
+"1bf6cd5196fb16ab": 1797747565.2078075,
+"24a50e85df40d371": 1797747565.2078083,
+"1c83dbf8af2f88a3": 1797747565.2078092,
+"1ab9e63351a63d04": 1797747565.2078106,
+"1c1b51119c02abeb": 1797747565.2078123,
+"c5d13af3fa6efdda": 1797747565.207813,
+"dc785e581d6558f5": 1797747565.2078137,
+"cd25bd8ad1135b86": 1797747565.2078142,
+"5319182edeeaeb7b": 1797747565.2078147,
+"cdfb1b65c5181266": 1797747565.2078164,
+"e760fa71c8e46c04": 1797747565.207817,
+"2a104b2a24eb58b2": 1797747566.9196482,
+"17e07bf4fac81ee0": 1797747588.9058328
 },
 "sent": [
 {
@@ -6116,12 +6124,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 27,
+"summaries": 29,
 "triages": 6,
 "last_triage": 1797746913.938573,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית ",
-"verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\"",
@@ -6149,6 +6155,8 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El Barça, a sumar para ser segundo clasificado",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | תסכול בבית\"ר: המצב לא טוב, צריך למצוא פתרונות",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל התיקו נגד הפועל חיפה ישפיע על ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגת העל עירוני טבריה שקועה במקום האחרו"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגת העל עירוני טבריה שקועה במקום האחרו",
+"verdict: relevant=True sport=football team=ברצלונה tier=1 dup=None partial=False | כדורגל עולמי המאבק בספרד כבר הוכרע? \"ריאל מדריד לא",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רוחות הרפאים של 1973: מנצ'סטר יונייטד חוזרת לסיוט "
 ]
 }
