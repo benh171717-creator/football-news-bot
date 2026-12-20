@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"75d02c43f1842dbe": 1797181937.785124,
-"07971fa318399287": 1797181941.4752536,
 "e9ee19adbde75074": 1797182553.6529086,
 "02f30cce729335f7": 1797182553.6529133,
 "261a0dc0be187b89": 1797182553.6529155,
@@ -5717,7 +5715,14 @@
 "e175a669b2f9af0e": 1797786568.7866817,
 "1808c725a92828a2": 1797786568.7866828,
 "07a2464e2cd841c3": 1797786568.7866843,
-"28cf94edf8bd9482": 1797786568.7866848
+"28cf94edf8bd9482": 1797786568.7866848,
+"dd67f2b6b9915d23": 1797787206.8940122,
+"4f9ea2d9826896ac": 1797787207.1218338,
+"7ea5704687e5f968": 1797787207.1218383,
+"7e5f8a8cca9433d3": 1797787207.1218402,
+"a5d2d3f1939604dd": 1797787207.1218417,
+"67b9bb8fc3e03393": 1797787207.1218424,
+"8e71e24f073040cc": 1797787213.4792829
 },
 "sent": [
 {
@@ -6172,11 +6177,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 65,
+"summaries": 66,
 "triages": 34,
 "last_triage": 1797786562.5172162,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_haifa tier=3 dup=None partial=False | צפו בתקציר ליגת העל \"חייבים לשחק הרבה יותר טוב\": ת",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל מכה קשה למכבי תל אביב לפני המשחק מול מכבי",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל רגע לפני המשחק הגדול מול מכבי תל אביב: בש",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | המטרה שהפועל באר שבע סימנה לעצמה: \"לא נתנו לליגה ל",
@@ -6205,6 +6209,7 @@
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי ברצלונה בדרך לרכש נוצץ? בלם הפרמיירלי",
 "verdict: relevant=True sport=football team=psg tier=2 dup=None partial=False | כדורגל עולמי פריז סן ז'רמן תשבור את השוק? הכוכב שע",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ליגה ספרדית דיווח: ריאל מדריד מתכננת למכור את אחד ",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל לפני מכבי תל אביב: בשורה דרמטית למכבי חיפ"
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל לפני מכבי תל אביב: בשורה דרמטית למכבי חיפ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ההזדמנות שנפתחה לברצלונה: פ.ס.ז' יצאה"
 ]
 }
