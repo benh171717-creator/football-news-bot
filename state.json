@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"737d156d5ac0177c": 1797168057.5744884,
-"9196f3e16464da36": 1797168057.574493,
-"7705350a4b2edecd": 1797168057.5744944,
-"1574e0e22e0c7a25": 1797168057.574495,
-"8f9a5ec198ec1818": 1797168063.3232632,
 "26982ebe2e1a0f0e": 1797168697.468513,
 "9454f53fc753b746": 1797168697.6723835,
 "9d9d0acdb4b4c4fb": 1797168697.6723871,
@@ -5757,7 +5752,15 @@
 "8b35fc3303fdfe14": 1797772413.5060525,
 "cea9faae2b2d024a": 1797772413.506054,
 "af1da75e6329716b": 1797772413.5060556,
-"694cad9476438a72": 1797772413.5060565
+"694cad9476438a72": 1797772413.5060565,
+"8788749aef3ba4f2": 1797773046.9359486,
+"91604fc08fdce77f": 1797773046.935957,
+"5315f08b95e698b0": 1797773047.095844,
+"d747c599e33ee67a": 1797773047.0958476,
+"d9639f2546df06de": 1797773047.095849,
+"e5f61bc551d06d22": 1797773051.3026814,
+"65c2592ca7b0dd39": 1797773072.8620107,
+"bed07a025db62acf": 1797773094.0222201
 },
 "sent": [
 {
@@ -6185,11 +6188,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 53,
+"summaries": 54,
 "triages": 25,
 "last_triage": 1797772410.2472372,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El Barça, a sumar para ser segundo clasificado",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | תסכול בבית\"ר: המצב לא טוב, צריך למצוא פתרונות",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | צפו בתקציר ליגת העל התיקו נגד הפועל חיפה ישפיע על ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגת העל עירוני טבריה שקועה במקום האחרו",
@@ -6218,6 +6220,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הרחקת שחקן ברצלונה הייתה רק ההתחלה: ה",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | אף אחד לא ציפה לזה: ההפתעה שהכין שחקן מכבי פתח תקו",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | 03:04 צפו עכשיו ליגת העל מכבי תל אביב חוששת מדחיית",
-"verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | \"כשאוריין גורן ישחק בברצלונה הבוגרת, הוא יהיה אפיל"
+"verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | \"כשאוריין גורן ישחק בברצלונה הבוגרת, הוא יהיה אפיל",
+"verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | ליגה ספרדית ברצלונה מפזרת רמזים, אבל יש בעיה גדולה"
 ]
 }
