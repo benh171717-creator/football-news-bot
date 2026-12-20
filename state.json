@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"6b3f44a2d1a0c094": 1797152386.103349,
 "90ef855d861d1132": 1797152998.2047372,
 "196f435719e3fd93": 1797152998.30718,
 "fcbd875020696538": 1797152998.3071816,
@@ -5722,7 +5721,10 @@
 "4145ba9d5aa2e7d0": 1797757111.2552407,
 "6dfb2c1f20c99510": 1797757111.2552426,
 "be9d4377c2c788ff": 1797757113.60849,
-"c4899ea3cb26c1d5": 1797757113.6084924
+"c4899ea3cb26c1d5": 1797757113.6084924,
+"009c1b1e9f006502": 1797757740.2939696,
+"d1a647e73b01c932": 1797757740.2939749,
+"2cc4732bd55c3ce3": 1797757743.4366019
 },
 "sent": [
 {
@@ -6123,11 +6125,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 39,
+"summaries": 40,
 "triages": 14,
 "last_triage": 1797757111.1266558,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | תחושות קשות בטבריה אחרי ה-2:0 לק\"ש. \"סכסוך העבודה?",
 "verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | פרסקיב שוב איכזב. במועדון העבירו הנחיה מיוחדת לאוה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית בספק לדרבי מול אספניול: כוכב ברצלונה פ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בק\"ש מרוצים: \"לא עניין אותנו לקבל מחמאות\"",
@@ -6156,6 +6157,7 @@
 "verdict: relevant=True sport=football team=hapoel_haifa tier=3 dup=None partial=False | צפו בתקציר ליגת העל \"חייבים לשחק הרבה יותר טוב\": ת",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל מכה קשה למכבי תל אביב לפני המשחק מול מכבי",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל רגע לפני המשחק הגדול מול מכבי תל אביב: בש",
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | המטרה שהפועל באר שבע סימנה לעצמה: \"לא נתנו לליגה ל"
+"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | המטרה שהפועל באר שבע סימנה לעצמה: \"לא נתנו לליגה ל",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"הופעה שהכריעה את המשחק\": ה"
 ]
 }
