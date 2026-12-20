@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"cb678451a52ab2b0": 1797120861.5724897,
-"15e8f29c98a6e513": 1797120862.8523421,
-"369ccb9b53930c5e": 1797120863.472634,
-"36b99fb33dde0dce": 1797120863.891733,
 "a55ec7e17f101fc3": 1797121469.7586362,
 "ce0690577bca7735": 1797121469.9587274,
 "8c61ee0d4828edfd": 1797121475.2418678,
@@ -5735,7 +5731,11 @@
 "d0122aad8ba37a94": 1797725207.92615,
 "71fa48b7c28455a4": 1797725228.2809703,
 "859d73f69807bcd3": 1797725248.4706585,
-"39f5864339e7e04a": 1797725268.5509465
+"39f5864339e7e04a": 1797725268.5509465,
+"cd7c9dab5de43905": 1797725899.146038,
+"10a155f0ff4d4133": 1797725919.5978396,
+"57ba1ffe1a65e75d": 1797725939.685997,
+"6499c5fb9e1378b4": 1797725959.9595885
 },
 "sent": [
 {
@@ -6109,11 +6109,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 1,
+"summaries": 2,
 "triages": 0,
 "last_triage": 1797724567.0932748,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי מנצ'סטר יונייטד רוצה את כוכב הסרייה A",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | ליגת העל מי תישאר במקום האחרון? ההרכבים של טבריה ו",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | ליגת העל 18:00: שלושה שינויים בהרכב מכבי פ\"ת, בני ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי",
@@ -6142,6 +6141,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית ",
 "verdict: relevant=True sport=football team=ironi_tiberias tier=3 dup=None partial=False | שחקן טבריה על המתרחש במועדון. שי ברדה: \"היום זה סו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגביע הצרפתי הק",
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm"
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\""
 ]
 }
