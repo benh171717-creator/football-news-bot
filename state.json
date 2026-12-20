@@ -1,18 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"aeb681fd254b40d2": 1797190158.120398,
-"50c25fd2d66de8d7": 1797190158.243031,
-"b85016717425f1e3": 1797190158.243034,
-"5d1616ec512389b4": 1797190158.2430353,
-"dc96931f72a42055": 1797190158.243037,
-"a6d3d7eba22e6aea": 1797190158.243038,
-"e3347c36a477b8b5": 1797190158.2430387,
-"933cb300a6e2c451": 1797190160.2885487,
-"68921370e67fd4d4": 1797190182.3093872,
-"e6a206f32845850b": 1797190203.428155,
-"61542f496fd4ad39": 1797190224.795639,
-"0aefb3f2f7bcb74e": 1797190246.795353,
 "8b6c2a5f680561d6": 1797190267.8242154,
 "6bbdbc1b7072547c": 1797190288.0745075,
 "5df4971edeb43ee6": 1797190309.458613,
@@ -5657,7 +5645,11 @@
 "3626126d8c5fa5ba": 1797794394.7557204,
 "d06812e3354c97a9": 1797794394.7557213,
 "bcf92a9680c3b546": 1797794394.755722,
-"2d48001d2633022f": 1797794400.6800766
+"2d48001d2633022f": 1797794400.6800766,
+"4e14fe78661ec5e1": 1797795033.948647,
+"68a1deba86b27202": 1797795034.2033722,
+"a0fb8c08ad41cc4e": 1797795034.2033746,
+"85b51c8fb2614575": 1797795041.0345616
 },
 "sent": [
 {
@@ -6139,11 +6131,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 74,
+"summaries": 75,
 "triages": 39,
 "last_triage": 1797794394.491857,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי פעם זה היה משחק העונה: ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הבינה המלאכותית קבעה: כך יסתיים המשחק",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | פליק \"מאוהב\" ומסביר: זה מה שהופך את ברצלונה לקטלני",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | ליגת העל אבל כבד בהפועל באר שבע: מאיר ברד הלך לעול",
@@ -6172,6 +6163,7 @@
 "verdict: relevant=True sport=football team=maccabi_haf tier=2 dup=None partial=False | המשטרה חזרה בה: אוהדי מכבי חיפה יורשו להכניס ציוד ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי \"אל תתנו להם להטעות אתכם\":",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית סימני השאלה של ארסנל: \"אם א",
-"verdict: relevant=True sport=football team=brighton tier=2 dup=None partial=False | ברייטון עלתה למקום השלישי, גם נוטינגהאם ניצחה"
+"verdict: relevant=True sport=football team=brighton tier=2 dup=None partial=False | ברייטון עלתה למקום השלישי, גם נוטינגהאם ניצחה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית ברונו פרננדש: \"מנצ'סטר יוני"
 ]
 }
