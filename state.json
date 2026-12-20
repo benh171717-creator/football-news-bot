@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b498ba56d23bf6ed": 1797138723.5507472,
-"f5022f9dc10a079c": 1797138723.5508869,
-"e886688db6f9ef5d": 1797138723.5508976,
-"f62f8672bd792e02": 1797138726.8532717,
 "ab0e531a1d2e94f4": 1797139331.2934873,
 "0d5c3602ee782d6c": 1797139331.293539,
 "315765a02f405030": 1797139331.2935624,
@@ -5720,7 +5716,15 @@
 "650a817d3e3b8f94": 1797742945.2776241,
 "9360c60a30baf52b": 1797742967.1767173,
 "a85d6eee9cd4f519": 1797742988.757812,
-"3aba5850c4968482": 1797743010.5451431
+"3aba5850c4968482": 1797743010.5451431,
+"473a2f406d79bbcc": 1797743622.8228352,
+"1f950494f0327b2f": 1797743622.8228378,
+"c3af64e0a2a235be": 1797743624.5575438,
+"fe9c28cbff52b86c": 1797743645.4184947,
+"d573192a42aaad27": 1797743667.948255,
+"bf0ffe6993566171": 1797743689.1061,
+"b257bfe44a5e5b42": 1797743710.704115,
+"600ca0f18dee3880": 1797743732.5891836
 },
 "sent": [
 {
@@ -6109,19 +6113,22 @@
 "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573998",
 "summary": "מכבי חיפה ממשיכה בהכנות למשחק בשני נגד מכבי ת\"א, כאשר בעקבות איבוד הנקודות של הפועל ת\"א ובית\"ר ירושלים, ניצחון מחר יקרב את הירוקים לשלישיית הצמרת. פרשת אלי דסה הושעה אתמול עד לאחר המשחק נגד הצהובים, בעקבות אירועים באימון בשישי שהובילו לסיומו מוקדם. רן בן שמעון יפרט את האירועים במסיבת עיתונאים. דסה יגרע מהסגל ויילה בטאיי יפתח במקומו, ואיד חלאיילי צפוי לפתוח על חשבונו של סילבה קאני. שון גולדברג ושזז נכללים בסגל למשחק.",
 "message": "🟡 בינוני · ⚽ חדשות · מכבי חיפה · 🗞 דיווח\n\n<b>מכבי חיפה מתמודדת עם פרשת אלי דסה</b>\n\nמכבי חיפה ממשיכה בהכנות למשחק בשני נגד מכבי ת&quot;א, כאשר בעקבות איבוד הנקודות של הפועל ת&quot;א ובית&quot;ר ירושלים, ניצחון מחר יקרב את הירוקים לשלישיית הצמרת. פרשת אלי דסה הושעה אתמול עד לאחר המשחק נגד הצהובים, בעקבות אירועים באימון בשישי שהובילו לסיומו מוקדם. רן בן שמעון יפרט את האירועים במסיבת עיתונאים. דסה יגרע מהסגל ויילה בטאיי יפתח במקומו, ואיד חלאיילי צפוי לפתוח על חשבונו של סילבה קאני. שון גולדברג ושזז נכללים בסגל למשחק.\n\n📰 לפי ערוץ הספורט · <a href=\"https://www.sport5.co.il/articles.aspx?FolderID=64&amp;docID=573998\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797743646.3835833,
+"title": "בית\"ר ירושלים מתמודדת עם ביקורת, פציעות ופרשת העברות",
+"orig": "ביקורת בבית\"ר על אלמוג כהן והשחקנים: \"חצי שעה מבישה\" אחרי ההפסד למכבי נתניה, בקבוצה חזרו לאווירת הנכאים המאפיינת את העונה הזאת. גדראני ייבדק, במועדון מקווים כי מדובר בחבלה עודכן: 06:59 20/12/2026 אופיר סער",
+"team": "beitar_jerusalem",
+"url": "https://sports.walla.co.il/item/3880041",
+"summary": "בית\"ר ירושלים חזרה לאווירה שלילית לאחר הפסד למכבי נתניה, כאשר המאמן אלמוג כהן והבעלים ברק אברמוב נאלצו להתמודד עם ביקורת קהל. אברמוב הביע אכזבה מהשחקנים ומדגיש את הצורך בשיפור מיידי. בנוסף, לוקה גדראני מצטרף לרשימת הפצועים, בעוד ירדן כהן יחזור למשחק הגביע. במקביל, המועדון מחפש חלוץ זר ומחפש פתרון למעמד המגן השמאלי בעקבות פציעת ירדן כהן. במהלך השבועיים הקרובים צפויה התבהרות לגבי המהלך.",
+"message": "🟡 בינוני · ⚽ חדשות · בית&quot;ר ירושלים · 🗞 דיווח\n\n<b>בית&quot;ר ירושלים מתמודדת עם ביקורת, פציעות ופרשת העברות</b>\n\nבית&quot;ר ירושלים חזרה לאווירה שלילית לאחר הפסד למכבי נתניה, כאשר המאמן אלמוג כהן והבעלים ברק אברמוב נאלצו להתמודד עם ביקורת קהל. אברמוב הביע אכזבה מהשחקנים ומדגיש את הצורך בשיפור מיידי. בנוסף, לוקה גדראני מצטרף לרשימת הפצועים, בעוד ירדן כהן יחזור למשחק הגביע. במקביל, המועדון מחפש חלוץ זר ומחפש פתרון למעמד המגן השמאלי בעקבות פציעת ירדן כהן. במהלך השבועיים הקרובים צפויה התבהרות לגבי המהלך.\n\n📰 לפי וואלה ספורט · <a href=\"https://sports.walla.co.il/item/3880041\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-20",
-"summaries": 19,
+"summaries": 25,
 "triages": 3,
 "last_triage": 1797742838.2121325,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים \"יהודי בן *ונה\": הסערה סביב אוריין גורן ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | התשובה שנותנת אופטימיות בנוגע לפציעה של מנור סולומ",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה צרפתית בלי להתאמץ: פריז סן ז'רמן עלתה שלב בגב",
-"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | מלכת התיקו לא שעממה הפעם: 2:2 לסכנין מול מכבי פתח ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שישייה קלילה: פ.ס.ז' בשלב הבא בגביע הצרפתי",
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"זה הזמן למקסימום נקודות\": סימני השאלה בהפועל באר ",
 "verdict: relevant=True sport=football team=מכבי נתניה tier=1 dup=None partial=False | אלמוג כהן: \"עזו היחיד שמביא אקסטרה. אצילי פחות התא",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | היהלום של מכבי נתניה כבש בפעם השנייה העונה. זהו מת",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית ",
@@ -6145,6 +6152,12 @@
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | הדרישה של אבי לוזון על חזן: 4 מיליון על 80%",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | גם הבכירים לא יהיו חסינים. מה שקורה במועדון בעקבות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Arsenal - Manchester United : à quelle heure et su",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה מתמוגגים: \"אנחנו בכושר הכי טוב בליגה\""
+"verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | בנתניה מתמוגגים: \"אנחנו בכושר הכי טוב בליגה\"",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 05:29 צפו עכשיו צפו בתקציר ליגת העל דרמה בבית\"ר יר",
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ביקורת בבית\"ר על אלמוג כהן והשחקנים: \"חצי שעה מביש",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | נתנו בראש: גם ב-10 שחקנים בארסה גדולה על הליגה",
+"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ביקורת חריפה בהפועל ת\"א על ברדה: \"מה הפלא שעוד אין",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El Barça, a sumar para ser segundo clasificado",
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | תסכול בבית\"ר: המצב לא טוב, צריך למצוא פתרונות"
 ]
 }
