@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"2dcf9734996fae12": 1797148668.5421474,
-"0aa6f7ecf653a392": 1797148668.542149,
-"8890032a97b19d76": 1797148671.9990082,
 "b7838c27750e7bf5": 1797149279.592121,
 "ba94bb49f0e0338b": 1797149279.5921223,
 "f4fea9836d0e0556": 1797149279.5921235,
@@ -5721,7 +5718,15 @@
 "4db1932997bd3632": 1797753298.5726614,
 "7a79fea7ea94e6a8": 1797753298.5726635,
 "b8cf3607a5739b85": 1797753298.5726643,
-"d198b7dadfc3b2f2": 1797753298.5726676
+"d198b7dadfc3b2f2": 1797753298.5726676,
+"810ec2217cf7b200": 1797753925.460292,
+"91f973df9b151a1e": 1797753925.4602957,
+"f18cf04a2a22bdcd": 1797753925.4602969,
+"66080922714f93a3": 1797753925.460298,
+"367ebf02baf8c9af": 1797753925.4602985,
+"5ebd94b39ce3e3b5": 1797753925.4602995,
+"27634aa9f094797e": 1797753925.4603007,
+"2214e7a8cc4298d3": 1797753927.9899938
 },
 "sent": [
 {
@@ -6113,11 +6118,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 35,
+"summaries": 36,
 "triages": 11,
 "last_triage": 1797753297.139629,
 "debug": [
-"verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | כדורגל עולמי לילה היסטורי לראפיניה: שלושת השיאים ש",
 "verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | בק\"ש מרוצים מהניצחון. אלו שני שחקני טבריה שסומנו ע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל חיפה סיכמה 1:1 מול הפועל ת\"א: \"אנחנו קבוצה ה",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | החלוץ, שכבש צמד מול בית\"ר: \"רוצה לזכות באליפות. המ",
@@ -6146,6 +6150,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 20:15, ספורט2 ליגת העל הפועל באר שבע רוצה להלחיץ א",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל חריג: לראשונה מאז שהוא במכבי חיפה, יעקב ש",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | מכבי נתניה בטירוף: \"רוצים אירופה, דאבו החלוץ הכי ט",
-"verdict: relevant=True sport=football team=maccabi_netanya tier=1 dup=2 partial=False | צפו בתקציר ליגת העל המטרות השתנו? במכבי נתניה יצאו"
+"verdict: relevant=True sport=football team=maccabi_netanya tier=1 dup=2 partial=False | צפו בתקציר ליגת העל המטרות השתנו? במכבי נתניה יצאו",
+"verdict: relevant=True sport=football team=hapoel_haifa tier=3 dup=None partial=False | צפו בתקציר ליגת העל \"חייבים לשחק הרבה יותר טוב\": ת"
 ]
 }
