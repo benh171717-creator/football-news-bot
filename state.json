@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7f00375ac983a972": 1797144312.2185183,
-"6457da06f86419ce": 1797144312.2185564,
-"47538b0afbb844eb": 1797144312.2185736,
-"1fc11602e9fcb6f6": 1797144314.652281,
-"d37bad1bfc6329f8": 1797144314.6522827,
 "b537ced2a80eea8d": 1797144944.8597488,
 "10cb293d967f2f25": 1797144944.9336145,
 "d918e451041c8177": 1797144944.9336154,
@@ -5723,7 +5718,11 @@
 "fceb048ac21fee7f": 1797748844.811526,
 "86f806d04561203c": 1797748844.8115265,
 "2bf7162bceb06684": 1797748846.501261,
-"bbda5769982624a7": 1797748867.950875
+"bbda5769982624a7": 1797748867.950875,
+"51028dd777ce6971": 1797749498.9697087,
+"d4c1875257cb86c9": 1797749498.9697115,
+"3337b78241d84a23": 1797749498.969713,
+"6ce4dbc45c40b4c4": 1797749498.9697137
 },
 "sent": [
 {
@@ -6125,8 +6124,8 @@
 ],
 "day": "2026-12-20",
 "summaries": 31,
-"triages": 7,
-"last_triage": 1797748215.692779,
+"triages": 8,
+"last_triage": 1797749498.0647671,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?",
