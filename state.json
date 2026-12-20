@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0927b319fc602a0e": 1797145554.2760465,
-"baef1aec6f09d1af": 1797145554.3531897,
-"3ec3a0cb6772ea71": 1797145554.3531911,
 "50368bfb7a1b0f90": 1797146187.621905,
 "825ef76933e05abc": 1797146187.6989639,
 "84063e1ce7eda857": 1797146187.6989653,
@@ -5721,7 +5718,14 @@
 "3337b78241d84a23": 1797749498.969713,
 "6ce4dbc45c40b4c4": 1797749498.9697137,
 "f3f43fe4aef10d51": 1797750125.9812818,
-"3a601bddeeadae8a": 1797750127.9409184
+"3a601bddeeadae8a": 1797750127.9409184,
+"93ce43c61ea535cd": 1797750757.2044137,
+"094f5aa89545bdef": 1797750757.284874,
+"d5fe414223938a4c": 1797750758.3824599,
+"7a1de1520898833e": 1797750758.3824623,
+"6c73e28b7e7ecc9c": 1797750758.3824632,
+"e145a4c725e8623a": 1797750758.3824637,
+"2511a67a2585d6e3": 1797750758.382465
 },
 "sent": [
 {
@@ -6123,8 +6127,8 @@
 ],
 "day": "2026-12-20",
 "summaries": 32,
-"triages": 8,
-"last_triage": 1797749498.0647671,
+"triages": 9,
+"last_triage": 1797750757.203963,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Echange de maillots, hommage de Luis Enrique: malg",
