@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"870130c5c1748fb7": 1797153632.3192399,
-"d6e1787f476d8e71": 1797153632.4240243,
-"c0a1d08364200f03": 1797153632.4240253,
-"3b14abdfb541a99d": 1797153632.4240258,
-"81dcc2525a8672ec": 1797153632.4240272,
-"c5913704932afe37": 1797153632.7786748,
 "404e0af8f3d88128": 1797154241.70146,
 "db0595f1aea2798a": 1797154241.701462,
 "916763bf1c891a2d": 1797154875.1175137,
@@ -5729,7 +5723,11 @@
 "605eb0e9a8145236": 1797758373.0280333,
 "52701f7e1605ca5a": 1797758373.0280352,
 "a67fd210c0a05c14": 1797758373.0280356,
-"c082c46473d13efb": 1797758373.0280366
+"c082c46473d13efb": 1797758373.0280366,
+"3284ad0e3f04bd01": 1797758999.9844182,
+"8864f96b3a8dd859": 1797759000.1127703,
+"669d1a5f0c73be9f": 1797759000.1127748,
+"97acffe6ad3a10ba": 1797759003.3491423
 },
 "sent": [
 {
@@ -6121,11 +6119,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 40,
+"summaries": 41,
 "triages": 15,
 "last_triage": 1797758370.7967417,
 "debug": [
-"verdict: relevant=True sport=football team=bnei_sakhnin tier=2 dup=None partial=False | פרסקיב שוב איכזב. במועדון העבירו הנחיה מיוחדת לאוה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית בספק לדרבי מול אספניול: כוכב ברצלונה פ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בק\"ש מרוצים: \"לא עניין אותנו לקבל מחמאות\"",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו. למרות ששלט, הישראלי הפסיד בהחלטת שופטים: \"כול",
@@ -6154,6 +6151,7 @@
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל מכה קשה למכבי תל אביב לפני המשחק מול מכבי",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל רגע לפני המשחק הגדול מול מכבי תל אביב: בש",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=2 dup=None partial=False | המטרה שהפועל באר שבע סימנה לעצמה: \"לא נתנו לליגה ל",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"הופעה שהכריעה את המשחק\": ה"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"הופעה שהכריעה את המשחק\": ה",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"מוצצות ז*ן, לכו לשטוף כלים\": סערה במ"
 ]
 }
