@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f2e9cc161bafd76e": 1797197787.072552,
-"b018daaac120efcc": 1797197787.2143943,
-"ac84315f0385aaf7": 1797197787.2143974,
-"a34e093444458e32": 1797197787.2143984,
-"41cb3e29afb54aeb": 1797197787.2143989,
-"92367f1d3ec051aa": 1797197787.2143996,
 "c6ff5304f18ccf5e": 1797198397.1670072,
 "7f794eab667b1e66": 1797198397.3083265,
 "091929d610efc9a7": 1797198397.30833,
@@ -5657,7 +5651,13 @@
 "0412d5eaec275459": 1797802060.2995784,
 "39e155a029d82cf5": 1797802060.299579,
 "3e42fd3a8036848b": 1797802060.2995806,
-"4386130460a07009": 1797802060.2995818
+"4386130460a07009": 1797802060.2995818,
+"0a40b74516f7ac4c": 1797802700.103834,
+"25816f56b01352db": 1797802700.103836,
+"560b53112b253c69": 1797802700.3812056,
+"f0167540847c63e1": 1797802700.3812084,
+"2947124bf176ae31": 1797802700.381209,
+"520dc9b157c9aebc": 1797802708.1162074
 },
 "sent": [
 {
@@ -6103,11 +6103,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 79,
+"summaries": 80,
 "triages": 45,
 "last_triage": 1797802060.019374,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הרחקת שחקן ברצלונה הייתה רק ההתחלה: ה",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | אף אחד לא ציפה לזה: ההפתעה שהכין שחקן מכבי פתח תקו",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | 03:04 צפו עכשיו ליגת העל מכבי תל אביב חוששת מדחיית",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | \"כשאוריין גורן ישחק בברצלונה הבוגרת, הוא יהיה אפיל",
@@ -6136,6 +6135,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב העבר של מנצ'סטר יונייטד עורר סער",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | כדורגל ישראלי אלמוג כהן על סף החלטה דרמטית בבית\"ר ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית אחרי ההפסד לארסנל: הבשורה ה"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית אחרי ההפסד לארסנל: הבשורה ה",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל \"לא מדברים עליו, אבל הוא נמחק בבית\"ר ירוש"
 ]
 }
