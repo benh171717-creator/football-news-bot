@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"809a194225ec67bf": 1797163027.7930734,
-"9fa32309d15bc0be": 1797163027.793077,
-"544d40c40a49c8d2": 1797163027.7930777,
-"b252ed568f5b02ca": 1797163027.7930813,
-"a52de41d88747c81": 1797163027.793082,
-"2749e3dfe3d5f80e": 1797163034.8653283,
 "3807d49c455bacd2": 1797163668.8457503,
 "a03f26ddd3dad649": 1797163668.8457556,
 "83777e62059e08c9": 1797163668.8457565,
@@ -5749,7 +5743,11 @@
 "4e3ed81cf2cb5948": 1797767290.2872775,
 "84011f1b43f14b2b": 1797767292.961048,
 "d23871ad73d1a49b": 1797767292.9610512,
-"34e0683e70547432": 1797767292.961053
+"34e0683e70547432": 1797767292.961053,
+"6b67a7ed40c2d672": 1797767923.0175736,
+"21486b585abb9b8c": 1797767923.017578,
+"b1742a717f227459": 1797767923.0175807,
+"9eef93a418bea9f6": 1797767926.5319874
 },
 "sent": [
 {
@@ -6168,11 +6166,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 49,
+"summaries": 50,
 "triages": 22,
 "last_triage": 1797767290.1393833,
 "debug": [
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | 05:29 צפו עכשיו צפו בתקציר ליגת העל דרמה בבית\"ר יר",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ביקורת בבית\"ר על אלמוג כהן והשחקנים: \"חצי שעה מביש",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | נתנו בראש: גם ב-10 שחקנים בארסה גדולה על הליגה",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | ביקורת חריפה בהפועל ת\"א על ברדה: \"מה הפלא שעוד אין",
@@ -6201,6 +6198,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הבינה המלאכותית קבעה: כך יסתיים המשחק",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | פליק \"מאוהב\" ומסביר: זה מה שהופך את ברצלונה לקטלני",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | ליגת העל אבל כבד בהפועל באר שבע: מאיר ברד הלך לעול",
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כבר סיכם במכבי חיפה, ואז נפצע. יעקב שחר: "
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל כבר סיכם במכבי חיפה, ואז נפצע. יעקב שחר: ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי הרחקת שחקן ברצלונה הייתה רק ההתחלה: ה"
 ]
 }
