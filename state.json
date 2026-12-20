@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b7838c27750e7bf5": 1797149279.592121,
-"ba94bb49f0e0338b": 1797149279.5921223,
-"f4fea9836d0e0556": 1797149279.5921235,
 "b5819396304be8f4": 1797149906.6025174,
 "eb0deadac3c6d26d": 1797149906.6832266,
 "12b027bec93193a4": 1797149906.6832287,
@@ -5726,7 +5723,10 @@
 "367ebf02baf8c9af": 1797753925.4602985,
 "5ebd94b39ce3e3b5": 1797753925.4602995,
 "27634aa9f094797e": 1797753925.4603007,
-"2214e7a8cc4298d3": 1797753927.9899938
+"2214e7a8cc4298d3": 1797753927.9899938,
+"7eb7976ff4a7a4b2": 1797754561.399696,
+"bb3e217938c69d54": 1797754563.1891196,
+"e3d072f58caae034": 1797754563.1891215
 },
 "sent": [
 {
@@ -6119,8 +6119,8 @@
 ],
 "day": "2026-12-20",
 "summaries": 36,
-"triages": 11,
-"last_triage": 1797753297.139629,
+"triages": 12,
+"last_triage": 1797754561.3992038,
 "debug": [
 "verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | בק\"ש מרוצים מהניצחון. אלו שני שחקני טבריה שסומנו ע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל חיפה סיכמה 1:1 מול הפועל ת\"א: \"אנחנו קבוצה ה",
