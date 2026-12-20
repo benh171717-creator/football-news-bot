@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8f19927978458c16": 1797134874.58245,
 "049bfb87b7701caf": 1797135479.2065313,
 "a57c334aeae25ff9": 1797135502.9668987,
 "397fbf47d7fc4a8a": 1797135523.0042965,
@@ -5729,7 +5728,9 @@
 "5c2ce4064c69a51d": 1797736522.9460568,
 "2d46973016e548d6": 1797736523.2310238,
 "828c9c4876eec054": 1797739571.3746178,
-"920993d3cb55546b": 1797739571.3746214
+"920993d3cb55546b": 1797739571.3746214,
+"8d469066a04be099": 1797740181.9737968,
+"df3ff554d736bcec": 1797740203.22917
 },
 "sent": [
 {
@@ -6094,11 +6095,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 4,
-"triages": 0,
-"last_triage": 1797724567.0932748,
+"summaries": 5,
+"triages": 1,
+"last_triage": 1797740181.4316163,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגה ספרדית ברצלונה בעקבות ניצחון 12 ברציפות, אורי",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי דיווח: אקס בית\"ר ירושלים נפצע וצפוי ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי לא מנצ'סטר סיטי: דיווח באנגליה - קבוצ",
 "verdict: relevant=True sport=football team=maccabi_tel_aviv tier=2 dup=None partial=False | ליגת העל מכבי תל אביב חוששת: הכוכב עלול להחמיץ את ",
@@ -6127,6 +6127,7 @@
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=True | 'He's forcing it' - What went wrong with Donnarumm",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בספרד מתמוגגים: \"בארסה בלתי ניתנת לעצירה\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Could Valdimarsson have saved Barnes' free-kick?",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Echange de maillots, hommage de Luis Enrique: malg"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Echange de maillots, hommage de Luis Enrique: malg",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | הפגישה בין השניים, ההפתעה מצד אצילי, המערך שלא צלח"
 ]
 }
