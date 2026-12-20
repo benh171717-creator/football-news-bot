@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"76cacce4006c9720": 1797199007.8893049,
-"44e34ce5414994a7": 1797199007.8893087,
-"9f44cddd66a9ea5e": 1797199007.8893116,
 "01f90ba672406e19": 1797199616.1441872,
 "9a9f1ca25a4218d3": 1797199616.2894368,
 "060567171b35ded4": 1797199616.2894397,
@@ -5656,7 +5653,12 @@
 "4a94882e241bb7ec": 1797803341.5310295,
 "f0ecbeae515e6878": 1797803341.5310297,
 "3bb47bbc6a332de8": 1797803341.5310302,
-"f76bf6295274cfe9": 1797803369.3341105
+"f76bf6295274cfe9": 1797803369.3341105,
+"c900318c646d33b8": 1797804002.4964666,
+"1f5b017b103621cd": 1797804002.772029,
+"45025dc065f99d71": 1797804002.7720323,
+"dfe1c427e58babbe": 1797804002.7720335,
+"1b04920963ea90b2": 1797804010.9646761
 },
 "sent": [
 {
@@ -6102,11 +6104,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 80,
+"summaries": 81,
 "triages": 46,
 "last_triage": 1797803341.248168,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | אף אחד לא ציפה לזה: ההפתעה שהכין שחקן מכבי פתח תקו",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | 03:04 צפו עכשיו ליגת העל מכבי תל אביב חוששת מדחיית",
 "verdict: relevant=True sport=football team=barcelona tier=3 dup=None partial=False | \"כשאוריין גורן ישחק בברצלונה הבוגרת, הוא יהיה אפיל",
 "verdict: relevant=True sport=football team=ברצלונה tier=2 dup=None partial=False | ליגה ספרדית ברצלונה מפזרת רמזים, אבל יש בעיה גדולה",
@@ -6135,6 +6136,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | כדורגל ישראלי אלמוג כהן על סף החלטה דרמטית בבית\"ר ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית אחרי ההפסד לארסנל: הבשורה ה",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל \"לא מדברים עליו, אבל הוא נמחק בבית\"ר ירוש"
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל \"לא מדברים עליו, אבל הוא נמחק בבית\"ר ירוש",
+"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל יניב קטן: \"לא מקצועי בעיניי. ליאור רפאלוב"
 ]
 }
