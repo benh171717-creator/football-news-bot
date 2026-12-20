@@ -1,16 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"0c82414a698186fb": 1797175416.570384,
-"b0cf02deadfd8f77": 1797175416.5703897,
-"3ce83eaaaaf18396": 1797175420.0503094,
-"42b66621d15f9a97": 1797175441.8470154,
-"5c2b76933b25817f": 1797175463.6021297,
-"17a59c33b8451209": 1797175485.8638937,
-"6739c3237033bb78": 1797175506.0843759,
-"fea1804240e51dd2": 1797175527.4634345,
-"bbedb2fce81d64ab": 1797175548.7071507,
-"c361ff203b11d664": 1797175569.7603006,
 "401d277429ce1046": 1797176183.8060718,
 "070730a2fdc26fb1": 1797176183.8060775,
 "ce824b2c81e9d3b4": 1797176183.806079,
@@ -5724,7 +5714,11 @@
 "a2850252bd1dadbc": 1797780156.65048,
 "5ce16bd5f618efe7": 1797780156.6504812,
 "924cbb66f228ed8d": 1797780156.650482,
-"f643c026eea12c0a": 1797780156.6504827
+"f643c026eea12c0a": 1797780156.6504827,
+"eadd92e03b1f7646": 1797780788.5079951,
+"693fa06828e88650": 1797780788.5080006,
+"e16a56cb00a493d8": 1797780788.508002,
+"4aae2631dfc936fd": 1797780794.1292253
 },
 "sent": [
 {
@@ -6161,11 +6155,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 60,
+"summaries": 61,
 "triages": 29,
 "last_triage": 1797780151.2149374,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_tel_aviv tier=3 dup=None partial=False | קבוצה אחרת: המחסור באיכות ממשיך להשפיע על הפועל ת\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 20:15, ספורט2 ליגת העל הפועל באר שבע רוצה להלחיץ א",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל חריג: לראשונה מאז שהוא במכבי חיפה, יעקב ש",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | מכבי נתניה בטירוף: \"רוצים אירופה, דאבו החלוץ הכי ט",
@@ -6194,6 +6187,7 @@
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=3 dup=None partial=False | שחקן מכבי פתח תקוה הציע נישואין לבת זוגו בחדר ההלב",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל חבר כנסת מהרשימה המשותפת פנה להתאחדות בנו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 17:45, ספורט2 ליגיונרים 17:45, חי בספורט2: אוסקר ג",
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ליגה ספרדית ריאל מדריד רוצה להישאר במירוץ, רוי רבי"
+"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ליגה ספרדית ריאל מדריד רוצה להישאר במירוץ, רוי רבי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי מחשש למחאה מול ארסנל: ה"
 ]
 }
