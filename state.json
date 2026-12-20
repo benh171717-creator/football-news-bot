@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b5819396304be8f4": 1797149906.6025174,
-"eb0deadac3c6d26d": 1797149906.6832266,
-"12b027bec93193a4": 1797149906.6832287,
-"b4de1c4e98418a6c": 1797149906.6832297,
 "e4f2173b2bc57b51": 1797150513.436615,
 "291ffbb30fb96da9": 1797150513.524508,
 "fc413d238b86ee7e": 1797150517.964134,
@@ -5726,7 +5722,8 @@
 "2214e7a8cc4298d3": 1797753927.9899938,
 "7eb7976ff4a7a4b2": 1797754561.399696,
 "bb3e217938c69d54": 1797754563.1891196,
-"e3d072f58caae034": 1797754563.1891215
+"e3d072f58caae034": 1797754563.1891215,
+"eece83ed9c827bab": 1797755197.079485
 },
 "sent": [
 {
@@ -6118,11 +6115,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 36,
+"summaries": 37,
 "triages": 12,
 "last_triage": 1797754561.3992038,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | בק\"ש מרוצים מהניצחון. אלו שני שחקני טבריה שסומנו ע",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | הפועל חיפה סיכמה 1:1 מול הפועל ת\"א: \"אנחנו קבוצה ה",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | החלוץ, שכבש צמד מול בית\"ר: \"רוצה לזכות באליפות. המ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | תחושות קשות בטבריה אחרי ה-2:0 לק\"ש. \"סכסוך העבודה?",
@@ -6151,6 +6147,7 @@
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | ליגת העל חריג: לראשונה מאז שהוא במכבי חיפה, יעקב ש",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=2 dup=None partial=False | מכבי נתניה בטירוף: \"רוצים אירופה, דאבו החלוץ הכי ט",
 "verdict: relevant=True sport=football team=maccabi_netanya tier=1 dup=2 partial=False | צפו בתקציר ליגת העל המטרות השתנו? במכבי נתניה יצאו",
-"verdict: relevant=True sport=football team=hapoel_haifa tier=3 dup=None partial=False | צפו בתקציר ליגת העל \"חייבים לשחק הרבה יותר טוב\": ת"
+"verdict: relevant=True sport=football team=hapoel_haifa tier=3 dup=None partial=False | צפו בתקציר ליגת העל \"חייבים לשחק הרבה יותר טוב\": ת",
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | ליגת העל מכה קשה למכבי תל אביב לפני המשחק מול מכבי"
 ]
 }
