@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"1d085bbdf0067b58": 1797205107.9351115,
-"c2d4f982a66c9ef4": 1797205108.0996242,
-"52f0362198ba6e07": 1797205108.099626,
 "5832721e5edcfabd": 1797205718.9792705,
 "8193b042e4f9c364": 1797205718.9792736,
 "0993ab68e2167eb4": 1797206331.4624035,
@@ -5694,7 +5691,12 @@
 "cd2eddcbd6133410": 1797809850.510162,
 "ea52f3065ecfaa07": 1797809850.5101624,
 "5b61d9412292ef42": 1797809850.5101633,
-"2588c2d93261c36b": 1797809850.5101657
+"2588c2d93261c36b": 1797809850.5101657,
+"2adee800343d1bb0": 1797810483.660542,
+"bcb369e83c5baaf9": 1797810483.660644,
+"cfe7c0188d50f352": 1797810483.6606488,
+"b1c6d4594ace8651": 1797810483.9409292,
+"69e498c7d05db866": 1797810490.4699664
 },
 "sent": [
 {
@@ -6113,11 +6115,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 87,
+"summaries": 88,
 "triages": 51,
 "last_triage": 1797809850.225228,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | ליגת העל חבר כנסת מהרשימה המשותפת פנה להתאחדות בנו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 17:45, ספורט2 ליגיונרים 17:45, חי בספורט2: אוסקר ג",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ליגה ספרדית ריאל מדריד רוצה להישאר במירוץ, רוי רבי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי מחשש למחאה מול ארסנל: ה",
@@ -6146,6 +6147,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים בהולנד ביקרו את אוסקר גלוך אח",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מנצ'סטר יונייטד אחרונה בחג המולד, ארסנל ראשונה: המ",
 "verdict: relevant=True sport=football team=הפועל רמת גן tier=2 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"בושה וחרפה שזה לא אדום\":",
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | היכן יוצב שגיב יחזקאל? ההרכב המסתמן של מכבי תל אבי"
+"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | היכן יוצב שגיב יחזקאל? ההרכב המסתמן של מכבי תל אבי",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר רן קוז'וך: \"נסחפנו לכאוס. זה היה על גבו"
 ]
 }
