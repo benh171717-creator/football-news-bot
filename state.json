@@ -1,19 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7a879295b95d16ea": 1797187076.5853634,
-"7f1e4ea3339dc6be": 1797187076.72441,
-"84362ca6e60ef2a3": 1797187076.7244132,
-"cc3c34501046e5ee": 1797187076.7244153,
-"af865c66662ace1e": 1797187076.7244165,
-"4b8d235adc6b54a9": 1797187079.387379,
-"a08ce1ca8100fb62": 1797187101.5523884,
-"0d958bcbb14ffe7e": 1797187123.2560215,
-"4426073011555230": 1797187143.4106658,
-"d18d2da3a946a631": 1797187163.5906496,
-"a2e506248819759e": 1797187184.4956443,
-"f0ff55bfa9bf615c": 1797187205.3930998,
-"1368e6d56c232274": 1797187225.550525,
 "0ef00a04be35e71a": 1797187833.0588634,
 "ec58ddc7a88481a9": 1797187833.1948986,
 "ab8766c96e5e720e": 1797187833.1949015,
@@ -5682,7 +5669,16 @@
 "ada19258d1c1a132": 1797791747.1789587,
 "26fa2ca9d6527645": 1797791747.1789591,
 "5f71ea9d616a5f02": 1797791747.1789603,
-"a3ffee1955bd5982": 1797791747.6729977
+"a3ffee1955bd5982": 1797791747.6729977,
+"bce401613bbc0258": 1797792385.6537793,
+"4678beaf180b97f9": 1797792385.6539793,
+"8b67a908ae5e9ada": 1797792385.6541297,
+"875bdca0321f1dfc": 1797792385.9088972,
+"b600be8a9b598334": 1797792385.908899,
+"b83cdce88ae0023a": 1797792385.9088993,
+"ff1796dfad53072e": 1797792385.908902,
+"0bd01d8fec1af398": 1797792392.649687,
+"b34aeb1ed6acef9c": 1797792413.451023
 },
 "sent": [
 {
@@ -6155,11 +6151,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 71,
+"summaries": 72,
 "triages": 37,
 "last_triage": 1797791746.9173622,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | צפו בתקציר ליגת העל החיוך חזר לעירוני קרית שמונה, ",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | כדורגל עולמי ריאל מדריד הציבה אולטימטום לפיפ\"א: גמ",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | ליגת העל \"אדם שייצג את הפועל באר שבע בגאווה\": אלונ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי פעם זה היה משחק העונה: ",
@@ -6188,6 +6183,7 @@
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | גוני נאור החולה מחוץ לסגל של הפועל רמת גן בטרנר 15",
 "verdict: relevant=True sport=football team=real_madrid tier=3 dup=None partial=False | DIRECT. La Corogne-Real Madrid: suivez en live le ",
 "verdict: relevant=True sport=football team=bayern tier=2 dup=None partial=False | ליגה גרמנית באיירן מינכן חוששת: התוכנית החדשה סביב",
-"verdict: relevant=True sport=football team=maccabi_haf tier=2 dup=None partial=False | המשטרה חזרה בה: אוהדי מכבי חיפה יורשו להכניס ציוד "
+"verdict: relevant=True sport=football team=maccabi_haf tier=2 dup=None partial=False | המשטרה חזרה בה: אוהדי מכבי חיפה יורשו להכניס ציוד ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי \"אל תתנו להם להטעות אתכם\":"
 ]
 }
