@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"bcee4cd250153c0f": 1797156751.2989929,
-"6e93f011f6b94eb5": 1797156751.4126453,
-"43ace1bbddcd185b": 1797156751.4126475,
-"d414c7338408f81b": 1797156751.412648,
 "938bc3af685ef944": 1797157382.2673056,
 "896f074a49fe94ea": 1797157382.267308,
 "d0794e1ef326d641": 1797157382.267309,
@@ -5739,7 +5735,10 @@
 "9b9b45b8244ee2db": 1797760923.274095,
 "e731917d56fde360": 1797760923.2740967,
 "ef177cfb95029989": 1797760923.2740998,
-"2de171375d554021": 1797760923.2741017
+"2de171375d554021": 1797760923.2741017,
+"0ed45b09f75cbf96": 1797761551.5844464,
+"37971e8b855dd0e2": 1797761551.7270296,
+"3bff9d3e8d5ef665": 1797761555.1932049
 },
 "sent": [
 {
@@ -6149,11 +6148,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 43,
+"summaries": 44,
 "triages": 17,
 "last_triage": 1797760920.3267765,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | צפו. למרות ששלט, הישראלי הפסיד בהחלטת שופטים: \"כול",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Celta Vigo - Atlético Madrid en direct : à quelle ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | הדרישה של אבי לוזון על חזן: 4 מיליון על 80%",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | גם הבכירים לא יהיו חסינים. מה שקורה במועדון בעקבות",
@@ -6182,6 +6180,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית \"הופעה שהכריעה את המשחק\": ה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"מוצצות ז*ן, לכו לשטוף כלים\": סערה במ",
 "verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | צפו בתקציר ליגת העל החיוך חזר לעירוני קרית שמונה, ",
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | כדורגל עולמי ריאל מדריד הציבה אולטימטום לפיפ\"א: גמ"
+"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | כדורגל עולמי ריאל מדריד הציבה אולטימטום לפיפ\"א: גמ",
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | ליגת העל \"אדם שייצג את הפועל באר שבע בגאווה\": אלונ"
 ]
 }
