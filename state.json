@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"7f054278b029981d": 1797158017.9315689,
 "ac87f341a5b8f78a": 1797158648.37411,
 "b0de1a4e1d997de8": 1797158648.4966667,
 "86c06bd99ae57fa2": 1797158648.4966683,
@@ -5744,7 +5743,11 @@
 "6882f12ab32cecd7": 1797762188.5300543,
 "a9c29b024d37941e": 1797762188.5300553,
 "5911b5662a61a14e": 1797762188.5300558,
-"afcd8e6220d64c6e": 1797762188.5300565
+"afcd8e6220d64c6e": 1797762188.5300565,
+"bd142470a7d82f0d": 1797762818.467686,
+"7b8c22adab284dd2": 1797762818.4676898,
+"01fa7a3c05974744": 1797762818.4676912,
+"61645e59ddddce6a": 1797762822.1143315
 },
 "sent": [
 {
@@ -6154,11 +6157,10 @@
 }
 ],
 "day": "2026-12-20",
-"summaries": 44,
+"summaries": 45,
 "triages": 18,
 "last_triage": 1797762185.7719917,
 "debug": [
-"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Celta Vigo - Atlético Madrid en direct : à quelle ",
 "verdict: relevant=True sport=football team=maccabi_petah_tikva tier=2 dup=None partial=False | הדרישה של אבי לוזון על חזן: 4 מיליון על 80%",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | גם הבכירים לא יהיו חסינים. מה שקורה במועדון בעקבות",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Arsenal - Manchester United : à quelle heure et su",
@@ -6187,6 +6189,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי \"מוצצות ז*ן, לכו לשטוף כלים\": סערה במ",
 "verdict: relevant=True sport=football team=hapoel_kiryat_shmona tier=2 dup=None partial=False | צפו בתקציר ליגת העל החיוך חזר לעירוני קרית שמונה, ",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | כדורגל עולמי ריאל מדריד הציבה אולטימטום לפיפ\"א: גמ",
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | ליגת העל \"אדם שייצג את הפועל באר שבע בגאווה\": אלונ"
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=1 dup=None partial=False | ליגת העל \"אדם שייצג את הפועל באר שבע בגאווה\": אלונ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי פעם זה היה משחק העונה: "
 ]
 }
