@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b6c9cfc3290529b8": 1797241412.4389868,
-"074affb0896a25f5": 1797241412.4389884,
-"e61ec5c61ab43ba5": 1797241412.4389894,
-"976cebe57e5c664c": 1797241412.4389899,
-"1f203c181ab9be41": 1797241412.43899,
-"fedf4d83af4e2914": 1797241413.1651723,
-"e0c52c6a4aca8157": 1797241413.1651745,
-"544347e455203294": 1797241413.1651754,
 "e2927921b7b11aa3": 1797242042.7205095,
 "d5c2a3d5dafadeb1": 1797242042.7205129,
 "936e40f285c35ace": 1797242042.7205136,
@@ -5723,7 +5715,16 @@
 "e2e4a81041bf0b24": 1797845676.885589,
 "60c2a8d63321c56b": 1797845676.8855913,
 "1b30a50bf053bf42": 1797845676.885592,
-"0c9abaf87e7addcd": 1797845699.309065
+"0c9abaf87e7addcd": 1797845699.309065,
+"e767fb3a30ca80cb": 1797846338.75481,
+"73bd002e74871499": 1797846338.852218,
+"a315c2e486899cb3": 1797846338.8522203,
+"8e4e760e145b337f": 1797846338.8522213,
+"06476728bc9c545a": 1797846338.8522222,
+"389dd0e462b0e4bd": 1797846338.8522224,
+"147dbbbd92d62c61": 1797846338.852223,
+"7f73843dfc08358f": 1797846340.9605136,
+"e788ebdff113f8b2": 1797846342.6849935
 },
 "sent": [
 {
@@ -6187,11 +6188,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 40,
+"summaries": 41,
 "triages": 17,
 "last_triage": 1797845675.4900556,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | הפועל באר שבע ההמומה לקראת שינויים? \"זה כבר מביך ו",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"בושה, לא יכולים לדבר על אליפות ביכולת הזאת\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Más resultado que partido",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | 03:36 צפו עכשיו צפו בתקציר ליגת העל בדרך לשינוי דר",
@@ -6220,6 +6220,7 @@
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל בן שמעון הכריע לגבי השחקן שיפתח בכנף מול ",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=1 dup=None partial=False | ליגת העל הפועל רמת גן לימדה את הפועל באר שבע איך מ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים אוריין גורן נותר מחוץ לסגל של האנזי פליק",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לידיעת יונייטד: כמה מנועלות הטבלה בחג המולד ירדו ל"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לידיעת יונייטד: כמה מנועלות הטבלה בחג המולד ירדו ל",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארסנל רוצה את אנטוניו נוסה לחיזוק אגף שמאל"
 ]
 }
