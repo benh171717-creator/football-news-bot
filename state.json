@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4d75a381320770b8": 1797206939.0271065,
-"334d0f63caf3a6f2": 1797206939.1979885,
-"d737fe015cf89842": 1797206962.0555515,
-"d57e69e6277442f6": 1797206983.2362044,
-"4c78f64b6ced8632": 1797207003.9366493,
-"4ea5e944c92c16a8": 1797207024.9978235,
 "a31c6687389ed69d": 1797207045.21636,
 "97144fd55b3eae6d": 1797207065.4691818,
 "4aca79309d8a51fd": 1797207085.6372192,
@@ -5695,7 +5689,17 @@
 "69e498c7d05db866": 1797810490.4699664,
 "c77b441eabebbff0": 1797811124.5033064,
 "d67480068d319091": 1797811124.7729712,
-"58e553720b2b556b": 1797811124.7729733
+"58e553720b2b556b": 1797811124.7729733,
+"febba6e36204a317": 1797811759.5412445,
+"af991ecb1512d4db": 1797811759.5413673,
+"e2fcb6cf1f103fef": 1797811765.1691132,
+"9e86fca6c7b2ff08": 1797811766.6728578,
+"d60f57acd2559d58": 1797811768.485973,
+"71275a9e0387836e": 1797811769.9035485,
+"5e6d0327354fa62f": 1797811770.923494,
+"eb99c9700be4cf15": 1797811791.0916393,
+"6d7047faa970a8cb": 1797811811.8731515,
+"1e2d2eb3067fb219": 1797811831.978762
 },
 "sent": [
 {
@@ -6104,12 +6108,11 @@
 "message": "🟡 בינוני · ⚽ תוצאה · ברייטון · 🗞 דיווח\n\n<b>ברייטון עלתה למקום השלישי, גם נוטינגהאם ניצחה</b>\n\nברייטון המשיכה בעונה הנהדרת שלה והביסה 0:4 את איפסוויץ&#x27;, מה שהביא אותה למקום השלישי בטבלה עם 30 נקודות והפרש השערים הטוב ביותר. דייגו גומס הפך את המשחק ב-36 דקות, והמשיך לשני שערים ב-59 ו-68 דקות, כאשר פסקל גרוס וסופרת הוסיפו עוד שני שערים. נוטינגהאם פורסט גברה 1:2 על אברטון, מה שהשאיר את המארחים במגמת ההתאוששות לאחר פתיחת העונה המאכזבת. ברייטון השיגה את הניצחון השני ברציפות, והמשיכה במגמת ההצלחה, בעוד נוטינגהאם גם היא חזרה למקום טוב יותר בטבלה. המשחק נמשך עד 90 דקות ללא אירועים משמעותיים נוספים, והצוותים סיימו את המחזור עם תוצאות חיוביות.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/542305.html\">לכתבה המלאה</a>"
 }
 ],
-"day": "2026-12-20",
-"summaries": 88,
-"triages": 52,
+"day": "2026-12-21",
+"summaries": 1,
+"triages": 0,
 "last_triage": 1797811124.5029871,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 17:45, ספורט2 ליגיונרים 17:45, חי בספורט2: אוסקר ג",
 "verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ליגה ספרדית ריאל מדריד רוצה להישאר במירוץ, רוי רבי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי מחשש למחאה מול ארסנל: ה",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי ברצלונה בדרך לרכש נוצץ? בלם הפרמיירלי",
@@ -6138,6 +6141,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מנצ'סטר יונייטד אחרונה בחג המולד, ארסנל ראשונה: המ",
 "verdict: relevant=True sport=football team=הפועל רמת גן tier=2 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"בושה וחרפה שזה לא אדום\":",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | היכן יוצב שגיב יחזקאל? ההרכב המסתמן של מכבי תל אבי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר רן קוז'וך: \"נסחפנו לכאוס. זה היה על גבו"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר רן קוז'וך: \"נסחפנו לכאוס. זה היה על גבו",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 'What have we got VAR for?' - Shearer and Rooney c"
 ]
 }
