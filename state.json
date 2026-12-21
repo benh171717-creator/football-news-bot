@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"ea49312a6dd63da4": 1797226064.2731698,
-"6c0e2a766b31752e": 1797226064.3026338,
-"a450cdbd6671b839": 1797226064.942411,
-"9adbf343bc008da5": 1797226064.942413,
-"636aa091d1fbe87b": 1797226086.9071083,
-"b51e2f1d0ff59616": 1797226107.0552151,
 "00403eca9bc9f7ef": 1797226715.353753,
 "cbddf0c3a20d957e": 1797226716.6170995,
 "8a6936d33b9e9622": 1797226737.6258695,
@@ -5718,18 +5712,14 @@
 "5710c6087040701d": 1797830784.343391,
 "10e641e443a3263c": 1797830786.5253708,
 "13834e9007600b2b": 1797830808.257573,
-"a52ab6de316ce0fd": 1797830829.353993
+"a52ab6de316ce0fd": 1797830829.353993,
+"247ba9829daa320e": 1797831442.219219,
+"cf64970048916169": 1797831442.8998644,
+"6639cbd31514f4c3": 1797831465.0330017,
+"da417a5357863086": 1797831487.138454,
+"0236a4861fc059e5": 1797831509.3915598
 },
 "sent": [
-{
-"ts": 1797658166.4566097,
-"title": "המאמן סילבס משנה מערך שלושה בלמים מול הפועל ת\"א",
-"orig": "סילבס ישחק במערך של שלושה בלמים מול הפועל ת\"א",
-"team": "hapoel_haifa",
-"url": "https://www.one.co.il/Article/542141.html",
-"summary": "המאמן חיים סילבס של הפועל חיפה החליט לשנות את המערך לקראת משחקו מול הפועל תל אביב בבלומפילד, לאחר שני הפסדים רצופים והיעדרות של שחקני התקפה פצועים. המערך החדש כולל שלושה בלמים: דור מלול, ג'ורג' דיבה ודריו זופריץ', כאשר איבן קריצ'אק יעמוד כגיבוי על הספסל. במרכז השחקנים יהיו אריאל מנדי ונעם כהן, בעוד שי אליאס יירד לספסל עקב קשיים במתן קבלות. לצדם ימשיכו לשחק נאור סבג, קייטה שייק, סאלי פחימה, יעד גונן ואלון תורג'מן. סילבס ציין כי הקבוצה מאמינה בעצמה ומקווה לצאת עם נקודות לפחות. המטרה היא לעצור את כדור השלג של ההפסדים האחרונים ולשפר את ביצועי הקבוצה במגרש.\n",
-"message": "🟡 בינוני · 📋 הרכב · הפועל חיפה · 🗞 דיווח\n\n<b>המאמן סילבס משנה מערך שלושה בלמים מול הפועל ת&quot;א</b>\n\nהמאמן חיים סילבס של הפועל חיפה החליט לשנות את המערך לקראת משחקו מול הפועל תל אביב בבלומפילד, לאחר שני הפסדים רצופים והיעדרות של שחקני התקפה פצועים. המערך החדש כולל שלושה בלמים: דור מלול, ג&#x27;ורג&#x27; דיבה ודריו זופריץ&#x27;, כאשר איבן קריצ&#x27;אק יעמוד כגיבוי על הספסל. במרכז השחקנים יהיו אריאל מנדי ונעם כהן, בעוד שי אליאס יירד לספסל עקב קשיים במתן קבלות. לצדם ימשיכו לשחק נאור סבג, קייטה שייק, סאלי פחימה, יעד גונן ואלון תורג&#x27;מן. סילבס ציין כי הקבוצה מאמינה בעצמה ומקווה לצאת עם נקודות לפחות. המטרה היא לעצור את כדור השלג של ההפסדים האחרונים ולשפר את ביצועי הקבוצה במגרש.\n\n📰 לפי ONE · <a href=\"https://www.one.co.il/Article/542141.html\">לכתבה המלאה</a>"
-},
 {
 "ts": 1797664012.8186023,
 "title": "גילי ורמוט וראי זריהן מבקרים את אליניב ברדה",
@@ -6137,13 +6127,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 16,
-"triages": 5,
-"last_triage": 1797829996.2291818,
+"summaries": 19,
+"triages": 6,
+"last_triage": 1797831442.1799002,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית ברונו פרננדש: \"מנצ'סטר יוני",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב העבר של מנצ'סטר יונייטד עורר סער",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | כדורגל ישראלי אלמוג כהן על סף החלטה דרמטית בבית\"ר ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית אחרי ההפסד לארסנל: הבשורה ה",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל \"לא מדברים עליו, אבל הוא נמחק בבית\"ר ירוש",
@@ -6170,6 +6157,9 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Más resultado que partido",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | 03:36 צפו עכשיו צפו בתקציר ליגת העל בדרך לשינוי דר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רוי קין לעג לרשפורד: \"בברצלונה הזאת גם אני יכול לש",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Liga: Mourinho justifie le retard sur le Barça par"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Liga: Mourinho justifie le retard sur le Barça par",
+"verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | הפועל ר\"ג מאושרת: \"כל הקרדיט למסאי, רואים קבוצה אח",
+"verdict: relevant=True sport=football team=hapoel_geren tier=2 dup=None partial=False | \"ניצחון שייכנס להיכל התהילה של המועדון\"",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כוכב אתלטיקו ספג בוז, והאשים את אנשי השמאל: \"זה פו"
 ]
 }
