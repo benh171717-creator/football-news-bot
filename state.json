@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"8c11223247807518": 1797224132.007869,
-"d84842fb1f62bb6c": 1797224132.0078769,
-"94e93a9b712d7632": 1797224133.2813387,
-"aef96b7ade0a166c": 1797224155.5049994,
-"620dda7898a6c5f8": 1797224177.1123178,
 "b1d3a0fd6f180c74": 1797224786.664601,
 "79868d1b8b150035": 1797224787.491821,
 "6e8eb6a0aa43cf2f": 1797224787.4918234,
@@ -5714,7 +5709,9 @@
 "766f424e41c269c1": 1797828717.722905,
 "74f6c217c3135ae0": 1797828718.272128,
 "719f3efebe1f4937": 1797828739.5251148,
-"697972a710030bfe": 1797828759.5816448
+"697972a710030bfe": 1797828759.5816448,
+"06e1beb871028c86": 1797829369.2551281,
+"547e9857981073d2": 1797829389.3585424
 },
 "sent": [
 {
@@ -6124,11 +6121,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 6,
+"summaries": 7,
 "triages": 4,
 "last_triage": 1797828717.6794868,
 "debug": [
-"verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל לפני מכבי תל אביב: בשורה דרמטית למכבי חיפ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי ההזדמנות שנפתחה לברצלונה: פ.ס.ז' יצאה",
 "verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | כדורגל ישראלי \"משהו נסדק\": בית\"ר ירושלים בדרך לטלט",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | גוני נאור החולה מחוץ לסגל של הפועל רמת גן בטרנר 15",
@@ -6157,6 +6153,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי אקס ברצלונה חשף: זו הסיבה שאנטואן גרי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | שחקנה של הפועל ב\"ש סיכם את ההפסד הביתי: \"אני רוצה ",
 "verdict: relevant=True sport=football team=מכבי חיפה tier=2 dup=None partial=False | הבלם הוותיק העלה קצב, בצוות המקצועי מרוצים. אמיר ו",
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | האדומים מתוסכלים אחרי ה-3:1 לר\"ג: \"אחד המשחקים הכי"
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | האדומים מתוסכלים אחרי ה-3:1 לר\"ג: \"אחד המשחקים הכי",
+"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=2 dup=None partial=False | ליגת העל מאמן בכיר בליגת העל בדרך לבית\"ר ירושלים? "
 ]
 }
