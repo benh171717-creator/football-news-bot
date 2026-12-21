@@ -5730,7 +5730,12 @@
 "ff19e1d56a6d5032": 1797854023.5326078,
 "f8c33d2accbcc6cd": 1797854023.5326087,
 "536d82aaeaf37194": 1797854026.2200372,
-"112a5c79b344c350": 1797854047.2475274
+"112a5c79b344c350": 1797854047.2475274,
+"b2c7b9aa02c6644a": 1797854677.6405807,
+"6680a641548658de": 1797854677.6405842,
+"cab02a9c3fa1e8fa": 1797854677.6405866,
+"81a489de76e3bb8a": 1797854677.640587,
+"a0db11e95106fcfa": 1797854679.6024818
 },
 "sent": [
 {
@@ -6204,8 +6209,8 @@
 ],
 "day": "2026-12-21",
 "summaries": 47,
-"triages": 23,
-"last_triage": 1797853393.6973863,
+"triages": 24,
+"last_triage": 1797854677.5142026,
 "debug": [
 "verdict: relevant=True sport=football team=hapoel_geren tier=2 dup=None partial=False | \"ניצחון שייכנס להיכל התהילה של המועדון\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כוכב אתלטיקו ספג בוז, והאשים את אנשי השמאל: \"זה פו",
