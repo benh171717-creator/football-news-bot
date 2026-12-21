@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"48ab2484f1b95535": 1797245196.4911654,
-"df6698b1cb9f7922": 1797245196.491168,
-"096618f3c1298b61": 1797245196.4911692,
-"e0d7702503c69c92": 1797245198.5366457,
 "fee33cc757bf8743": 1797245825.3154957,
 "6a1b46a332c1d206": 1797245825.3154993,
 "90fabaa164b35b07": 1797245825.3154998,
@@ -5718,7 +5714,11 @@
 "8f2ad33d965744f3": 1797849535.3821473,
 "e5130ad7de21015a": 1797849535.382148,
 "bf353372ce740ec2": 1797849535.382149,
-"d903771a0dee2b8c": 1797849535.3821502
+"d903771a0dee2b8c": 1797849535.3821502,
+"740d514fcf92d8af": 1797850171.7911837,
+"a5a9d6b3ad0e91ec": 1797850171.7911866,
+"75f4bc2d26711cd1": 1797850171.7911873,
+"25d226538206b2d4": 1797850174.6215932
 },
 "sent": [
 {
@@ -6191,11 +6191,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 43,
+"summaries": 44,
 "triages": 20,
 "last_triage": 1797849533.321565,
 "debug": [
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | 03:36 צפו עכשיו צפו בתקציר ליגת העל בדרך לשינוי דר",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רוי קין לעג לרשפורד: \"בברצלונה הזאת גם אני יכול לש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Liga: Mourinho justifie le retard sur le Barça par",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | הפועל ר\"ג מאושרת: \"כל הקרדיט למסאי, רואים קבוצה אח",
@@ -6224,6 +6223,7 @@
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לידיעת יונייטד: כמה מנועלות הטבלה בחג המולד ירדו ל",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ארסנל רוצה את אנטוניו נוסה לחיזוק אגף שמאל",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | דריכות במכבי חיפה: \"מבינים את המשמעות האדירה של ני",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | \"בחיים לא היתה אווירה כזאת סביב בית\"ר\" - וזה מה שצ"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | \"בחיים לא היתה אווירה כזאת סביב בית\"ר\" - וזה מה שצ",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית דיווח באיטליה: נאפולי הגישה הצעה לרכיש"
 ]
 }
