@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"f94be8c3286d84d3": 1797239502.4467294,
-"84319f117b4ca19e": 1797239503.9648194,
-"d2fe4b5079436ac2": 1797239525.9107146,
 "b35494575a6726cc": 1797240155.526616,
 "183aba561293afa9": 1797240156.7329264,
 "852d316a22156593": 1797240156.732929,
@@ -5719,7 +5716,17 @@
 "642a3ccdc0202763": 1797843783.20071,
 "679eaa36b3157319": 1797843783.2007113,
 "3e17f0e83c2a6153": 1797843783.2007115,
-"dab469d953981829": 1797843783.200712
+"dab469d953981829": 1797843783.200712,
+"19ce39b829bb8f9d": 1797844400.1556573,
+"cb81c2e81e56b471": 1797844400.2459757,
+"9e3b5cbbb37e8a83": 1797844400.2459784,
+"edfb71611ca70999": 1797844400.2459793,
+"c6f47a57ca8aad3c": 1797844400.2459798,
+"5c8266f1e9f7d951": 1797844401.6539738,
+"503df6c14a34cfd2": 1797844401.6539757,
+"1e7ec9e2997b2ba0": 1797844401.653977,
+"8e85f5f7f180a30e": 1797844401.6539774,
+"4331c9d07daf390a": 1797844423.5384157
 },
 "sent": [
 {
@@ -6183,11 +6190,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 38,
-"triages": 15,
-"last_triage": 1797843121.4575799,
+"summaries": 39,
+"triages": 16,
+"last_triage": 1797844400.1552892,
 "debug": [
-"verdict: relevant=True sport=football team=real_madrid tier=3 dup=None partial=False | Valdano revisa el nuevo \"estatus\" de Vinicus en el",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | הלם בהפועל באר-שבע: \"זה היה המשחק הכי גרוע בעידן ר",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | הפועל באר שבע ההמומה לקראת שינויים? \"זה כבר מביך ו",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"בושה, לא יכולים לדבר על אליפות ביכולת הזאת\"",
@@ -6216,6 +6222,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל אופיר קריאף קרא לבית\"ר למנות מאמן חדש עוד",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | גילי ורמוט חשף את שני הכוכבים שהפועל תל אביב חולמת",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל בן שמעון הכריע לגבי השחקן שיפתח בכנף מול ",
-"verdict: relevant=True sport=football team=hapoel_ramat_gan tier=1 dup=None partial=False | ליגת העל הפועל רמת גן לימדה את הפועל באר שבע איך מ"
+"verdict: relevant=True sport=football team=hapoel_ramat_gan tier=1 dup=None partial=False | ליגת העל הפועל רמת גן לימדה את הפועל באר שבע איך מ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים אוריין גורן נותר מחוץ לסגל של האנזי פליק"
 ]
 }
