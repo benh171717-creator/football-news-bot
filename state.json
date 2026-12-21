@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"e1081ca13935f41a": 1797240782.539416,
-"573a31c6aa112ed0": 1797240782.5396445,
-"9c004066bbf367c0": 1797240782.587956,
-"727e54e1081c73b8": 1797240782.5879586,
-"c660511532bfc252": 1797240782.5879593,
-"121aa8a510d0e4af": 1797240784.9723048,
 "b6c9cfc3290529b8": 1797241412.4389868,
 "074affb0896a25f5": 1797241412.4389884,
 "e61ec5c61ab43ba5": 1797241412.4389894,
@@ -5725,7 +5719,11 @@
 "a3da328c74a69c72": 1797845058.8990264,
 "530c0f61255be1ca": 1797845058.9843416,
 "2f87c1c0acbed36e": 1797845058.984344,
-"b1d6a43ddc71f96a": 1797845058.9843454
+"b1d6a43ddc71f96a": 1797845058.9843454,
+"e2e4a81041bf0b24": 1797845676.885589,
+"60c2a8d63321c56b": 1797845676.8855913,
+"1b30a50bf053bf42": 1797845676.885592,
+"0c9abaf87e7addcd": 1797845699.309065
 },
 "sent": [
 {
@@ -6189,11 +6187,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 39,
-"triages": 16,
-"last_triage": 1797844400.1552892,
+"summaries": 40,
+"triages": 17,
+"last_triage": 1797845675.4900556,
 "debug": [
-"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | הלם בהפועל באר-שבע: \"זה היה המשחק הכי גרוע בעידן ר",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | הפועל באר שבע ההמומה לקראת שינויים? \"זה כבר מביך ו",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"בושה, לא יכולים לדבר על אליפות ביכולת הזאת\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Más resultado que partido",
@@ -6222,6 +6219,7 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | גילי ורמוט חשף את שני הכוכבים שהפועל תל אביב חולמת",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל בן שמעון הכריע לגבי השחקן שיפתח בכנף מול ",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=1 dup=None partial=False | ליגת העל הפועל רמת גן לימדה את הפועל באר שבע איך מ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים אוריין גורן נותר מחוץ לסגל של האנזי פליק"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | ליגיונרים אוריין גורן נותר מחוץ לסגל של האנזי פליק",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | לידיעת יונייטד: כמה מנועלות הטבלה בחג המולד ירדו ל"
 ]
 }
