@@ -1,8 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"b8b23eec48499561": 1797251536.0516195,
-"c64710a79d487cc0": 1797251536.0516236,
 "dffdac81bb414daf": 1797252144.172982,
 "7e9f49fa464f1f1c": 1797252144.2922173,
 "2b6ef6c04312a364": 1797252145.975095,
@@ -5743,7 +5741,12 @@
 "e381500d38c8daf0": 1797855963.700423,
 "52a58a5c667e7d71": 1797855963.7004237,
 "72c4d80176f96301": 1797855963.7004247,
-"d3e3f27df3522c1f": 1797855963.700427
+"d3e3f27df3522c1f": 1797855963.700427,
+"6b3f73a29c445737": 1797856594.2639956,
+"2c5b5e479a52f757": 1797856594.263998,
+"09189735c6af406d": 1797856594.264,
+"14013ed2f9c51f4a": 1797856594.2640007,
+"c48b1edb171454a8": 1797856597.259087
 },
 "sent": [
 {
@@ -6216,11 +6219,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 48,
+"summaries": 49,
 "triages": 25,
 "last_triage": 1797855961.3156412,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כוכב אתלטיקו ספג בוז, והאשים את אנשי השמאל: \"זה פו",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | צפו בתקציר ליגת העל אחד שוחרר, אחר עשוי להישאר: הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid: \"Ça me brise le cœur de le faire\", Mo",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הראיתי להם 7 סרטונים של מ",
@@ -6249,6 +6251,7 @@
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כמה שחקנים מהפועל ת\"א הזו היו נכנסים להרכב ב-2010?",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בבית\"ר מרגיעים: \"עכשיו זה זמן להתרכז בגביע\"",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל מנשה זלקה בביקורת על אלמוג כהן: \"עושה עוו",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל המהומה בטדי: העונש שדורש תובע ההתאחדות לב"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל המהומה בטדי: העונש שדורש תובע ההתאחדות לב",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי השבוע הסוער שלו בריאל מדריד: וינ"
 ]
 }
