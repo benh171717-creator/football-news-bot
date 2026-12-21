@@ -1,12 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"00403eca9bc9f7ef": 1797226715.353753,
-"cbddf0c3a20d957e": 1797226716.6170995,
-"8a6936d33b9e9622": 1797226737.6258695,
-"7a0f83bff6415223": 1797226758.9930098,
-"bfbe35312135998f": 1797226779.1522563,
-"2372a3ced2a13bdb": 1797226799.234598,
 "70735f93f58eb5e2": 1797227408.6834,
 "82f8e23400cc770e": 1797227409.5835338,
 "84009eb5e38fe894": 1797228018.2394807,
@@ -5717,7 +5711,13 @@
 "cf64970048916169": 1797831442.8998644,
 "6639cbd31514f4c3": 1797831465.0330017,
 "da417a5357863086": 1797831487.138454,
-"0236a4861fc059e5": 1797831509.3915598
+"0236a4861fc059e5": 1797831509.3915598,
+"ddaeb82a3d9679a3": 1797832122.6297054,
+"937f5a08387c2698": 1797832122.6742673,
+"419f68b342698f1a": 1797832122.6742692,
+"39476070196adb8c": 1797832125.0717015,
+"dfecc76366c523e3": 1797832146.5155504,
+"fcbaf2062f6a6598": 1797832168.21863
 },
 "sent": [
 {
@@ -6127,13 +6127,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 19,
+"summaries": 22,
 "triages": 6,
 "last_triage": 1797831442.1799002,
 "debug": [
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | כדורגל ישראלי אלמוג כהן על סף החלטה דרמטית בבית\"ר ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית אחרי ההפסד לארסנל: הבשורה ה",
-"verdict: relevant=True sport=football team=בית\"ר ירושלים tier=3 dup=None partial=False | ליגת העל \"לא מדברים עליו, אבל הוא נמחק בבית\"ר ירוש",
 "verdict: relevant=True sport=football team=maccabi_haifa tier=2 dup=None partial=False | ליגת העל יניב קטן: \"לא מקצועי בעיניי. ליאור רפאלוב",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | כדורגל ישראלי ישוב לישראל? אקס מכבי תל אביב שיתף: ",
 "verdict: relevant=True sport=football team=הפועל רמת גן tier=2 dup=None partial=False | צפו בשערים כדורגל ישראלי אוהדי כל הגדולות בטירוף ע",
@@ -6160,6 +6157,9 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Liga: Mourinho justifie le retard sur le Barça par",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | הפועל ר\"ג מאושרת: \"כל הקרדיט למסאי, רואים קבוצה אח",
 "verdict: relevant=True sport=football team=hapoel_geren tier=2 dup=None partial=False | \"ניצחון שייכנס להיכל התהילה של המועדון\"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כוכב אתלטיקו ספג בוז, והאשים את אנשי השמאל: \"זה פו"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כוכב אתלטיקו ספג בוז, והאשים את אנשי השמאל: \"זה פו",
+"verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | צפו בתקציר ליגת העל אחד שוחרר, אחר עשוי להישאר: הש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid: \"Ça me brise le cœur de le faire\", Mo",
+"verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הראיתי להם 7 סרטונים של מ"
 ]
 }
