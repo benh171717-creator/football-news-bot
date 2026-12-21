@@ -1,25 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"1e6b76027666b97c": 1797254735.6944005,
-"9dd0c1e700e06877": 1797254735.8596067,
-"2ee5c6f7ea810c36": 1797254735.85961,
-"30669dd77d3929c5": 1797254735.8596108,
-"df0733c7325b4820": 1797254735.8596127,
-"8fc9e3652c6cbcbe": 1797254735.8596132,
-"60b82b61a81f06da": 1797254735.8596141,
-"63f769b9da5fbeea": 1797254735.8596146,
-"21cec5527f75fae1": 1797254735.8596153,
-"3e56da95392ebfd4": 1797254735.8596158,
-"6ed3e6a475df8bca": 1797254735.8596168,
-"95211f2757e9c225": 1797254735.8596172,
-"215b2062a1cc2916": 1797254735.8596194,
-"4dd5655d56477d79": 1797254735.8596203,
-"ac30f9b75a449db9": 1797254735.8596208,
-"06bb4da8b807e8fc": 1797254735.8596215,
-"6265e3392bd36431": 1797254737.651635,
-"71a6df66a1604641": 1797254737.6516373,
-"6575014e06d248fd": 1797254758.8302507,
 "29b2c32e2786d4a2": 1797255392.5165267,
 "08e2b35e49f5d86c": 1797255395.612749,
 "40f0ffbfc0be517c": 1797256029.6712456,
@@ -5747,7 +5728,11 @@
 "2394e6e4a44be96c": 1797859122.6775632,
 "6f10e9b874968b15": 1797859122.8126657,
 "bd276a5ee7c990e0": 1797859122.8126671,
-"be35159583d5da5d": 1797859122.812669
+"be35159583d5da5d": 1797859122.812669,
+"201a1caad9d05fd0": 1797859734.3674552,
+"8bd61fd06b329977": 1797859734.367459,
+"d5b2771f127cd5ae": 1797859734.3674605,
+"0b89666577bc909e": 1797859758.4674053
 },
 "sent": [
 {
@@ -6220,11 +6205,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 50,
-"triages": 27,
-"last_triage": 1797858493.874971,
+"summaries": 51,
+"triages": 28,
+"last_triage": 1797859734.2284093,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid: \"Ça me brise le cœur de le faire\", Mo",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הראיתי להם 7 סרטונים של מ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל ברק יצחקי בדרך למועדון ענק בליגת העל? \"כנ",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בברצלונה התמוגגו מאוריין גורן: \"רק הוא יצר מצבים\" ",
@@ -6253,6 +6237,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל מנשה זלקה בביקורת על אלמוג כהן: \"עושה עוו",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל המהומה בטדי: העונש שדורש תובע ההתאחדות לב",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי השבוע הסוער שלו בריאל מדריד: וינ",
-"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | התובע דורש: קנס כבד והפחתת נקודות על תנאי לבית\"ר ו"
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | התובע דורש: קנס כבד והפחתת נקודות על תנאי לבית\"ר ו",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | כדורגל עולמי דיווח מפתיע: האם כוכב העבר האגדי יהיה"
 ]
 }
