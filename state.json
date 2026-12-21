@@ -1,10 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"aea263946b5da552": 1797250276.4252071,
-"6045dee07d6d54ec": 1797250276.5399354,
-"4b0f083b3aedfa5d": 1797250276.5399392,
-"18dd009eadc03fbf": 1797250276.539941,
 "f35cc7b64a96bc03": 1797250884.0256271,
 "e4ac8a72af5a0575": 1797250886.2163687,
 "46903078e6efc47a": 1797250886.2163706,
@@ -5735,7 +5731,17 @@
 "6680a641548658de": 1797854677.6405842,
 "cab02a9c3fa1e8fa": 1797854677.6405866,
 "81a489de76e3bb8a": 1797854677.640587,
-"a0db11e95106fcfa": 1797854679.6024818
+"a0db11e95106fcfa": 1797854679.6024818,
+"607d915c53e34b5a": 1797855310.1821172,
+"3433ce8e6a50ff41": 1797855310.182186,
+"31a37bd72e445414": 1797855310.3162856,
+"1b71a7f689caca7e": 1797855310.316287,
+"243bd94f85d864f6": 1797855310.3162878,
+"c55d2570e9d225c1": 1797855310.316288,
+"a66306b21cf3a473": 1797855310.3162904,
+"e70ef3331a2a01e4": 1797855310.316291,
+"6121acbcb325fc5f": 1797855313.5346057,
+"94d7fef8bf753473": 1797855334.2336972
 },
 "sent": [
 {
@@ -6208,11 +6214,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 47,
+"summaries": 48,
 "triages": 24,
 "last_triage": 1797854677.5142026,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_geren tier=2 dup=None partial=False | \"ניצחון שייכנס להיכל התהילה של המועדון\"",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כוכב אתלטיקו ספג בוז, והאשים את אנשי השמאל: \"זה פו",
 "verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | צפו בתקציר ליגת העל אחד שוחרר, אחר עשוי להישאר: הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid: \"Ça me brise le cœur de le faire\", Mo",
@@ -6241,6 +6246,7 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | ליגה ספרדית דיווח באיטליה: נאפולי הגישה הצעה לרכיש",
 "verdict: relevant=True sport=football team=hapoel_tel_aviv tier=2 dup=None partial=False | כמה שחקנים מהפועל ת\"א הזו היו נכנסים להרכב ב-2010?",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בבית\"ר מרגיעים: \"עכשיו זה זמן להתרכז בגביע\"",
-"verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל מנשה זלקה בביקורת על אלמוג כהן: \"עושה עוו"
+"verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל מנשה זלקה בביקורת על אלמוג כהן: \"עושה עוו",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל המהומה בטדי: העונש שדורש תובע ההתאחדות לב"
 ]
 }
