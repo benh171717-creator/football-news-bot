@@ -1,9 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"fb917eb0ad9ed8e8": 1797252859.27887,
-"67db1a375f2a7b65": 1797252859.2788737,
-"310a630f278f1246": 1797252862.026262,
 "3bcca947e1397ebc": 1797253491.1669197,
 "b4f2ea2a9962d8f1": 1797253491.3015895,
 "0f8c791b8f155116": 1797253491.301592,
@@ -5747,7 +5744,10 @@
 "3224c2831d716e40": 1797857230.348922,
 "8d42aa494424193c": 1797857230.3489234,
 "d2a795a7992fdf26": 1797857230.3489237,
-"2e170a7593bfba78": 1797857230.3489242
+"2e170a7593bfba78": 1797857230.3489242,
+"2f73c1ea2a62838a": 1797857859.524975,
+"9cdc4f03a9064c37": 1797857859.5249784,
+"d00b033030f3950b": 1797857862.9230297
 },
 "sent": [
 {
@@ -6220,11 +6220,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 49,
+"summaries": 50,
 "triages": 26,
 "last_triage": 1797857227.8425193,
 "debug": [
-"verdict: relevant=True sport=football team=hapoel_ramat_gan tier=2 dup=None partial=False | צפו בתקציר ליגת העל אחד שוחרר, אחר עשוי להישאר: הש",
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid: \"Ça me brise le cœur de le faire\", Mo",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הראיתי להם 7 סרטונים של מ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל ברק יצחקי בדרך למועדון ענק בליגת העל? \"כנ",
@@ -6253,6 +6252,7 @@
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | בבית\"ר מרגיעים: \"עכשיו זה זמן להתרכז בגביע\"",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=3 dup=None partial=False | ליגת העל מנשה זלקה בביקורת על אלמוג כהן: \"עושה עוו",
 "verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | ליגת העל המהומה בטדי: העונש שדורש תובע ההתאחדות לב",
-"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי השבוע הסוער שלו בריאל מדריד: וינ"
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | כדורגל עולמי אחרי השבוע הסוער שלו בריאל מדריד: וינ",
+"verdict: relevant=True sport=football team=None tier=2 dup=None partial=False | התובע דורש: קנס כבד והפחתת נקודות על תנאי לבית\"ר ו"
 ]
 }
