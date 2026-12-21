@@ -1,13 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"5b8fc1fb273af089": 1797228040.137363,
-"bd30944179335450": 1797228662.113362,
-"5447133077174b2c": 1797228663.922344,
-"90dc285aa5c72bc7": 1797228685.8573852,
-"c71262537638227d": 1797228707.6098945,
-"eb888993b6c2a9bf": 1797228728.7880445,
-"8bf1c4f42f6ebf51": 1797228749.6427877,
 "7932a596949254f1": 1797228770.926087,
 "004257897a51a649": 1797229377.3765965,
 "af0d81933512d169": 1797229377.4058223,
@@ -5721,7 +5714,15 @@
 "dcb97936a7ff45bf": 1797832783.352028,
 "a14d291617930549": 1797832783.3520288,
 "3a25d552d74e58ba": 1797832805.1246119,
-"c76745578a2946b8": 1797832828.3252633
+"c76745578a2946b8": 1797832828.3252633,
+"7294a14d3de03064": 1797833443.0202713,
+"fc924b70000ef685": 1797833443.020275,
+"702d0e2ab86f370e": 1797833444.5624878,
+"86a89baea76dfce5": 1797833466.1237762,
+"c89abd5e7dab8abc": 1797833487.3060014,
+"4f6a5cafb2b89391": 1797833508.4273489,
+"2fbae4197004bce0": 1797833530.5618896,
+"515eef2f234fa963": 1797833551.8493369
 },
 "sent": [
 {
@@ -6137,19 +6138,22 @@
 "url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2028159/",
 "summary": "המאמן ברק יצחקי, שעזב את בית\"ר ירושלים בסוף העונה האחרונה, נידון כעת לשוב אל הקבוצה או להיכנס למכבי חיפה אם ייפתחו שינויים במרכזה. בפודקאסט \"מעל הליגה\" של ספורט1, גיל קנל העלה את האפשרות שהחוזה של יצחקי כולל סעיף יציאה לקבוצות הגדולות בארץ, מה שמאפשר לחזור לבית\"ר. אופיר סער, סקרן של בית\"ר, ציין כי למרות שהאפשרות קיימת, היא עשויה להיות מורכבת עקב ציפיות גבוהות ופרשנות שונה של המצב הקבוצתי. יצחקי מחזיק בחוזה לשנתיים בקפריסין, עם שכר כפול מהצעת בית\"ר, אך אם רן בן שמעון לא ימשיך כמאמן, ייתכן שהמועדון יציע לו תפקיד במכבי חיפה. שני המקרים מצביעים על כך שהמאמן עשוי לבחור באופציה שתאפשר לו להמשיך להתקדם מקצועית. אין עדויות רשמיות או הצהרות רשמיות מהקבוצות, ולכן מדובר בדיווח בלבד.",
 "message": "🟡 בינוני · 🚨 העברה · בית&quot;ר ירושלים · 🗞 דיווח\n\n<b>ברק יצחקי עשוי לחזור לבית&quot;ר ירושלים או מכבי חיפה</b>\n\nהמאמן ברק יצחקי, שעזב את בית&quot;ר ירושלים בסוף העונה האחרונה, נידון כעת לשוב אל הקבוצה או להיכנס למכבי חיפה אם ייפתחו שינויים במרכזה. בפודקאסט &quot;מעל הליגה&quot; של ספורט1, גיל קנל העלה את האפשרות שהחוזה של יצחקי כולל סעיף יציאה לקבוצות הגדולות בארץ, מה שמאפשר לחזור לבית&quot;ר. אופיר סער, סקרן של בית&quot;ר, ציין כי למרות שהאפשרות קיימת, היא עשויה להיות מורכבת עקב ציפיות גבוהות ופרשנות שונה של המצב הקבוצתי. יצחקי מחזיק בחוזה לשנתיים בקפריסין, עם שכר כפול מהצעת בית&quot;ר, אך אם רן בן שמעון לא ימשיך כמאמן, ייתכן שהמועדון יציע לו תפקיד במכבי חיפה. שני המקרים מצביעים על כך שהמאמן עשוי לבחור באופציה שתאפשר לו להמשיך להתקדם מקצועית. אין עדויות רשמיות או הצהרות רשמיות מהקבוצות, ולכן מדובר בדיווח בלבד.\n\n📰 לפי ספורט1 · <a href=\"https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2028159/\">לכתבה המלאה</a>"
+},
+{
+"ts": 1797833509.4784112,
+"title": "Cancelo: מהפך מהגנה לשריון התקפי בברצלונה",
+"orig": "El 'defensa' Cancelo, con números de atacante",
+"team": "barcelona",
+"url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265337/defensa-cancelo-numeros-atacante.html",
+"summary": "הפועל ברצלונה ממשיך להפתיע עם הופעתו של יואו קנצ'לו, שזכה להקפדה על תפקידו המקורי של לותר ימני אך הפך למקור עוצמתי במתקפה. במהלך העונה, קנצ'לו רשם שלושה שערים ושמונה עזבות ב-21 משחקים, כולל שער מרהיב נגד ריאל סוצידד והזדמנות קרובה לשני שערים נגד רויאל אלביס. המאמנת הוניס פיקס העניקה לו חופש נוסף, מה שהוביל לתוצאות מרשימות. למרות שמדובר ברומו על חגיגותיו, הרשות הרהוטה לא פתחה חקירה, שכן לא ניתן להוכיח שהחגיגה הייתה מכוונת לשופטים. המהלך של ברצלונה לקנצ'לו, שהפך לחוזה קבוע, ממשיך להוסיף עומק לתקציב הקבוצה והופך אותו למתחרה עיקרי בליגה הספרדית.",
+"message": "🟡 בינוני · ⚽ חדשות · ברצלונה · 🗞 דיווח\n\n<b>Cancelo: מהפך מהגנה לשריון התקפי בברצלונה</b>\n\nהפועל ברצלונה ממשיך להפתיע עם הופעתו של יואו קנצ&#x27;לו, שזכה להקפדה על תפקידו המקורי של לותר ימני אך הפך למקור עוצמתי במתקפה. במהלך העונה, קנצ&#x27;לו רשם שלושה שערים ושמונה עזבות ב-21 משחקים, כולל שער מרהיב נגד ריאל סוצידד והזדמנות קרובה לשני שערים נגד רויאל אלביס. המאמנת הוניס פיקס העניקה לו חופש נוסף, מה שהוביל לתוצאות מרשימות. למרות שמדובר ברומו על חגיגותיו, הרשות הרהוטה לא פתחה חקירה, שכן לא ניתן להוכיח שהחגיגה הייתה מכוונת לשופטים. המהלך של ברצלונה לקנצ&#x27;לו, שהפך לחוזה קבוע, ממשיך להוסיף עומק לתקציב הקבוצה והופך אותו למתחרה עיקרי בליגה הספרדית.\n\n📰 לפי Mundo Deportivo · <a href=\"https://www.mundodeportivo.com/futbol/fc-barcelona/20261221/1004265337/defensa-cancelo-numeros-atacante.html\">לכתבה המלאה</a>"
 }
 ],
 "day": "2026-12-21",
-"summaries": 24,
+"summaries": 30,
 "triages": 7,
 "last_triage": 1797832781.9860857,
 "debug": [
-"verdict: relevant=True sport=football team=הפועל רמת גן tier=2 dup=None partial=False | צפו בשערים כדורגל ישראלי אוהדי כל הגדולות בטירוף ע",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים בהולנד ביקרו את אוסקר גלוך אח",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | מנצ'סטר יונייטד אחרונה בחג המולד, ארסנל ראשונה: המ",
-"verdict: relevant=True sport=football team=הפועל רמת גן tier=2 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"בושה וחרפה שזה לא אדום\":",
-"verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | היכן יוצב שגיב יחזקאל? ההרכב המסתמן של מכבי תל אבי",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר רן קוז'וך: \"נסחפנו לכאוס. זה היה על גבו",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 'What have we got VAR for?' - Shearer and Rooney c",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Man United bottom of Premier League at Christmas b",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי אקס ברצלונה חשף: זו הסיבה שאנטואן גרי",
@@ -6173,6 +6177,12 @@
 "verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Real Madrid: \"Ça me brise le cœur de le faire\", Mo",
 "verdict: relevant=False sport=football team=None tier=1 dup=None partial=False | צפו בתקציר כדורגל עולמי \"הראיתי להם 7 סרטונים של מ",
 "verdict: relevant=True sport=football team=beitar_jerusalem tier=2 dup=None partial=False | ליגת העל ברק יצחקי בדרך למועדון ענק בליגת העל? \"כנ",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בברצלונה התמוגגו מאוריין גורן: \"רק הוא יצר מצבים\" "
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | בברצלונה התמוגגו מאוריין גורן: \"רק הוא יצר מצבים\" ",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Raphinha cierra 2026 con más goles para su club qu",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las notas de Julio Salinas: \"Cubarsí, Golden Boy y",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | El diciembre blaugrana",
+"verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | El 'defensa' Cancelo, con números de atacante",
+"verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Fidelidad total de Johan",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Olmo y Fermín, como Xavi e Iniesta"
 ]
 }
