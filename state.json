@@ -1,14 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"648ee39cc8d2ec25": 1797211659.6430714,
-"39df7f33a2ef2876": 1797211659.7562778,
-"08b94850c88b3875": 1797211659.8569603,
-"a1a0fe320b09ccfa": 1797211659.9753704,
-"aa997bd9fdd2f6dd": 1797211660.2324965,
-"9dfb8d2c810bb928": 1797211660.5406497,
-"a32c30f569e3c8ec": 1797211660.738785,
-"69968b1380a81434": 1797211660.963167,
 "650a3e1c94e77338": 1797212269.2804253,
 "1cc9a73dd440d721": 1797212269.4218683,
 "468c2ea44e12b2dd": 1797212269.5292025,
@@ -5706,7 +5698,16 @@
 "3e2cc3535fb8eed5": 1797816310.7870007,
 "afd414aee638860b": 1797816311.014679,
 "a521cc318edeb2e1": 1797816311.27966,
-"1640d108949d5c10": 1797816311.463674
+"1640d108949d5c10": 1797816311.463674,
+"21d0bb5a4f6c4b33": 1797816917.1719713,
+"4d457b6b208c55b5": 1797816920.6523576,
+"a969672ecef6e289": 1797816921.4912744,
+"ce3961478273c69a": 1797816921.5853598,
+"03f88ba2afef1e76": 1797816923.095723,
+"89be0a14c98a3e66": 1797816943.169842,
+"cee8391082f44b9a": 1797816963.244709,
+"f4c55900d8d17988": 1797816983.3820906,
+"6241325716d23bf2": 1797817003.7835257
 },
 "sent": [
 {
@@ -6116,11 +6117,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 1,
+"summaries": 2,
 "triages": 1,
 "last_triage": 1797812442.5035381,
 "debug": [
-"verdict: relevant=True sport=football team=real_madrid tier=2 dup=None partial=False | ליגה ספרדית ריאל מדריד רוצה להישאר במירוץ, רוי רבי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 18:30, ספורט1 כדורגל עולמי מחשש למחאה מול ארסנל: ה",
 "verdict: relevant=True sport=football team=barcelona tier=2 dup=None partial=False | כדורגל עולמי ברצלונה בדרך לרכש נוצץ? בלם הפרמיירלי",
 "verdict: relevant=True sport=football team=psg tier=2 dup=None partial=False | כדורגל עולמי פריז סן ז'רמן תשבור את השוק? הכוכב שע",
@@ -6149,6 +6149,7 @@
 "verdict: relevant=True sport=football team=הפועל רמת גן tier=2 dup=None partial=False | צפו בתקציר כדורגל ישראלי \"בושה וחרפה שזה לא אדום\":",
 "verdict: relevant=True sport=football team=מכבי תל אביב tier=2 dup=None partial=False | היכן יוצב שגיב יחזקאל? ההרכב המסתמן של מכבי תל אבי",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר רן קוז'וך: \"נסחפנו לכאוס. זה היה על גבו",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 'What have we got VAR for?' - Shearer and Rooney c"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | 'What have we got VAR for?' - Shearer and Rooney c",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=True | Man United bottom of Premier League at Christmas b"
 ]
 }
