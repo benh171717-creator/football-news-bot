@@ -1,11 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"4bef0935fb51857f": 1797259849.0716095,
-"fb0c56d713f50f7c": 1797259849.2283967,
-"b3cf3c81e66091fe": 1797259849.228401,
-"51a2f7094118ca53": 1797259849.2284014,
-"382c21564385d133": 1797259849.2284026,
 "1192bf7ff35a7feb": 1797260479.4396396,
 "6275764cef052310": 1797260483.0523455,
 "1a9d40148db32749": 1797261115.3338132,
@@ -5748,7 +5743,11 @@
 "d7cbea250b70f9c9": 1797864214.3698993,
 "fa22a8bdd3c1b04a": 1797864214.369904,
 "377fe267614d7a07": 1797864214.3699055,
-"8906a10de206ad55": 1797864214.3699064
+"8906a10de206ad55": 1797864214.3699064,
+"5a33f6e232227c82": 1797864829.213761,
+"dcd0b020fb893584": 1797864831.870498,
+"766a01db98f928f4": 1797864831.8705006,
+"4eb1a4fa00811701": 1797864831.8705015
 },
 "sent": [
 {
@@ -6249,8 +6248,8 @@
 ],
 "day": "2026-12-21",
 "summaries": 54,
-"triages": 31,
-"last_triage": 1797863539.6232111,
+"triages": 32,
+"last_triage": 1797864829.0589008,
 "debug": [
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Raphinha cierra 2026 con más goles para su club qu",
 "verdict: relevant=False sport=other team=None tier=3 dup=None partial=False | Las notas de Julio Salinas: \"Cubarsí, Golden Boy y",
