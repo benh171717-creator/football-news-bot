@@ -1,7 +1,6 @@
 {
 "bootstrapped": true,
 "seen": {
-"37234729c2a6e3ac": 1797225458.314775,
 "ea49312a6dd63da4": 1797226064.2731698,
 "6c0e2a766b31752e": 1797226064.3026338,
 "a450cdbd6671b839": 1797226064.942411,
@@ -5713,7 +5712,13 @@
 "52b83e21f60b9b3b": 1797830084.7780735,
 "291c92dbd5b1eb48": 1797830106.0022545,
 "2b1a81179af61ca0": 1797830128.405441,
-"bffb67f90eabc946": 1797830149.4395769
+"bffb67f90eabc946": 1797830149.4395769,
+"ee05149e03cb1e9a": 1797830784.3433867,
+"ad7bcaf31b4caef5": 1797830784.3433895,
+"5710c6087040701d": 1797830784.343391,
+"10e641e443a3263c": 1797830786.5253708,
+"13834e9007600b2b": 1797830808.257573,
+"a52ab6de316ce0fd": 1797830829.353993
 },
 "sent": [
 {
@@ -6132,13 +6137,10 @@
 }
 ],
 "day": "2026-12-21",
-"summaries": 13,
+"summaries": 16,
 "triages": 5,
 "last_triage": 1797829996.2291818,
 "debug": [
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר כדורגל עולמי \"אל תתנו להם להטעות אתכם\":",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית סימני השאלה של ארסנל: \"אם א",
-"verdict: relevant=True sport=football team=brighton tier=2 dup=None partial=False | ברייטון עלתה למקום השלישי, גם נוטינגהאם ניצחה",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגה אנגלית ברונו פרננדש: \"מנצ'סטר יוני",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | כדורגל עולמי כוכב העבר של מנצ'סטר יונייטד עורר סער",
 "verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | צפו בתקציר ליגיונרים \"איך פרנק לא רואה את זה?\": הנ",
@@ -6165,6 +6167,9 @@
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | הלם בהפועל באר-שבע: \"זה היה המשחק הכי גרוע בעידן ר",
 "verdict: relevant=True sport=football team=hapoel_beer_sheva tier=1 dup=None partial=False | הפועל באר שבע ההמומה לקראת שינויים? \"זה כבר מביך ו",
 "verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | \"בושה, לא יכולים לדבר על אליפות ביכולת הזאת\"",
-"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Más resultado que partido"
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | Más resultado que partido",
+"verdict: relevant=True sport=football team=הפועל באר שבע tier=2 dup=None partial=False | 03:36 צפו עכשיו צפו בתקציר ליגת העל בדרך לשינוי דר",
+"verdict: relevant=False sport=football team=None tier=3 dup=None partial=False | רוי קין לעג לרשפורד: \"בברצלונה הזאת גם אני יכול לש",
+"verdict: relevant=False sport=football team=None tier=2 dup=None partial=False | Liga: Mourinho justifie le retard sur le Barça par"
 ]
 }
